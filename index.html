@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Digest DS/ML/IA — 20 de novembro de 2026</title>
+<title>Digest DS/ML/IA — 27 de novembro de 2026</title>
 <style>
 :root{--bg:#ffffff;--text:#1a1a1a;--muted:#6b6b6b;--hairline:#e6e6e6;--link:#1a1a1a;--link-hover:#1a8917;--serif:Georgia,'Iowan Old Style','Palatino Linotype','Book Antiqua',Palatino,serif;--sans:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;--globoplay-red:#FB0234;}
 *{box-sizing:border-box;}
@@ -76,143 +76,156 @@ h2.section-title.archive-title{margin-top:56px;}
 
 <header class="report-header">
   <h1>Tendências em Data Science, Machine Learning e IA Aplicada</h1>
-  <p class="dek">Um relatório da METR, com acesso a dados internos da Anthropic, sugere que a empresa pode ter cruzado seu próprio limite de segurança para aceleração de P&D via IA ainda em julho — com a maior parte das evidências mais informativas redigida antes da publicação. No YouTube Music, o Google Research mostra como um recomendador em treino contínuo cai num loop de popularidade que sufoca lançamentos novos, e o que corrige isso de fato. E a Anthropic fecha sua oferta pública inicial nesta sexta-feira, a US$ 83 por ação, levantando cerca de US$ 81,3 bilhões — a maior notícia da empresa na semana é financeira, não técnica.</p>
+  <p class="dek">O Google Research publica, na mesma semana, uma reformulação das conexões residuais de transformers que reduz em até 29% o número de camadas necessárias para a mesma qualidade, e um framework que expõe uma lacuna sistemática no raciocínio social de assistentes de IA. A Netflix testa, com um grupo limitado de usuários nos EUA, uma camada de descoberta de catálogo gerada por IA, enquanto a Fox Corporation escolhe a Databricks como plataforma de dados e IA para seu serviço de streaming. E a Anthropic encerra a semana como empresa de capital aberto, com ação precificada a US$ 83.</p>
 </header>
 
 <div class="byline">
   <div class="avatar">RG</div>
   <div>
     <div class="name">Ri Gonçalves</div>
-    <div class="sub"><a href="https://goncalvesrd.github.io/ds-trends/">goncalvesrd.github.io/ds-trends</a> · 20 de novembro de 2026</div>
+    <div class="sub"><a href="https://goncalvesrd.github.io/ds-trends/">goncalvesrd.github.io/ds-trends</a> · 27 de novembro de 2026</div>
   </div>
 </div>
 
 <nav class="toc">
   <p class="toc-title">Nesta edição</p>
   <ol>
-    <li><a href="#sec1-pt">Tendências gerais em Data Science / ML / IA aplicada</a> — a METR aponta que a Anthropic pode ter cruzado seu próprio limite de segurança de aceleração de P&D via IA ainda em julho, com boa parte das evidências redigida, e o Google Research propõe um método estruturado para definir, com ajuda de IA, os limites de categorias de classificação subjetivas.</li>
-    <li><a href="#sec2-pt">Streaming e concorrentes da Globoplay</a> — o Google Research mostra como destravar um recomendador do YouTube Music de um loop de popularidade que sufoca lançamentos novos, e a Anthropic fecha sua oferta pública inicial — sem nenhuma publicação nova do Netflix Research, do Netflix TechBlog ou do Databricks Blog sobre streaming ou mídia nesta janela.</li>
-    <li><a href="#sec3-pt">Mercado de Data Science no Brasil</a> — o State of Data Brazil (Bain + Data Hackers) segue como a referência mais completa sobre adoção de IA generativa no país, ainda que publicado em maio, e a TOTVS confirma ampliação de investimento em agentes de IA após um terceiro trimestre mais lucrativo.</li>
-    <li><a href="#sec4-pt">Tendências de ferramentas e soluções</a> — uma pesquisa com 500 líderes técnicos encontra uma lacuna grande entre empresas que dizem ter maturidade em IA e as que comprovam retorno em números, e o PyTorch 2.15 troca o backend padrão de treino distribuído.</li>
+    <li><a href="#sec1-pt">Tendências gerais em Data Science / ML / IA aplicada</a> — o Google Research propõe uma forma de substituir conexões residuais fixas por roteamento aprendido entre camadas, cortando até 29% das camadas necessárias em transformers, e mostra que assistentes de IA raciocinam pior sobre conflitos sociais quando só ouvem a versão de uma das partes; um paper separado reaproveita a decodificação especulativa como alavanca de acurácia para agentes de longo horizonte.</li>
+    <li><a href="#sec2-pt">Streaming e concorrentes da Globoplay</a> — a Netflix testa uma aba de descoberta gerada por IA em TVs conectadas nos EUA, a Fox Corporation faz da Databricks sua plataforma de dados e IA para streaming e esportes com recomendações em menos de 200 milissegundos, e a Anthropic fecha a semana como empresa de capital aberto.</li>
+    <li><a href="#sec3-pt">Mercado de Data Science no Brasil</a> — sem nova rodada de resultados do State of Data Brazil nesta semana (a pesquisa 2026 só reabriu para respostas), usamos de novo a edição de maio como âncora e complementamos com o Barômetro de Empregos de IA da PwC, que mostra as vagas que exigem IA quase triplicando no Brasil entre 2024 e 2025.</li>
+    <li><a href="#sec4-pt">Tendências de ferramentas e soluções</a> — o índice interno da Databricks mostra os modelos de peso aberto saltando de 7,3% para 30,9% do tráfego de tokens corporativos em quatro meses, e a Prefect absorve a Dagster Labs, consolidando dois dos orquestradores mais usados depois do Airflow sob um único dono.</li>
   </ol>
 </nav>
 
 <h2 class="section-title" id="sec1-pt"><span class="num">01</span>Tendências gerais em Data Science, Machine Learning e IA Aplicada</h2>
-<p class="section-intro">Dois sinais de natureza bem diferente: de um lado, uma medição externa e parcialmente redigida da própria capacidade de uma grande empresa de IA de acelerar sua pesquisa usando IA; de outro, um método reproduzível para um problema pouco glamouroso, mas universal, de qualquer pipeline de rotulagem — definir onde termina uma categoria subjetiva. Um contraponto direto ao otimismo sobre automação de P&D que vimos na AIRS-Bench na edição anterior.</p>
+<p class="section-intro">Dois papers do Google Research publicados na mesma semana atacam problemas bem diferentes — eficiência de treino e confiabilidade de assistentes conversacionais — mas os dois têm em comum um padrão: ganhos relevantes vêm de mudar a arquitetura ou o protocolo de avaliação, não de escalar o que já existe. Um terceiro paper, sobre agentes de longo horizonte, reaproveita uma técnica de infraestrutura (decodificação especulativa) como alavanca de acurácia.</p>
 
 <article class="item">
-<h3>METR: a Anthropic pode ter cruzado seu próprio limite de segurança de aceleração de P&D via IA já em julho — com a maior parte das evidências mais informativas redigida</h3>
-<p>Publicado em 5 de novembro de 2026, o relatório da METR (avaliadora independente de capacidades de IA) foi produzido com acesso a dados internos da Anthropic desde agosto de 2026. A métrica central mede a aceleração no ritmo de ganhos de capacidade em tarefas de benchmark bem especificadas, comparado a um período-base anterior — não o quão rápido um modelo responde, mas o quão mais rápido a própria pesquisa está avançando porque passou a usar IA no processo. O número central: um fator de aceleração de cerca de 1,9 vezes (algumas coberturas citam 1,97 vezes) atribuído ao uso de IA pela própria Anthropic em sua pesquisa — com a METR classificando a fração atribuída à IA (cerca de 80% da aceleração total) como uma estimativa de alta incerteza.</p>
-<p>O resultado é sensível à metodologia: ao incluir modelos de outros laboratórios de IA no cálculo, o fator cai para cerca de 1,4 vezes. O relatório público de agosto de 2026 da própria Anthropic havia dito que a aceleração estava "abaixo de 2 vezes" — o limite interno de segurança da empresa para esse indicador —, enquanto o número não redigido obtido pela METR seria 1,97 vezes, sugerindo que o limite pode ter sido cruzado por volta de 15 de julho de 2026. A própria METR afirma que a Anthropic redigiu "a maioria das evidências que a METR considerou mais informativas"; a Anthropic diz que a redação evita ajudar concorrentes.</p>
+<h3>Google Research substitui conexões residuais fixas por roteamento aprendido e corta em até 29% o número de camadas de um transformer</h3>
+<p>Publicado em 23 de novembro de 2026 no blog do Google Research, o post "Supercharging Transformer Residual Connections" ataca um problema estrutural de redes profundas: a conexão residual padrão soma a saída de cada camada à sua entrada, dando peso igual a toda representação anterior. Em transformers muito profundos, isso dilui características de alta resolução aprendidas nas primeiras camadas — a rede precisa recalculá-las, o que desperdiça capacidade e desacelera o treino. O método proposto, DeepCrossAttention (DCA), substitui a soma fixa por dois mecanismos: roteamento dinâmico de camadas, em que os pesos de mistura são calculados por token a partir de uma base aprendida mais uma projeção dependente do input; e cross-attention entre profundidades, em que cada token passa a atender às saídas de camadas anteriores em vez de atender a outros tokens, recuperando diretamente a característica que precisa, de qualquer profundidade.</p>
+<p>Nos benchmarks C4 e LM1B, o DCA igualou a qualidade de um transformer padrão usando até 5 vezes menos passos de treino. Para o mesmo orçamento de treino, chegou a uma perplexidade mais baixa que a arquitetura padrão e que baselines como Hyper-Connections. No LM1B, para atingir perplexidade abaixo de 14, um transformer padrão precisou de 42 camadas, contra 30 camadas do DCA — uma redução de 29% em profundidade e parâmetros, com o método acrescentando menos de 0,2% ao total de parâmetros. Um detalhe prático: o DCA pode ser inicializado para se comportar como uma rede residual padrão, o que permite aplicá-lo a um modelo já pré-treinado — no experimento reportado, isso reduziu a perplexidade em 0,19, contra apenas 0,02 de continuar o treino padrão pelo mesmo tempo.</p>
 <figure class="chart">
-  <svg viewBox="0 0 320 170" role="img" aria-label="Fator de aceleração de P&D em IA: 1,4 vezes considerando todos os desenvolvedores de IA, contra 1,9 vezes atribuído especificamente ao uso de IA pela Anthropic">
-    <title>Aceleração de P&D em IA: todos os desenvolvedores vs. atribuída à Anthropic</title>
+  <svg viewBox="0 0 320 170" role="img" aria-label="Para perplexidade abaixo de 14 no benchmark LM1B, um transformer padrão precisa de 42 camadas, contra 30 camadas do DeepCrossAttention">
+    <title>Camadas necessárias para perplexidade &lt;14 no LM1B</title>
     <line x1="30" y1="140" x2="290" y2="140" stroke="var(--hairline)" stroke-width="1"/>
-    <rect x="60" y="59" width="60" height="81" fill="var(--muted)" opacity="0.4"/>
-    <text x="90" y="53" text-anchor="middle" class="chart-val">1,4x</text>
-    <text x="90" y="158" text-anchor="middle" class="chart-lbl">Todos os desenvolvedores</text>
-    <rect x="200" y="30" width="60" height="110" fill="var(--text)"/>
-    <text x="230" y="24" text-anchor="middle" class="chart-val">1,9x</text>
-    <text x="230" y="158" text-anchor="middle" class="chart-lbl">Atribuída à Anthropic</text>
+    <rect x="60" y="30" width="60" height="110" fill="var(--muted)" opacity="0.4"/>
+    <text x="90" y="24" text-anchor="middle" class="chart-val">42</text>
+    <text x="90" y="158" text-anchor="middle" class="chart-lbl">Transformer padrão</text>
+    <rect x="200" y="61" width="60" height="79" fill="var(--text)"/>
+    <text x="230" y="55" text-anchor="middle" class="chart-val">30</text>
+    <text x="230" y="158" text-anchor="middle" class="chart-lbl">DeepCrossAttention</text>
   </svg>
-  <figcaption>Fator de aceleração de P&D em IA, segundo a METR, novembro de 2026.</figcaption>
+  <figcaption>Número de camadas para perplexidade &lt;14 no LM1B. Google Research, 23 de novembro de 2026.</figcaption>
 </figure>
 <span class="label">Como o mercado está aplicando</span>
-<p>O contraste com o AIRS-Bench, que cobrimos na edição anterior, é direto: enquanto um benchmark independente mostra agentes de IA batendo pesquisadores humanos em apenas 4 de 20 tarefas reais de pesquisa em ML, a Anthropic relata uma aceleração de quase 2 vezes na sua própria P&D por conta de IA — mas essa segunda métrica é autorreportada, parcialmente redigida, e sensível à metodologia por um fator de quase 40% (1,4x a 1,9x). Para quem avalia até que ponto a automação de P&D em IA já é real, a lição é dar mais peso a avaliações externas e auditáveis, como a própria METR tenta ser, e tratar números internos de aceleração — mesmo vindos de laboratórios historicamente transparentes — com o ceticismo que qualquer métrica parcialmente redigida exige.</p>
+<p>Para qualquer time que treina ou faz fine-tuning de modelos grandes, o número que importa é o de passos de treino, não só o de parâmetros: um ganho de até 5x em eficiência de treino, com menos de 0,2% de overhead de parâmetros, muda a conta de custo de experimentação de arquitetura. A capacidade de "encaixar" o método em um checkpoint já pré-treinado é o detalhe mais prático: significa que organizações com modelos em produção não precisam re-treinar do zero para capturar parte do ganho, reduzindo a barreira de adoção de uma mudança arquitetural que normalmente exigiria recomeçar o treino.</p>
 <div class="refs">
 <strong>Referências</strong>
 <ul>
-<li><a href="https://the-decoder.com/metr-finds-anthropic-may-have-crossed-its-own-ai-acceleration-warning-threshold-back-in-july/">The Decoder, 5 de novembro de 2026 — "METR finds Anthropic may have crossed its own AI acceleration warning threshold back in July"</a></li>
-<li><a href="https://cybernews.com/ai-news/anthropic-redacted-report/">Cybernews — cobertura do relatório da METR com dados internos redigidos pela Anthropic</a></li>
+<li><a href="https://research.google/blog/supercharging-transformer-residual-connections/">Google Research, 23 de novembro de 2026 — "Supercharging Transformer Residual Connections"</a></li>
 </ul>
-<p class="caveat">Nota de acesso: metr.org não pôde ser acessado diretamente pela rede deste ambiente de execução; os números acima foram cruzados entre três cobertura​s secundárias independentes (The Decoder, Cybernews e WebProNews) que citam o mesmo relatório primário e concordam entre si.</p>
 </div>
 </article>
 
 <article class="item">
-<h3>Google Research propõe um método estruturado para definir, com ajuda de IA, os limites de categorias de classificação subjetivas</h3>
-<p>Publicado em 4 de novembro de 2026 no blog do Google Research, por Otilia Stretcu e Leijie Wang, o trabalho "Agile Deliberation: Concept Deliberation for Subjective Visual Classification" (aceito na CVPR 2026, arXiv:2512.10821) ataca um problema que qualquer time de rotulagem conhece na prática: treino de classificador padrão assume que rotuladores têm uma definição estável de categoria, mas categorias subjetivas — "comida saudável", "arte inspiradora", conteúdo "pay-to-play" — têm fronteiras que as pessoas só descobrem no meio do próprio processo de rotulagem, à medida que encontram casos de borda.</p>
-<p>O método tem duas etapas: na primeira ("concept scoping"), o usuário decompõe o conceito amplo em subconceitos positivos e exclusões explícitas; na segunda ("concept iteration"), modelos de visão e linguagem (VLMs) buscam ativamente imagens limítrofes e adversariais que desafiam a definição atual, alimentando um loop automático de otimização de prompt. A avaliação envolveu 18 sessões humanas ao vivo de cerca de 1h30 cada, em ordem aleatorizada para controlar efeito de aprendizado, em dois domínios ("comida saudável" e conteúdo "pay-to-play"), comparando contra classificadores zero-shot, a técnica "Modeling Collaborator" e deliberação manual.</p>
+<h3>Assistentes de IA reproduzem o viés de quem conta a história — e conversas mais longas não corrigem isso</h3>
+<p>Publicado em 25 de novembro de 2026 no blog do Google Research, "Verifiable Social Reasoning for LLM Assistants" ataca um problema de avaliação, não só de capacidade: assistentes de IA frequentemente dão conselhos pessoais baseados apenas no relato subjetivo de um usuário sobre um conflito social — mas raciocínio social do dia a dia (inferir a motivação real de alguém a partir de um relato de segunda mão) não tem, até aqui, um jeito confiável de medir o acerto, porque normalmente não existe "gabarito" verificável. Os autores resolvem isso construindo simulações multiagente que estendem a biblioteca de código aberto Concordia do próprio Google: um personagem-alvo tem uma motivação oculta (por exemplo, romântica ou platônica); um personagem-usuário interage com ele; o usuário então consulta o assistente avaliado, que nunca vê os eventos diretamente e precisa inferir a motivação oculta só pelo relato do usuário; e um LLM-juiz verifica o acerto contra a motivação real, que é conhecida por construção. Simulação e consulta ao assistente são desacopladas, permitindo reutilizar a mesma simulação em vários modelos — o dataset resultante, com mais de 20 mil exemplos gerados, foi publicado em código aberto.</p>
+<p>Testando 12 LLMs, os autores encontram um padrão consistente: os modelos acertam mais a motivação oculta quando têm acesso direto aos eventos do que quando a ouvem filtrada pelo relato do usuário — o que os autores chamam de "lacuna assistente-observador". Quando o usuário tem um viés explícito no relato, os modelos tendem a simplesmente adotar essa versão em vez de questioná-la, e a lacuna aumenta. Mais detalhe narrativo melhora o desempenho mesmo quando esse detalhe extra não é necessário para a resposta correta. E o achado mais contraintuitivo: conversas mais longas, com múltiplas interações, não melhoram a acurácia de forma confiável — os modelos tendem a permanecer consistentes com o que disseram antes e reforçar o enquadramento do usuário, em vez de usar bem as perguntas de esclarecimento que a conversa mais longa permitiria fazer.</p>
 <span class="label">Como o mercado está aplicando</span>
-<p>Os resultados confirmados na fonte primária são qualitativos, não numéricos: o método supera todas as linhas de base, com os maiores ganhos justamente nas imagens mais difíceis e subjetivas; a deliberação manual "frequentemente falhou em melhorar a acurácia ou a piorou"; houve redução estatisticamente significativa de esforço, estresse e carga mental frente à engenharia de prompt manual, e todos os participantes preferiram o método. (Algumas coberturas secundárias citam números específicos de F1 — 11% contra 8% para deliberação manual — que não conseguimos confirmar no texto oficial do blog, então tratamos esses números como não verificados.) Para qualquer time aplicado que lida com categorias fuzzy — moderação de conteúdo, brand safety, qualidade de recomendação —, isso oferece um protocolo replicável para definir fronteiras de categoria em colaboração com IA, em vez de depender de expertise tácita que se perde a cada troca de rotulador. Código e um notebook de demonstração com Gemini estão publicados no GitHub.</p>
+<p>Isso é relevante para qualquer equipe que constrói copilotos ou agentes que mediam aconselhamento interpessoal — bots de RH, assistentes de coaching, triagem de suporte ao cliente: a "lacuna assistente-observador" significa que avaliações feitas com acesso direto aos eventos (como a maioria dos benchmarks de raciocínio social hoje) superestimam a confiabilidade real do assistente em produção, onde ele só tem acesso ao relato filtrado de uma pessoa. E o achado sobre conversas longas é um alerta direto contra a suposição comum de que "deixar o assistente perguntar mais" resolve o problema — sem um protocolo deliberado para buscar o outro lado da história, mais turnos de conversa só reforçam o viés inicial.</p>
 <div class="refs">
 <strong>Referências</strong>
 <ul>
-<li><a href="https://research.google/blog/agile-deliberation-how-ai-helps-humans-define-the-gray-areas/">Google Research, 4 de novembro de 2026 — "Agile Deliberation: How AI Helps Humans Define the Gray Areas"</a></li>
+<li><a href="https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/">Google Research, 25 de novembro de 2026 — "Verifiable Social Reasoning for LLM Assistants"</a></li>
+</ul>
+</div>
+</article>
+
+<article class="item">
+<h3>Decodificação especulativa, normalmente só um truque de velocidade, é reaproveitada para melhorar a acurácia de agentes de longo horizonte</h3>
+<p>O paper "Adversarial Speculative Reasoning Improves Long Horizon Agents" (arXiv:2611.05345, submetido em 3 de novembro de 2026, Hongyin Luo e sete coautores) parte de uma observação pouco intuitiva: decodificação especulativa — a técnica de usar um modelo pequeno para "rascunhar" tokens que o modelo grande depois verifica, só para acelerar a inferência — acumula ruído numérico dentro das janelas de verificação, e esse ruído pode degradar a qualidade do raciocínio em tarefas longas de agente. Em vez de tratar isso como efeito colateral a ser tolerado, os autores treinam o modelo rascunho especificamente para propor raciocínio que o modelo-alvo deveria rejeitar nos pontos de decisão mais críticos, forçando a verificação a reiniciar exatamente ali — o que faz com que os tokens de "pensamento" mais importantes sejam amostrados nas condições menos ruidosas do modelo-alvo, sem alterar os pesos do modelo nem sua distribuição de saída.</p>
+<p>Os resultados reportados mostram ganho significativo de taxa de acerto para GLM-5.3 e DeepSeek-V4.1-Flash nos benchmarks DeepSWE e NL2Repo-Bench, obtido treinando apenas entre 0,06% e 0,28% dos parâmetros hospedados do sistema. </p>
+<p class="caveat">Nota de verificação: o arXiv não pôde ser acessado diretamente pela rede deste ambiente de execução; os números de taxa de acerto acima vêm do resumo e das legendas de figura indexados por buscadores, cruzados entre papers.cool e deeplearn.org. Uma estatística adicional, citada apenas pelo agregador alphaxiv (70% de acerto para decisões enquadradas por princípio/evidência contra 36% para enquadradas por probabilidade/risco), não pôde ser confirmada contra o PDF completo e é tratada aqui como não verificada.</p>
+<span class="label">Como o mercado está aplicando</span>
+<p>Times que já usam decodificação especulativa só para reduzir latência de agentes de código ou de operações têm, segundo este paper, uma alavanca de acurácia "de graça" escondida na própria infraestrutura que já rodam por outro motivo — sem precisar re-treinar o modelo-alvo nem mudar sua distribuição de saída, apenas o modelo rascunho que já existe no pipeline de velocidade.</p>
+<div class="refs">
+<strong>Referências</strong>
+<ul>
+<li><a href="https://arxiv.org/abs/2611.05345">arXiv:2611.05345 — "Adversarial Speculative Reasoning Improves Long Horizon Agents"</a></li>
 </ul>
 </div>
 </article>
 
 <section class="globoplay">
 <h2 class="section-title" id="sec2-pt"><span class="num">02</span>Streaming e concorrentes da Globoplay</h2>
-<p class="section-intro">Uma publicação técnica de peso sobre recomendação em mídia e um marco financeiro da Anthropic — e lacunas que preferimos registrar explicitamente: nenhuma publicação nova do Netflix Research ou do Netflix TechBlog sobre recomendação, personalização ou infraestrutura de mídia apareceu nesta busca, e nenhum anúncio do Databricks Blog especificamente sobre streaming ou mídia.</p>
+<p class="section-intro">Uma semana carregada: a Netflix testa uma camada de descoberta generativa sobre seu catálogo, a Databricks fecha dois anúncios de infraestrutura relevantes para mídia (um deles com a própria Fox como cliente nomeado), e a Anthropic — acompanhada aqui independentemente do tema da seção — fecha sua oferta pública inicial.</p>
 
 <article class="item">
-<h3>YouTube Music: como um recomendador em treino contínuo cai num loop de popularidade — e o que o Google Research fez para destravá-lo</h3>
-<p class="caveat">Nota de atualidade: o paper usado aqui foi submetido ao arXiv por volta de julho de 2026, pouco antes da janela de três meses preferida nesta edição. Usamos porque é o trabalho mais substancial e recente que encontramos especificamente sobre este mecanismo em recomendação de música.</p>
-<p>O paper "Breaking the Loop: An Empirical Comparison of Strategies for Novelty and Freshness in YouTube Music" (arXiv:2607.23749, equipe Google/YouTube Music) ataca um problema estrutural de qualquer recomendador treinado continuamente: como os dados de treino do próprio modelo são gerados pelo que ele já recomendou, itens já consumidos tendem a dominar cada vez mais as recomendações, sufocando lançamentos novos — um loop de realimentação que se autorreforça. A equipe testou 6 intervenções online via A/B, mais 1 combinação, em quatro camadas diferentes do sistema: serving, treino, arquitetura e exploração.</p>
-<p>A conclusão mais importante é metodológica: intervenções feitas só na camada de serving (por exemplo, reordenar resultados na hora de servir) são neutralizadas pelo próprio loop de aprendizado contínuo — o modelo "aprende" a desfazer o ajuste. Só correções em nível de arquitetura se sustentam ao longo do tempo. A intervenção isolada mais eficaz foi uma camada de exploração guiada por incerteza, usando uma cabeça SNGP (processo gaussiano com normalização espectral): ganho de 7,7% no engajamento com lançamentos novos já no primeiro dia, sem custo medível ao engajamento geral da home — mas às custas de uma redução na diversidade de artistas recomendados, um trade-off que a própria equipe reporta abertamente.</p>
-<figure class="chart">
-  <svg viewBox="0 0 320 170" role="img" aria-label="Engajamento com lançamentos novos no primeiro dia sobe de um índice 100 no grupo de controle para 107,7 com a camada de exploração guiada por incerteza (SNGP)">
-    <title>Engajamento com lançamentos no 1º dia: controle vs. exploração SNGP</title>
-    <line x1="30" y1="140" x2="290" y2="140" stroke="var(--hairline)" stroke-width="1"/>
-    <rect x="60" y="38" width="60" height="102" fill="var(--muted)" opacity="0.4"/>
-    <text x="90" y="32" text-anchor="middle" class="chart-val">100</text>
-    <text x="90" y="158" text-anchor="middle" class="chart-lbl">Grupo de controle</text>
-    <rect x="200" y="30" width="60" height="110" fill="var(--text)"/>
-    <text x="230" y="24" text-anchor="middle" class="chart-val">+7,7%</text>
-    <text x="230" y="158" text-anchor="middle" class="chart-lbl">Exploração SNGP</text>
-  </svg>
-  <figcaption>Índice de engajamento com lançamentos novos no primeiro dia. Google Research / YouTube Music, arXiv:2607.23749.</figcaption>
-</figure>
+<h3>Netflix testa "AI Discover": abas geradas por IA substituem a navegação tradicional para um grupo limitado nos EUA</h3>
+<p>Desde o início de novembro de 2026, a Netflix começou a testar o "AI Discover", uma camada de descoberta de catálogo que roda em paralelo à navegação tradicional por gêneros e filas de recomendação. A funcionalidade está limitada, por ora, a um grupo selecionado de assinantes nos EUA, com perfis em inglês, em TVs conectadas suportadas — perfis infantis são excluídos, e o usuário não escolhe entrar no teste: é alocado a ele ou não. Em vez de fileiras fixas, o usuário recebe temas gerados por IA como "Scare Me" ou "Quick Watches", cada um com um clipe de prévia, e pode refinar o resultado com um botão de "Tune Your Recommendations" ("ajustar suas recomendações").</p>
+<p>A própria Netflix enquadra o teste como "test kitchen" (cozinha de testes): a empresa não divulgou o tamanho do grupo nem uma data para expansão, e diz que o feedback dos usuários vai determinar quais ideias são mantidas — algumas das quais "podem chegar à experiência principal da Netflix", nas palavras da cobertura, mas sem garantia disso.</p>
 <span class="label">Como o mercado está aplicando</span>
-<p>A lição central vai muito além de música: em qualquer recomendador de produção com realimentação contínua — catálogo de streaming, feed de vídeo, vitrine de varejo —, reforços de novidade aplicados só na camada de serving tendem a ser reabsorvidos pelo próprio loop de treino, e correções duradouras exigem intervir na arquitetura ou na estratégia de exploração do modelo, não apenas no reranqueamento no momento de servir a recomendação. O trade-off explícito contra diversidade de artistas é um lembrete de que nenhuma dessas intervenções é gratuita — qualquer equipe de recomendação da Globoplay avaliando mecanismos parecidos de "boost" para conteúdo novo deveria medir o efeito colateral sobre a cauda longa do catálogo, não só o ganho no item impulsionado.</p>
+<p>É um exemplo direto e real do movimento que qualquer equipe de descoberta de conteúdo em streaming está discutindo agora: adicionar uma camada conversacional e generativa por cima do recomendador de filtragem colaborativa já existente, em vez de substituí-lo. O desenho do teste — grupo pequeno, sem opt-in do usuário, enquadrado explicitamente como experimento reversível — é um modelo replicável para qualquer plataforma (Globoplay incluída) que queira testar descoberta generativa sem comprometer a experiência da base toda caso o teste não funcione.</p>
 <div class="refs">
 <strong>Referências</strong>
 <ul>
-<li><a href="https://research.google/pubs/breaking-the-loop-an-empirical-comparison-of-strategies-for-novelty-and-freshness-in-youtube-music/">Google Research — "Breaking the Loop: An Empirical Comparison of Strategies for Novelty and Freshness in YouTube Music"</a></li>
-<li><a href="https://arxiv.org/pdf/2607.23749">arXiv:2607.23749</a></li>
+<li><a href="https://www.fox10tv.com/2026/11/06/netflix-rolls-out-new-ai-discover-tool-help-subscribers-find-what-watch/?outputType=amp">FOX10 News, 6 de novembro de 2026 — "Netflix rolls out new 'AI Discover' tool to help subscribers find what to watch"</a></li>
+<li><a href="https://www.tomsguide.com/entertainment/netflix/netflix-just-added-ai-discovery-as-test-kitchen-for-discovering-content-heres-how-to-find-and-use-it">Tom's Guide — "Netflix just added AI Discovery as 'test kitchen' for discovering content"</a></li>
 </ul>
 </div>
 </article>
 
 <article class="item">
-<h3>Anthropic fecha sua oferta pública inicial a US$ 83 por ação — a maior notícia da empresa na semana é financeira, não técnica</h3>
-<p>Em 18 de novembro de 2026, a Anthropic precificou sua oferta pública inicial em US$ 83,00 por ação de classe A, com início de negociação na Nasdaq Global Select Market (ticker "ANT") em 19 de novembro e fechamento previsto para 20 de novembro, sujeito às condições habituais de fechamento. A oferta total soma 980 milhões de ações — 956,35 milhões vendidas pela própria Anthropic e 23,65 milhões por acionistas existentes, com uma opção de 30 dias para os subscritores comprarem até 147 milhões de ações adicionais. A Anthropic não recebe proceeds pela venda das ações de acionistas existentes. Ao preço de precificação, a oferta primária da empresa sozinha representa aproximadamente US$ 79,4 bilhões — fazendo desta uma das maiores aberturas de capital do setor de tecnologia em 2026. Não houve, nesta janela, nenhum lançamento de modelo, paper de pesquisa ou post de segurança novo da Anthropic: a última novidade de produto continua sendo o Claude Fable 5.2 e Mythos 5.2, lançados em 9 de novembro e já cobertos na edição anterior.</p>
-<p class="caveat">Nota explícita: este é um marco corporativo e financeiro, não um avanço técnico — registramos porque o autor deste digest acompanha a Anthropic de forma recorrente, independentemente do tema da seção, sem forçar uma leitura técnica que os dados não sustentam.</p>
+<h3>Fox Corporation faz da Databricks sua plataforma de dados e IA, com recomendações de conteúdo ao vivo em menos de 200 milissegundos</h3>
+<p>Em 2 de novembro de 2026, a Fox Corporation e a Databricks anunciaram uma parceria estratégica de múltiplos anos que torna a Databricks a plataforma de escolha da Fox para dados, aplicações de IA e agentes em suas operações de esportes e streaming. A Fox está usando Lakebase (banco Postgres serverless da Databricks voltado a agentes de IA), Genie Code e Unity Gateway para construir aplicações e agentes de IA. Segundo o anúncio, o serviço de streaming FOX One usa machine learning com Lakebase para recomendar conteúdo ao vivo e sob demanda em menos de 200 milissegundos.</p>
+<p class="caveat">Nota de fonte: os números de latência e o enquadramento da parceria vêm do press release das próprias empresas, reproduzido por veículos de imprensa — não foram verificados de forma independente.</p>
 <span class="label">Como o mercado está aplicando</span>
-<p>Tornar-se uma empresa de capital aberto muda as obrigações de divulgação de uma forma que vale observar de perto justamente por conta do item anterior desta edição: a Anthropic tem histórico de publicar, voluntariamente, limites internos de segurança e métricas de aceleração de P&D — exatamente o tipo de dado que a METR citou como parcialmente redigido no relatório da Seção 1. Com acionistas públicos, divulgações e relações com investidores no jogo, vale acompanhar se o padrão de transparência voluntária da empresa sobre métricas internas de risco e capacidade muda — para mais ou para menos — depois da abertura de capital.</p>
+<p>A Fox — uma combinação de transmissão ao vivo (esportes) e streaming sob demanda — é um dos paralelos mais diretos disponíveis hoje para a situação da Globoplay, que enfrenta exatamente essa mesma combinação. A escolha de um banco operacional de baixa latência (Lakebase) como camada que alimenta recomendação em tempo real, em vez de depender só do data warehouse analítico tradicional, é a decisão de arquitetura que vale observar de perto.</p>
+<div class="refs">
+<strong>Referências</strong>
+<ul>
+<li><a href="https://www.storagenewsletter.com/?p=306182">StorageNewsletter, 2 de novembro de 2026 — "Fox Corporation Selects Databricks as Strategic Partner for Next-Generation Data and AI Platform"</a></li>
+</ul>
+</div>
+</article>
+
+<article class="item">
+<h3>Databricks leva o Lakebase Postgres para disponibilidade geral no Google Cloud, com suporte nativo a busca vetorial</h3>
+<p>Também em 2 de novembro de 2026, a Databricks anunciou a disponibilidade geral do Lakebase Postgres no Google Cloud — um banco Postgres totalmente gerenciado e serverless, com autoscaling até zero, branching instantâneo sem cópia de dados dos dados de produção, recuperação point-in-time, e suporte às extensões Postgres padrão, incluindo busca compatível com pgvector. Por compartilhar a mesma camada de armazenamento entre dados operacionais, analíticos e de IA, times evitam construir e manter pipelines de ETL só para sincronizar as duas camadas. O post cita um SLA de 99,99% para endpoints multi-zona de alta disponibilidade, escrita de 1 TB em menos de 5 minutos em teste, e o varejista brasileiro KaBuM! como caso de uso: o Lakebase funciona como a camada de memória de baixíssima latência da IA conversacional da empresa.</p>
+<span class="label">Como o mercado está aplicando</span>
+<p>Combinado com o item anterior sobre a Fox, o padrão fica claro: a Databricks está posicionando o Lakebase especificamente como a peça de infraestrutura operacional de baixa latência que falta entre o data warehouse/lakehouse analítico tradicional e aplicações de IA em tempo real — recomendação, personalização, agentes conversacionais —, com suporte a vetores embutido, sem precisar de um banco vetorial separado para esse tipo de carga.</p>
+<div class="refs">
+<strong>Referências</strong>
+<ul>
+<li><a href="https://databricks.com/blog/lakebase-postgres-now-generally-available-google-cloud">Databricks Blog, 2 de novembro de 2026 — "Lakebase Postgres Now Generally Available on Google Cloud"</a></li>
+</ul>
+</div>
+</article>
+
+<article class="item">
+<h3>Anthropic fecha sua oferta pública inicial a US$ 83 por ação — a maior notícia da empresa na semana continua sendo financeira</h3>
+<p>Em 18 de novembro de 2026, a Anthropic precificou sua oferta pública inicial em US$ 83,00 por ação de classe A, acima da faixa projetada, com início de negociação na Nasdaq Global Select Market (ticker "ANT") em 19 de novembro. Em 20 de novembro, a empresa anunciou o fechamento da oferta, incluindo o exercício total da opção dos subscritores de compra de ações adicionais — cerca de 147 milhões de ações — e o fechamento de uma colocação privada concorrente. A cobertura de imprensa diverge sobre o valor total captado: a cifra mais citada é de US$ 81,3 bilhões, enquanto a Boston Globe e a NPR relatam mais de US$ 100 bilhões ao somar a colocação privada, com a empresa avaliada em torno de US$ 1,5 trilhão. Na primeira sessão de negociação, as ações da Anthropic teriam fechado em US$ 97,17, alta de 17% sobre o preço de precificação — segundo cobertura secundária, não confirmado na fonte primária. Essa é a segunda semana consecutiva em que a maior novidade da Anthropic é financeira, não técnica: a última novidade de produto continua sendo o lançamento do Claude Fable 5.2 e Mythos 5.2, em 9 de novembro, já cobertos na edição anterior.</p>
+<span class="label">Como o mercado está aplicando</span>
+<p>Com acionistas públicos e obrigações de divulgação regulatória no jogo, vale observar se o padrão histórico da Anthropic de publicar voluntariamente métricas internas de segurança e capacidade (como os limites de aceleração de P&D que cobrimos há duas edições) muda — para mais rigor ou para mais cautela — agora que a empresa responde a investidores públicos e não só à sua própria política de divulgação.</p>
 <div class="refs">
 <strong>Referências</strong>
 <ul>
 <li><a href="https://www.anthropic.com/news/anthropic-prices-initial-public-offering">Anthropic, 18 de novembro de 2026 — "Anthropic Prices Initial Public Offering"</a></li>
+<li><a href="https://www.bostonglobe.com/2026/11/19/business/anthropic-sells-813-billion-worth-shares-worlds-largest-ipo/">The Boston Globe, 19 de novembro de 2026 — cobertura do fechamento e valor total captado</a></li>
 </ul>
 </div>
 </article>
 </section>
 
 <h2 class="section-title" id="sec3-pt"><span class="num">03</span>Mercado de Data Science no Brasil</h2>
-<p class="section-intro">Não encontramos pesquisa nova e verificável da USP ou da Unicamp nesta semana, nem uma nova rodada de resultados do State of Data Brazil — a edição mais recente com dados publicados é de maio de 2026, e a usamos como âncora, como prevê a própria regra deste digest, sinalizando a data claramente. Em contrapartida, temos um caso concreto, nomeado, de investimento em IA ligado a resultado financeiro de uma das maiores empresas brasileiras de software.</p>
+<p class="section-intro">Não houve, nesta semana, uma nova rodada de resultados do State of Data Brazil — a comunidade Data Hackers apenas reabriu a pesquisa 2026 para novas respostas, sem dados ainda publicados dessa rodada. Seguimos usando a edição de maio como âncora, como a própria regra deste digest prevê, e complementamos com o Barômetro de Empregos de IA 2026 da PwC Brasil. Também não encontramos pesquisa nova e verificável da USP ou da Unicamp nesta janela.</p>
 
 <article class="item">
-<h3>State of Data Brazil: 90% das empresas brasileiras já usam IA generativa, mas só 42% têm gasto estruturado em ferramentas pagas</h3>
-<p class="caveat">Nota de atualidade: os dados abaixo foram publicados em 8 de maio de 2026 pela Bain, com pesquisa de campo realizada entre 14 de outubro e 18 de dezembro de 2025 — fora da janela de três meses preferida nesta edição, mas a referência mais atual e completa disponível sobre o tema. Posts da newsletter Data Hackers sugerem que um novo ciclo da pesquisa já está em campo, mas não encontramos data de fechamento ou resultados publicados dessa nova edição.</p>
-<p>O State of Data Brazil, parceria entre a Bain & Company e a comunidade Data Hackers em seu quinto ano consecutivo, ouviu 3.200 respondentes brasileiros. O dado central: 90% das empresas já usam alguma forma de IA generativa, mas apenas 42% têm gasto estruturado e orçado especificamente em ferramentas pagas de IA, com foco declarado em produtividade e segurança. A pesquisa também relata que as empresas, em média, dobraram o investimento em IA frente ao ciclo anterior — sem que a Bain divulgasse, nas fontes que conseguimos acessar, o valor absoluto de referência para essa comparação.</p>
-<figure class="chart">
-  <svg viewBox="0 0 320 170" role="img" aria-label="90% das empresas brasileiras usam IA generativa, mas apenas 42% têm gasto estruturado em ferramentas pagas de IA">
-    <title>Uso de IA generativa vs. gasto estruturado em ferramentas pagas</title>
-    <line x1="30" y1="140" x2="290" y2="140" stroke="var(--hairline)" stroke-width="1"/>
-    <rect x="60" y="30" width="60" height="110" fill="var(--text)"/>
-    <text x="90" y="24" text-anchor="middle" class="chart-val">90%</text>
-    <text x="90" y="158" text-anchor="middle" class="chart-lbl">Usa IA generativa</text>
-    <rect x="200" y="89" width="60" height="51" fill="var(--muted)" opacity="0.4"/>
-    <text x="230" y="83" text-anchor="middle" class="chart-val">42%</text>
-    <text x="230" y="158" text-anchor="middle" class="chart-lbl">Gasto estruturado</text>
-  </svg>
-  <figcaption>State of Data Brazil, Bain &amp; Company + Data Hackers, publicado em maio de 2026.</figcaption>
-</figure>
+<h3>State of Data Brazil: a nova rodada da pesquisa reabriu para respostas, mas os únicos dados ainda disponíveis são os de maio</h3>
+<p class="caveat">Nota de atualidade: os dados abaixo foram publicados em 8 de maio de 2026 pela Bain & Company, com pesquisa de campo realizada entre 14 de outubro e 18 de dezembro de 2025 — a mesma referência já usada na edição anterior, fora da janela de três meses preferida aqui. A newsletter da comunidade Data Hackers confirma que uma nova edição do State of Data Brazil 2026 está em campo e oferece o "Guia Data Hackers de Carreira + Salários 2026" a quem responde, mas não encontramos nenhum resultado numérico publicado dessa nova rodada.</p>
+<p>O State of Data Brazil, parceria entre a Bain & Company e a comunidade Data Hackers, ouviu 3.200 respondentes brasileiros. O dado central permanece: 90% das empresas já usam alguma forma de IA generativa, mas apenas 42% têm gasto estruturado e orçado especificamente em ferramentas pagas de IA, com foco declarado em produtividade e segurança. Sem um ciclo novo de resultados publicados, esse continua sendo o retrato mais completo disponível do mercado brasileiro de dados.</p>
 <span class="label">Como o mercado está aplicando</span>
-<p>A distância de 48 pontos entre "usa IA" e "tem gasto estruturado" é o número a observar para quem precisa justificar orçamento de ferramentas de IA internamente: boa parte da adoção de IA generativa em empresas brasileiras hoje ainda é informal — uso individual ou de equipe sem provisionamento orçamentário formal, o chamado "shadow AI" — e não gasto efetivamente orçado e aprovado. Historicamente, esse tipo de lacuna só se fecha quando times de segurança e compliance entram no processo, o que combina com o próprio enquadramento da Bain para os 42%, que já cita segurança como motivação explícita do gasto estruturado.</p>
+<p>Enquanto a nova rodada não publica resultados, a lição prática da edição de maio continua valendo para quem precisa justificar orçamento de ferramentas de IA internamente: a distância de 48 pontos entre "usa IA" e "tem gasto estruturado" sugere que boa parte da adoção ainda é informal — uso individual sem provisionamento orçamentário formal — e não gasto efetivamente aprovado. Vale acompanhar se a rodada 2026, com pesquisa de campo mais recente, mostra essa distância encolhendo.</p>
 <div class="refs">
 <strong>Referências</strong>
 <ul>
@@ -223,65 +236,82 @@ h2.section-title.archive-title{margin-top:56px;}
 </article>
 
 <article class="item">
-<h3>TOTVS amplia investimento em agentes de IA depois de um terceiro trimestre mais lucrativo</h3>
-<p>Em comentários ligados à divulgação dos resultados do terceiro trimestre de 2026 — com lucro ajustado 8,8% maior na comparação anual —, o CEO da TOTVS, maior empresa brasileira de software de gestão, confirmou ampliação do investimento da companhia em agentes de inteligência artificial, com foco declarado em automatizar tarefas de contabilidade e folha de pagamento. As fontes disponíveis não divulgam um valor específico em reais para esse investimento — um ponto que sinalizamos explicitamente, já que, sem o número, o caso não pode ainda ser comparado ao investimento de R$ 24 bilhões do iFood que cobrimos na edição anterior.</p>
+<h3>Vagas que exigem IA quase triplicam no Brasil entre 2024 e 2025, segundo a PwC</h3>
+<p class="caveat">Nota de atualidade: o Barômetro de Empregos de IA 2026 da PwC Brasil foi publicado em 6 de agosto de 2026 — pouco além da janela de três meses preferida aqui, mas é o dado dedicado mais substancial encontrado sobre contratação ligada a IA no país.</p>
+<p>O estudo, que analisou mais de um bilhão de anúncios de vagas em seis continentes com dados brasileiros fornecidos pela Lightcast, encontra que vagas exigindo competências em IA no Brasil saltaram de aproximadamente 63 mil em 2024 para 182 mil em 2025 — a fatia dessas vagas no total de anúncios do país subiu de 1,1% para 3,6%. O setor de tecnologia, mídia e telecomunicações concentra a maior parcela dessas vagas. O quartil de ocupações mais exposto à IA respondeu por 2,5 milhões de vagas em 2025, cerca de quatro vezes mais que o quartil menos exposto.</p>
+<figure class="chart">
+  <svg viewBox="0 0 320 170" role="img" aria-label="Vagas de emprego que exigem conhecimento de IA no Brasil sobem de 63 mil em 2024 para 182 mil em 2025">
+    <title>Vagas que exigem IA no Brasil: 2024 vs. 2025</title>
+    <line x1="30" y1="140" x2="290" y2="140" stroke="var(--hairline)" stroke-width="1"/>
+    <rect x="60" y="102" width="60" height="38" fill="var(--muted)" opacity="0.4"/>
+    <text x="90" y="96" text-anchor="middle" class="chart-val">63 mil</text>
+    <text x="90" y="158" text-anchor="middle" class="chart-lbl">2024</text>
+    <rect x="200" y="30" width="60" height="110" fill="var(--text)"/>
+    <text x="230" y="24" text-anchor="middle" class="chart-val">182 mil</text>
+    <text x="230" y="158" text-anchor="middle" class="chart-lbl">2025</text>
+  </svg>
+  <figcaption>Vagas exigindo competências em IA no Brasil. PwC, Barômetro de Empregos de IA 2026, agosto de 2026.</figcaption>
+</figure>
 <span class="label">Como o mercado está aplicando</span>
-<p>O valor do caso está em ser um exemplo nomeado e verificável de uma companhia brasileira de capital aberto conectando aumento de investimento em IA diretamente a um trimestre mais lucrativo, em vez de anunciá-lo como aposta especulativa de longo prazo — um argumento útil para quem precisa defender internamente que investimento em IA pode ser justificado por retorno already comprovado, não só por promessa futura, ainda que, neste caso específico, falte o número que tornaria esse argumento auditável.</p>
+<p>O crescimento de quase 3x em um ano, mesmo com a fatia ainda pequena do mercado total (3,6%), indica que a demanda por competências em IA no Brasil está concentrada e acelerando dentro de um grupo relativamente pequeno de funções — o que combina com o achado do State of Data Brazil de que a maior parte da adoção de IA generativa em empresas ainda é informal: a demanda por gente que sabe aplicar IA está crescendo mais rápido do que a maturidade organizacional para orçar isso de forma estruturada.</p>
 <div class="refs">
 <strong>Referências</strong>
 <ul>
-<li><a href="https://www.cnnbrasil.com.br/economia/ceo-da-totvs-ampliamos-investimentos-para-ia/">CNN Brasil — "CEO da TOTVS: 'Ampliamos investimentos para IA'"</a></li>
+<li><a href="https://www.pwc.com.br/pt/estudos/servicos/consultoria-negocios/2026/barometro-de-empregos-de-ia-2026.html">PwC Brasil, 6 de agosto de 2026 — "Barômetro de Empregos de IA 2026"</a></li>
 </ul>
 </div>
 </article>
 
 <h2 class="section-title" id="sec4-pt"><span class="num">04</span>Tendências de ferramentas e soluções</h2>
-<p class="section-intro">Uma pesquisa com 500 líderes técnicos expõe a distância entre o discurso de maturidade em IA e a capacidade real de medir retorno — o mesmo padrão de lacuna que vimos no survey da LangChain na edição anterior, agora numa camada diferente da pilha —, e o PyTorch 2.15 troca peças centrais de sua infraestrutura de treino distribuído. Não encontramos, nesta janela, nenhuma novidade verificável em bancos vetoriais nem em disputa de participação de mercado entre data warehouses/lakehouses — registramos essas lacunas explicitamente.</p>
+<p class="section-intro">A Databricks publica um índice próprio e detalhado sobre adoção de modelos de IA em empresas, com números que mostram os modelos de peso aberto crescendo rápido dentro de ambientes corporativos. E a consolidação entre orquestradores de dados pós-Airflow, anunciada em julho, continua sem data de fechamento confirmada.</p>
 
 <article class="item">
-<h3>Pesquisa com 500 líderes técnicos: 68% dizem ter maturidade em IA, mas só 28% conseguem comprovar o retorno em números</h3>
-<p class="caveat">Nota sobre a fonte: a pesquisa é patrocinada pela Komprise, fornecedora de software de preparação de dados, o que pode inflar a ênfase dada à falta de preparo de dados como barreira à IA — tratamos os números como indicativos de um fornecedor interessado, não como pesquisa neutra. O site da Komprise e a cobertura do HPCwire/BigDataWire estavam bloqueados pela rede deste ambiente de execução; os números abaixo foram cruzados entre múltiplas coberturas secundárias independentes (SD Times, Blocks and Files, CFO Dive) que citam o mesmo relatório primário.</p>
-<p>A pesquisa "State of Unstructured Data and AI" da Komprise, com 500 líderes técnicos de empresas com mais de 1.000 funcionários, levantada em setembro de 2026 e publicada em 15 de outubro de 2026, encontra uma distância marcante entre percepção e realidade: 68% das organizações se dizem maduras ou quase maduras em IA, mas apenas 28% conseguem efetivamente quantificar o retorno sobre esse investimento. Na camada de dados que sustenta essa IA, o quadro é parecido: só 4% das organizações têm mais de 70% dos seus dados não estruturados prontos para uso em lakehouse e analytics, e apenas 24% passam da marca de 50%.</p>
+<h3>Índice da Databricks: modelos de peso aberto saltam de 7,3% para 30,9% do tráfego de tokens corporativos em quatro meses</h3>
+<p class="caveat">Nota de fonte: os dados vêm do próprio Unity Gateway da Databricks — uso agregado e anonimizado na plataforma da empresa, não participação de mercado global. Trate os números como uma amostra de um fornecedor, não como pesquisa neutra de mercado.</p>
+<p>Publicado em 16 de novembro de 2026, o "Databricks AI Index" é um recurso público e atualizado semanalmente sobre adoção de modelos de IA, padrões de gasto e desempenho de agentes de código em empresas, com dados agregados do Unity Gateway cobrindo 20 de julho a 7 de novembro de 2026. O achado central: a fatia de tokens corporativos atendida por modelos de peso aberto subiu de 7,3% em julho para 30,9% em novembro — mais que quadruplicou em menos de quatro meses. No mesmo período, a concentração em um único fornecedor caiu de 64% das empresas usando apenas um provedor em julho para 28% em novembro, à medida que o uso de múltiplos provedores cresceu. Do lado dos modelos proprietários, o lançamento do Claude Opus 5.5 elevou sua fatia de 7,2% para 37,9% em seis semanas, levando a fatia total da Anthropic de 57,6% para 68,8%.</p>
+<p>O índice também compara custo por tarefa entre agentes de código com desempenho equivalente: GPT-6 Luna e Claude Opus 5.5 empataram em 89,1% de taxa de sucesso, mas Luna custou em média US$ 0,05 por tarefa contra US$ 1,62 do Opus 5.5 — cerca de 32 vezes menos. O Gemini 3.8 Flash, apesar do preço baixo por token, usou em média 140 turnos por tarefa e acabou custando US$ 11,97 por tarefa, um dos mais caros do índice — evidência de que preço por token isoladamente não prevê custo real por tarefa.</p>
 <figure class="chart">
-  <svg viewBox="0 0 320 170" role="img" aria-label="68% das organizações dizem ter maturidade em IA, mas apenas 28% conseguem quantificar o retorno sobre esse investimento">
-    <title>Maturidade em IA declarada vs. retorno quantificado</title>
+  <svg viewBox="0 0 320 170" role="img" aria-label="Fatia de tokens corporativos atendida por modelos de peso aberto sobe de 7,3% em julho para 30,9% em novembro de 2026">
+    <title>Fatia de tokens corporativos em modelos de peso aberto</title>
     <line x1="30" y1="140" x2="290" y2="140" stroke="var(--hairline)" stroke-width="1"/>
-    <rect x="60" y="30" width="60" height="110" fill="var(--text)"/>
-    <text x="90" y="24" text-anchor="middle" class="chart-val">68%</text>
-    <text x="90" y="158" text-anchor="middle" class="chart-lbl">Dizem ter maturidade</text>
-    <rect x="200" y="95" width="60" height="45" fill="var(--muted)" opacity="0.4"/>
-    <text x="230" y="89" text-anchor="middle" class="chart-val">28%</text>
-    <text x="230" y="158" text-anchor="middle" class="chart-lbl">Quantificam retorno</text>
+    <rect x="60" y="114" width="60" height="26" fill="var(--muted)" opacity="0.4"/>
+    <text x="90" y="108" text-anchor="middle" class="chart-val">7,3%</text>
+    <text x="90" y="158" text-anchor="middle" class="chart-lbl">Julho de 2026</text>
+    <rect x="200" y="30" width="60" height="110" fill="var(--text)"/>
+    <text x="230" y="24" text-anchor="middle" class="chart-val">30,9%</text>
+    <text x="230" y="158" text-anchor="middle" class="chart-lbl">Novembro de 2026</text>
   </svg>
-  <figcaption>Komprise, "State of Unstructured Data and AI", outubro de 2026.</figcaption>
+  <figcaption>Fatia de tokens corporativos no Unity Gateway atendida por modelos de peso aberto. Databricks AI Index, 16 de novembro de 2026.</figcaption>
 </figure>
 <span class="label">Como o mercado está aplicando</span>
-<p>Esse resultado espelha quase exatamente o padrão que o survey "State of Agent Engineering" da LangChain encontrou na edição anterior para agentes de IA em produção: o freio de adoção migrou de custo para confiabilidade e, agora, para capacidade de medição. Vistos juntos, os dois surveys — cobrindo camadas diferentes da pilha, agentes de um lado e dados não estruturados do outro — sugerem que o gargalo real da maturidade em IA corporativa hoje não é modelo nem ferramenta, é instrumentação: a maioria das organizações ainda não tem como provar, com números, o retorno do que já afirma ter adotado.</p>
+<p>A combinação dos dois números — mais peso aberto, menos dependência de um único fornecedor — descreve uma tendência concreta de des-commoditização do fornecedor de modelo dentro de empresas: times de plataforma de IA estão ativamente diversificando a stack para evitar lock-in, e o critério de escolha já não é só "qual modelo pontua mais alto", mas custo real por tarefa completada, que o próprio índice mostra variar em mais de 300x entre opções de desempenho equivalente.</p>
 <div class="refs">
 <strong>Referências</strong>
 <ul>
-<li><a href="https://sdtimes.com/companies-are-collecting-more-unstructured-data-and-spending-more-to-manage-it-amid-mounting-ai-challenges/">SD Times, outubro de 2026 — cobertura do relatório "State of Unstructured Data and AI" da Komprise</a></li>
-<li><a href="https://www.blocksandfiles.com/data-management/2026/10/19/komprise-ai-needs-ai-ready-data-and-there-isnt-enough-of-it/5303841">Blocks and Files, 19 de outubro de 2026 — "Komprise: AI needs AI-ready data, and there isn't enough of it"</a></li>
+<li><a href="https://www.databricks.com/blog/introducing-databricks-ai-index-state-enterprise-ai-tokenomics">Databricks Blog, 16 de novembro de 2026 — "Introducing the Databricks AI Index: The State of Enterprise AI Tokenomics"</a></li>
 </ul>
 </div>
 </article>
 
 <article class="item">
-<h3>PyTorch 2.15 troca o backend padrão de treino distribuído e otimiza decodificação de baixa precisão em GPUs Blackwell</h3>
-<p>Lançado em 28 de outubro de 2026, com 3.117 commits de 583 contribuidores desde a versão 2.14, o PyTorch 2.15 torna padrão, para todo grupo de processos NCCL, um backend NCCL reescrito — a mudança de maior impacto da versão para quem roda treino distribuído em escala, já que passa a valer automaticamente em qualquer pipeline que use essa comunicação, sem alteração de código por parte do time. A versão também acelera a decodificação em baixa precisão (NVFP4) em GPUs Blackwell, incorporando a desquantização diretamente dentro do próprio kernel GEMM para reduzir o número de kernels lançados por camada — um ganho de eficiência que vem da arquitetura do kernel, não de paralelismo adicional.</p>
-<p class="caveat">Nota sobre um número específico: uma cobertura secundária (AlphaSignal) cita ganho de 1,32 a 1,34 vezes no throughput de decodificação para modelos MoE via um novo caminho `grouped_mm`, mas não conseguimos confirmar esse número diretamente nas notas oficiais de release, já que pytorch.org estava bloqueado pela rede deste ambiente de execução — tratamos essa cifra como citação secundária, não verificada.</p>
+<h3>Prefect absorve a Dagster Labs, consolidando dois dos orquestradores mais usados depois do Airflow — mas o fechamento do negócio ainda não tem data confirmada</h3>
+<p class="caveat">Nota de atualidade: o acordo foi anunciado em 13 de julho de 2026 — bem fora da janela de três meses preferida aqui —, mas é incluído porque uma análise independente de 6 de novembro de 2026 aponta que o fechamento do negócio ainda não havia sido confirmado até aquela data, tornando este o desenvolvimento mais atual disponível sobre consolidação de orquestradores de dados.</p>
+<p>A Prefect anunciou em julho que concordou em adquirir a Dagster Labs, criadora do orquestrador Dagster — reunindo sob um único dono as duas alternativas mais adotadas ao Airflow no espaço de orquestração de dados e ML. Pelos termos divulgados, Dagster e Dagster+ mantêm nome, licença open source e roadmap próprios, com preços inalterados tanto para Dagster+ quanto para Prefect Cloud; cerca de 40 pessoas do time da Dagster se juntam à Prefect, incluindo os fundadores Nick Schrock e Pete Hunt, que passam a atuar como conselheiros estratégicos. Os termos financeiros do negócio não foram divulgados.</p>
+<p>Uma análise independente publicada em 6 de novembro de 2026 encontrou inconsistência entre as próprias páginas da Dagster sobre o status do negócio — uma página de preços já tratava o negócio como concluído, enquanto a FAQ para clientes sugeria que o fechamento ainda estava "nas próximas semanas". Não encontramos, até a data de fechamento desta edição, um anúncio datado confirmando o fechamento formal da aquisição.</p>
 <span class="label">Como o mercado está aplicando</span>
-<p>Para times que rodam jobs grandes de treino distribuído, uma troca de backend padrão é exatamente o tipo de mudança que passa despercebida nas notas de release, mas pode alterar throughput e estabilidade observados sem que o time tenha mudado uma linha de código próprio — vale reexecutar benchmarks das pipelines de treino já existentes depois do upgrade, em vez de assumir paridade de desempenho com a versão anterior.</p>
+<p>Para equipes de dados avaliando orquestradores hoje, a mensagem prática de ambas as empresas é a de continuidade: nenhuma mudança imediata em preço, licenciamento ou suporte para quem já usa Dagster ou Prefect. Mas a consolidação de dois dos projetos mais influentes do pós-Airflow sob a mesma empresa é o tipo de movimento que reduz, a médio prazo, a quantidade de alternativas de orquestração genuinamente independentes no mercado — vale a pena monitorar se o roadmap técnico dos dois produtos realmente permanece separado como prometido, ou converge com o tempo.</p>
 <div class="refs">
 <strong>Referências</strong>
 <ul>
-<li><a href="https://dev-discuss.pytorch.org/t/pytorch-2-15-0-general-availability/3470">PyTorch Dev Discuss, 28 de outubro de 2026 — "PyTorch 2.15.0 General Availability"</a></li>
+<li><a href="https://thenewstack.io/prefect-acquires-dagster-orchestrator/">The New Stack, julho de 2026 — "Prefect Acquires Dagster Orchestrator"</a></li>
+<li><a href="https://www.getorchestra.io/guides/dagster-acquisition">Orchestra, 6 de novembro de 2026 — análise independente sobre o status do fechamento do negócio</a></li>
 </ul>
 </div>
 </article>
 
 <h2 class="section-title archive-title">Relatórios anteriores</h2>
 <ul class="archive-list">
+<li><a href="archive/2026-11-20.html">20 de novembro de 2026</a></li>
 <li><a href="archive/2026-11-13.html">13 de novembro de 2026</a></li>
 <li><a href="archive/2026-11-06.html">6 de novembro de 2026</a></li>
 <li><a href="archive/2026-10-30.html">30 de outubro de 2026</a></li>
@@ -299,7 +329,7 @@ h2.section-title.archive-title{margin-top:56px;}
 </ul>
 
 <div class="methodology">
-<strong>Nota metodológica.</strong> Este digest é produzido semanalmente por um agente de pesquisa que busca ativamente fontes primárias — papers acadêmicos no arXiv, blogs de pesquisa e engenharia de empresas de referência, universidades e surveys de mercado — em vez de responder de memória. Toda afirmação não trivial é acompanhada de um link verificável. Nesta edição, o acesso direto por fetch de página completa funcionou para anthropic.com e research.google, mas foi bloqueado pela rede do ambiente de execução para komprise.com, hpcwire.com, pytorch.org e metr.org; os números citados desses domínios foram confirmados por cruzamento entre coberturas secundárias independentes que citam o mesmo conteúdo primário e concordam entre si. Dois pontos de dado são mais antigos que a janela preferencial de três meses — o paper "Breaking the Loop" do Google Research sobre YouTube Music (arXiv, submetido por volta de julho de 2026) e o relatório State of Data Brazil da Bain (publicado em maio de 2026) — e isso é sinalizado explicitamente nos respectivos textos, por serem, segundo nossa pesquisa, as referências mais atuais e substanciais disponíveis sobre os temas nesta data. Alguns números têm fontes conflitantes ou não confirmadas e foram sinalizados como tal: a fração atribuída à IA na aceleração de P&D da Anthropic segundo a METR (estimativa de alta incerteza pela própria METR), o ganho de throughput de decodificação do PyTorch 2.15 (citado apenas por fonte secundária), e o valor absoluto de base usado pela Bain para afirmar que empresas "dobraram" o investimento em IA. Não encontramos, nesta semana, nenhuma pesquisa nova da USP ou da Unicamp, nenhuma publicação do Netflix Research ou do Netflix TechBlog sobre recomendação ou personalização, nenhum anúncio do Databricks Blog especificamente sobre mídia ou streaming, e nenhuma novidade verificável em bancos de dados vetoriais ou em disputa de participação de mercado entre data warehouses/lakehouses — preferimos registrar essas lacunas explicitamente a forçar uma notícia que não existe.
+<strong>Nota metodológica.</strong> Este digest é produzido semanalmente por um agente de pesquisa que busca ativamente fontes primárias — papers acadêmicos no arXiv, blogs de pesquisa e engenharia de empresas de referência, universidades e surveys de mercado — em vez de responder de memória. Toda afirmação não trivial é acompanhada de um link verificável. Nesta edição, o acesso direto por fetch de página completa funcionou para research.google, anthropic.com e databricks.com, mas foi bloqueado pela rede do ambiente de execução para arxiv.org, netflixtechblog.com, techblog.netflix.com, dagster.io, towardsdatascience.com e www.datahackers.news; os números citados desses domínios foram obtidos por meio de buscas que indexam resumos, legendas de figura e cobertura secundária, e sinalizados como tal quando a confirmação direta não foi possível. Três pontos de dado são mais antigos que a janela preferencial de três meses — a edição de maio de 2026 do State of Data Brazil (Bain + Data Hackers), o Barômetro de Empregos de IA 2026 da PwC Brasil (agosto de 2026) e o anúncio de julho de 2026 da aquisição da Dagster Labs pela Prefect — e isso é sinalizado explicitamente nos respectivos textos, por serem, segundo nossa pesquisa, as referências mais atuais e substanciais disponíveis sobre os temas nesta data. Um número é tratado como não verificado por vir apenas de um agregador secundário (alphaxiv) sem confirmação contra o PDF completo do paper de decodificação especulativa. Não encontramos, nesta semana, nenhuma pesquisa nova e verificável da USP ou da Unicamp, nenhuma publicação do Netflix Research especificamente sobre recomendação ou personalização, nem resultados numéricos novos da rodada 2026 do State of Data Brazil, que apenas reabriu para respostas — preferimos registrar essas lacunas explicitamente a forçar uma notícia que não existe.
 </div>
 
 <div class="contact">
@@ -317,212 +347,242 @@ h2.section-title.archive-title{margin-top:56px;}
 
 <header class="report-header">
   <h1>Trends in Data Science, Machine Learning and Applied AI</h1>
-  <p class="dek">A METR report, built with access to Anthropic's internal data, suggests the company may have crossed its own internal AI R&D acceleration safety threshold back in July — with most of the most informative evidence redacted before publication. At YouTube Music, Google Research shows how a continuously-trained recommender falls into a popularity loop that suppresses new releases, and what actually fixes it. And Anthropic closed its initial public offering this Friday, at $83 per share, raising roughly $81.3 billion — the company's biggest news this week is financial, not technical.</p>
+  <p class="dek">Google Research publishes, in the same week, a rework of transformer residual connections that cuts the number of layers needed for the same quality by up to 29%, and a framework exposing a systematic gap in LLM assistants' social reasoning. Netflix tests an AI-generated catalog discovery layer with a limited group of US users, while Fox Corporation names Databricks its data and AI platform for streaming. And Anthropic closes the week as a public company, with shares priced at $83.</p>
 </header>
 
 <div class="byline">
   <div class="avatar">RG</div>
   <div>
     <div class="name">Ri Gonçalves</div>
-    <div class="sub"><a href="https://goncalvesrd.github.io/ds-trends/">goncalvesrd.github.io/ds-trends</a> · November 20, 2026</div>
+    <div class="sub"><a href="https://goncalvesrd.github.io/ds-trends/">goncalvesrd.github.io/ds-trends</a> · November 27, 2026</div>
   </div>
 </div>
 
 <nav class="toc">
   <p class="toc-title">In this issue</p>
   <ol>
-    <li><a href="#sec1-en">General trends in Data Science / ML / applied AI</a> — METR finds Anthropic may have crossed its own AI R&D acceleration safety threshold back in July, with much of the evidence redacted, and Google Research proposes a structured method for defining the boundaries of subjective classification categories with AI's help.</li>
-    <li><a href="#sec2-en">Streaming and Globoplay's competitors</a> — Google Research shows how to break a YouTube Music recommender out of a popularity loop that suppresses new releases, and Anthropic closes its initial public offering — with no new publication from Netflix Research, the Netflix TechBlog or the Databricks Blog on streaming or media in this window.</li>
-    <li><a href="#sec3-en">The Data Science market in Brazil</a> — the State of Data Brazil report (Bain + Data Hackers) remains the most complete reference on generative AI adoption in the country, even though it was published in May, and TOTVS confirms expanded AI agent investment after a more profitable third quarter.</li>
-    <li><a href="#sec4-en">Trends in tools and solutions</a> — a survey of 500 technical leaders finds a wide gap between companies that claim AI maturity and those that can prove a return in numbers, and PyTorch 2.15 swaps its default distributed-training backend.</li>
+    <li><a href="#sec1-en">General trends in Data Science / ML / applied AI</a> — Google Research proposes replacing fixed residual connections with learned routing between layers, cutting the layers a transformer needs by up to 29%, and shows that AI assistants reason worse about social conflicts when they only hear one side's account; a separate paper repurposes speculative decoding as an accuracy lever for long-horizon agents.</li>
+    <li><a href="#sec2-en">Streaming and Globoplay's competitors</a> — Netflix tests an AI-generated discovery tab on connected TVs in the US, Fox Corporation makes Databricks its data and AI platform for streaming and sports with sub-200-millisecond recommendations, and Anthropic closes the week as a public company.</li>
+    <li><a href="#sec3-en">Data Science market in Brazil</a> — with no new round of State of Data Brazil results this week (the 2026 survey only reopened for responses), we again use the May edition as our anchor and add PwC's AI Jobs Barometer, which shows AI-required job postings nearly tripling in Brazil between 2024 and 2025.</li>
+    <li><a href="#sec4-en">Tool and platform adoption trends</a> — Databricks' internal index shows open-weight models jumping from 7.3% to 30.9% of enterprise token traffic in four months, and Prefect absorbs Dagster Labs, consolidating two of the most-used post-Airflow orchestrators under one owner.</li>
   </ol>
 </nav>
 
-<h2 class="section-title" id="sec1-en"><span class="num">01</span>General trends in Data Science, Machine Learning and applied AI</h2>
-<p class="section-intro">Two signals of a very different nature: on one hand, an external, partly redacted measurement of a major AI company's own ability to accelerate its research using AI; on the other, a reproducible method for an unglamorous but universal problem in any labeling pipeline — defining where a subjective category ends. A direct counterpoint to the optimism about R&D automation we saw in AIRS-Bench in the previous edition.</p>
+<h2 class="section-title" id="sec1-en"><span class="num">01</span>General Trends in Data Science, Machine Learning and Applied AI</h2>
+<p class="section-intro">Two Google Research papers published in the same week tackle very different problems — training efficiency and conversational-assistant reliability — but share a pattern: the meaningful gains come from changing the architecture or the evaluation protocol, not from scaling what already exists. A third paper, on long-horizon agents, repurposes an infrastructure technique (speculative decoding) as an accuracy lever.</p>
 
 <article class="item">
-<h3>METR: Anthropic may have crossed its own AI R&D acceleration safety threshold back in July — with most of the most informative evidence redacted</h3>
-<p>Published on November 5, 2026, METR's report (an independent AI-capability evaluator) was built with access to Anthropic's internal data going back to August 2026. The central metric measures acceleration in the pace of capability gains on well-specified benchmark tasks, relative to an earlier baseline period — not how fast a model responds, but how much faster the research itself is moving because AI has been folded into the process. The headline number: an acceleration factor of roughly 1.9x (some coverage cites 1.97x) attributed to Anthropic's own use of AI in its research — with METR classifying the share attributed to AI (about 80% of the total acceleration) as a highly uncertain estimate.</p>
-<p>The result is sensitive to methodology: including other AI labs' models in the calculation drops the factor to about 1.4x. Anthropic's own public August 2026 report said the acceleration was "below 2x" — the company's internal safety threshold for this indicator — while the unredacted number METR obtained was reportedly 1.97x, suggesting the threshold may have been crossed around July 15, 2026. METR itself says Anthropic redacted "the majority of the evidence METR found most informative"; Anthropic says the redaction avoids helping competitors.</p>
+<h3>Google Research replaces fixed residual connections with learned routing, cutting a transformer's layer count by up to 29%</h3>
+<p>Published November 23, 2026 on the Google Research blog, "Supercharging Transformer Residual Connections" tackles a structural problem in deep networks: the standard residual connection adds each layer's output to its input, giving every prior representation equal weight. In very deep transformers, this dilutes high-resolution features learned in early layers — the network has to recompute them, wasting capacity and slowing training. The proposed method, DeepCrossAttention (DCA), replaces the fixed sum with two mechanisms: dynamic layer routing, where mixing weights are computed per token from a learned base plus an input-dependent projection; and depth-wise cross-attention, where each token attends to the outputs of earlier layers instead of attending to other tokens, directly retrieving whichever feature it needs from any depth.</p>
+<p>On the C4 and LM1B benchmarks, DCA matched standard-transformer quality using up to 5x fewer training steps. For the same training budget, it reached lower perplexity than the standard architecture and baselines such as Hyper-Connections. On LM1B, to reach perplexity below 14, a standard transformer needed 42 layers versus 30 for DCA — a 29% reduction in depth and parameters, with the method adding less than 0.2% to total parameter count. One practical detail: DCA can be initialized to behave like a standard residual network, which lets it be applied to an already pretrained model — in the reported experiment, this cut perplexity by 0.19, versus just 0.02 for continuing standard training for the same amount of time.</p>
 <figure class="chart">
-  <svg viewBox="0 0 320 170" role="img" aria-label="AI R&D acceleration factor: 1.4x across all AI developers, versus 1.9x attributed specifically to Anthropic's own AI use">
-    <title>AI R&D acceleration: all developers vs. attributed to Anthropic</title>
+  <svg viewBox="0 0 320 170" role="img" aria-label="To reach perplexity below 14 on the LM1B benchmark, a standard transformer needs 42 layers, versus 30 for DeepCrossAttention">
+    <title>Layers needed for perplexity &lt;14 on LM1B</title>
     <line x1="30" y1="140" x2="290" y2="140" stroke="var(--hairline)" stroke-width="1"/>
-    <rect x="60" y="59" width="60" height="81" fill="var(--muted)" opacity="0.4"/>
-    <text x="90" y="53" text-anchor="middle" class="chart-val">1.4x</text>
-    <text x="90" y="158" text-anchor="middle" class="chart-lbl">All developers</text>
-    <rect x="200" y="30" width="60" height="110" fill="var(--text)"/>
-    <text x="230" y="24" text-anchor="middle" class="chart-val">1.9x</text>
-    <text x="230" y="158" text-anchor="middle" class="chart-lbl">Attributed to Anthropic</text>
+    <rect x="60" y="30" width="60" height="110" fill="var(--muted)" opacity="0.4"/>
+    <text x="90" y="24" text-anchor="middle" class="chart-val">42</text>
+    <text x="90" y="158" text-anchor="middle" class="chart-lbl">Standard transformer</text>
+    <rect x="200" y="61" width="60" height="79" fill="var(--text)"/>
+    <text x="230" y="55" text-anchor="middle" class="chart-val">30</text>
+    <text x="230" y="158" text-anchor="middle" class="chart-lbl">DeepCrossAttention</text>
   </svg>
-  <figcaption>AI R&D acceleration factor, per METR, November 2026.</figcaption>
+  <figcaption>Layers needed for perplexity &lt;14 on LM1B. Google Research, November 23, 2026.</figcaption>
 </figure>
 <span class="label">How the market is applying this</span>
-<p>The contrast with AIRS-Bench, which we covered in the previous edition, is direct: while an independent benchmark shows AI agents beating human researchers on only 4 of 20 real ML research tasks, Anthropic reports a near-2x acceleration in its own R&D from AI use — but that second metric is self-reported, partly redacted, and sensitive to methodology by a nearly 40% swing (1.4x to 1.9x). For anyone assessing how real AI-driven R&D automation already is, the lesson is to weight external, auditable evaluations — what METR itself tries to be — more heavily, and to treat internal acceleration figures, even from historically transparent labs, with the skepticism any partly redacted metric demands.</p>
+<p>For any team training or fine-tuning large models, the number that matters is training steps, not just parameter count: a gain of up to 5x in training efficiency, with under 0.2% parameter overhead, changes the cost calculus for architecture experimentation. The ability to "retrofit" the method onto an already-pretrained checkpoint is the most practical detail: it means organizations with models already in production don't need to retrain from scratch to capture part of the gain, lowering the adoption barrier for an architectural change that would normally require starting training over.</p>
 <div class="refs">
 <strong>References</strong>
 <ul>
-<li><a href="https://the-decoder.com/metr-finds-anthropic-may-have-crossed-its-own-ai-acceleration-warning-threshold-back-in-july/">The Decoder, November 5, 2026 — "METR finds Anthropic may have crossed its own AI acceleration warning threshold back in July"</a></li>
-<li><a href="https://cybernews.com/ai-news/anthropic-redacted-report/">Cybernews — coverage of METR's report on data Anthropic partly redacted</a></li>
+<li><a href="https://research.google/blog/supercharging-transformer-residual-connections/">Google Research, November 23, 2026 — "Supercharging Transformer Residual Connections"</a></li>
 </ul>
-<p class="caveat">Access note: metr.org could not be fetched directly from this execution environment's network; the figures above were cross-checked across three independent secondary outlets (The Decoder, Cybernews and WebProNews) citing the same primary report and agreeing with each other.</p>
 </div>
 </article>
 
 <article class="item">
-<h3>Google Research proposes a structured method for defining, with AI's help, the boundaries of subjective classification categories</h3>
-<p>Published on November 4, 2026 on the Google Research blog by Otilia Stretcu and Leijie Wang, "Agile Deliberation: Concept Deliberation for Subjective Visual Classification" (accepted at CVPR 2026, arXiv:2512.10821) tackles a problem any labeling team knows firsthand: standard classifier training assumes labelers hold a stable category definition, but subjective categories — "healthy food," "inspiring artwork," "pay-to-play" clickbait content — have boundaries people only discover midway through the labeling process itself, as they hit edge cases.</p>
-<p>The method has two stages: in the first ("concept scoping"), the user decomposes the broad concept into positive sub-concepts and explicit exclusions; in the second ("concept iteration"), vision-language models (VLMs) actively surface borderline and adversarial images that challenge the current definition, feeding an automatic prompt-optimization loop. The evaluation involved 18 live human sessions of about 1.5 hours each, in randomized order to control for learning effects, across two domains ("healthy food" and "pay-to-play" content), compared against zero-shot classifiers, the "Modeling Collaborator" technique, and manual deliberation.</p>
+<h3>AI assistants reproduce the bias of whoever tells the story — and longer conversations don't fix it</h3>
+<p>Published November 25, 2026 on the Google Research blog, "Verifiable Social Reasoning for LLM Assistants" tackles an evaluation problem, not just a capability one: AI assistants often give personal advice based only on a user's subjective account of a social conflict — but everyday social reasoning (inferring someone's real motive from a secondhand account) hasn't had a reliable way to measure correctness, because verifiable ground truth usually doesn't exist. The authors solve this by building multi-agent simulations extending Google's own open-source Concordia library: a target character has a hidden motive (romantic or platonic, for instance); a user character interacts with them; the user then consults the evaluated assistant, which never sees the events directly and must infer the hidden motive solely from the user's account; and a judge LLM checks the guess against the true motive, known by construction. Simulation and assistant consultation are decoupled, letting the same simulation be reused across many models — the resulting dataset, with over 20,000 generated examples, was released open source.</p>
+<p>Testing 12 LLMs, the authors find a consistent pattern: models predict the hidden motive more accurately when given direct access to the events than when hearing them filtered through the user's account — what the authors call the "assistant-observer gap." When the user's account carries an explicit bias, models tend to simply adopt that framing rather than question it, widening the gap. More narrative detail improves performance even when that extra detail isn't needed for a correct answer. And the most counterintuitive finding: longer, multi-turn conversations don't reliably improve accuracy — models tend to stay consistent with what they said earlier and reinforce the user's framing, rather than making good use of the clarifying questions a longer conversation would allow.</p>
 <span class="label">How the market is applying this</span>
-<p>The results confirmed in the primary source are qualitative, not numeric: the method beats every baseline, with the largest gains precisely on the hardest, most subjective images; manual deliberation "often failed to improve accuracy or made it worse"; there was a statistically significant reduction in effort, stress and mental load versus manual prompt engineering, and every participant preferred the method. (Some secondary coverage cites specific F1 numbers — 11% versus 8% for manual deliberation — that we could not confirm in the official blog text, so we treat those figures as unverified.) For any applied team working with fuzzy categories — content moderation, brand safety, recommendation-quality labels — this offers a replicable protocol for defining category boundaries in collaboration with AI, instead of relying on tacit expertise that disappears every time a labeler turns over. Code and a Gemini-based demo notebook are published on GitHub.</p>
+<p>This matters for any team building copilots or agents that mediate interpersonal advice — HR bots, coaching assistants, customer-support triage: the "assistant-observer gap" means evaluations done with direct access to events (as most social-reasoning benchmarks are today) overstate the assistant's real-world reliability in production, where it only ever has access to one person's filtered account. And the finding on long conversations is a direct warning against the common assumption that "letting the assistant ask more questions" solves the problem — without a deliberate protocol for seeking the other side of the story, more conversational turns just reinforce the initial framing.</p>
 <div class="refs">
 <strong>References</strong>
 <ul>
-<li><a href="https://research.google/blog/agile-deliberation-how-ai-helps-humans-define-the-gray-areas/">Google Research, November 4, 2026 — "Agile Deliberation: How AI Helps Humans Define the Gray Areas"</a></li>
+<li><a href="https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/">Google Research, November 25, 2026 — "Verifiable Social Reasoning for LLM Assistants"</a></li>
+</ul>
+</div>
+</article>
+
+<article class="item">
+<h3>Speculative decoding, normally just a speed trick, is repurposed to improve accuracy for long-horizon agents</h3>
+<p>The paper "Adversarial Speculative Reasoning Improves Long Horizon Agents" (arXiv:2611.05345, submitted November 3, 2026, Hongyin Luo and seven co-authors) starts from a counterintuitive observation: speculative decoding — using a small model to "draft" tokens that the large model then verifies, purely to speed up inference — accumulates numerical noise within its verification windows, and that noise can degrade reasoning quality on long agent tasks. Rather than treating this as a side effect to tolerate, the authors train the draft model specifically to propose reasoning the target model should reject at the most critical decision points, forcing verification to restart exactly there — which makes the most important "thinking" tokens get sampled under the target model's least noisy conditions, without changing the model's weights or output distribution.</p>
+<p>The reported results show significant pass-rate gains for GLM-5.3 and DeepSeek-V4.1-Flash on the DeepSWE and NL2Repo-Bench benchmarks, achieved by training only 0.06% to 0.28% of the system's hosted parameters.</p>
+<p class="caveat">Verification note: arXiv could not be accessed directly through this execution environment's network; the pass-rate figures above come from the abstract and figure captions as indexed by search, cross-checked between papers.cool and deeplearn.org. An additional statistic, cited only by the secondary aggregator alphaxiv (70% accuracy for principle/evidence-framed decisions versus 36% for likelihood/risk-framed ones), could not be confirmed against the full PDF and is treated here as unverified.</p>
+<span class="label">How the market is applying this</span>
+<p>Teams that already use speculative decoding purely to cut latency for coding or ops agents have, according to this paper, a "free" accuracy lever hidden in infrastructure they're already running for an unrelated reason — with no need to retrain the target model or change its output distribution, only the draft model that already sits in the speed pipeline.</p>
+<div class="refs">
+<strong>References</strong>
+<ul>
+<li><a href="https://arxiv.org/abs/2611.05345">arXiv:2611.05345 — "Adversarial Speculative Reasoning Improves Long Horizon Agents"</a></li>
 </ul>
 </div>
 </article>
 
 <section class="globoplay">
-<h2 class="section-title" id="sec2-en"><span class="num">02</span>Streaming and Globoplay's competitors</h2>
-<p class="section-intro">One substantial technical publication on media recommendation and one financial milestone for Anthropic — and gaps we'd rather state explicitly: no new publication from Netflix Research or the Netflix TechBlog on recommendation, personalization or media infrastructure turned up in this search, and no Databricks Blog post specifically about streaming or media.</p>
+<h2 class="section-title" id="sec2-en"><span class="num">02</span>Streaming and Globoplay's Competitors</h2>
+<p class="section-intro">A packed week: Netflix tests a generative discovery layer on top of its catalog, Databricks closes two infrastructure announcements relevant to media (one with Fox itself as a named customer), and Anthropic — tracked here independently of the section's theme — closes its initial public offering.</p>
 
 <article class="item">
-<h3>YouTube Music: how a continuously-trained recommender falls into a popularity loop — and what Google Research did to break it</h3>
-<p class="caveat">Timeliness note: the paper used here was submitted to arXiv around July 2026, just before this edition's preferred three-month window. We use it because it's the most substantial and recent work we found specifically on this mechanism in music recommendation.</p>
-<p>The paper "Breaking the Loop: An Empirical Comparison of Strategies for Novelty and Freshness in YouTube Music" (arXiv:2607.23749, Google/YouTube Music team) tackles a structural problem in any continuously-trained recommender: because the model's own training data is generated by what it already recommended, already-consumed items tend to dominate recommendations more and more, suppressing new releases — a self-reinforcing feedback loop. The team ran 6 online A/B interventions, plus 1 combination, across four different layers of the system: serving, training, architecture, and exploration.</p>
-<p>The most important finding is methodological: interventions made only at the serving layer (for example, reranking results at serving time) get neutralized by the continuous learning loop itself — the model "learns" to undo the adjustment. Only architecture-level fixes hold up over time. The single most effective intervention was an uncertainty-driven exploration layer, using an SNGP (spectral-normalized Gaussian process) head: a 7.7% gain in Day-1 engagement with new releases, with no measurable cost to overall homepage engagement — but at the expense of reduced artist diversity in recommendations, a trade-off the team reports openly.</p>
-<figure class="chart">
-  <svg viewBox="0 0 320 170" role="img" aria-label="Day-1 engagement with new releases rises from an index of 100 in the control group to 107.7 with the uncertainty-driven exploration layer (SNGP)">
-    <title>Day-1 new-release engagement: control vs. SNGP exploration</title>
-    <line x1="30" y1="140" x2="290" y2="140" stroke="var(--hairline)" stroke-width="1"/>
-    <rect x="60" y="38" width="60" height="102" fill="var(--muted)" opacity="0.4"/>
-    <text x="90" y="32" text-anchor="middle" class="chart-val">100</text>
-    <text x="90" y="158" text-anchor="middle" class="chart-lbl">Control group</text>
-    <rect x="200" y="30" width="60" height="110" fill="var(--text)"/>
-    <text x="230" y="24" text-anchor="middle" class="chart-val">+7.7%</text>
-    <text x="230" y="158" text-anchor="middle" class="chart-lbl">SNGP exploration</text>
-  </svg>
-  <figcaption>Day-1 new-release engagement index. Google Research / YouTube Music, arXiv:2607.23749.</figcaption>
-</figure>
+<h3>Netflix tests "AI Discover": AI-generated tabs replace traditional browsing for a limited US group</h3>
+<p>Since early November 2026, Netflix has been testing "AI Discover," a catalog discovery layer that runs alongside traditional genre browsing and recommendation rows. The feature is, for now, limited to a selected group of US subscribers with English-language profiles on supported connected TVs — kids' profiles are excluded, and users don't opt into the test themselves: they're either assigned to it or not. Instead of fixed rows, users get AI-generated themes such as "Scare Me" or "Quick Watches," each with a preview clip, and can refine the result with a "Tune Your Recommendations" button.</p>
+<p>Netflix itself frames the test as a "test kitchen": the company hasn't disclosed the group's size or a date for expansion, and says user feedback will determine which ideas are kept — some of which "may make their way into the main Netflix experience," per coverage, though without any guarantee of that.</p>
 <span class="label">How the market is applying this</span>
-<p>The core lesson reaches well beyond music: in any production recommender with a continuous feedback loop — a streaming catalog, a video feed, a retail storefront — novelty boosts applied only at the serving layer tend to get reabsorbed by the training loop itself, and lasting fixes require intervening in the model's architecture or exploration strategy, not just reranking at serving time. The explicit trade-off against artist diversity is a reminder that none of these interventions is free — any Globoplay recommendation team evaluating similar "boost" mechanisms for new content should measure the side effect on the catalog's long tail, not just the gain on the boosted item.</p>
+<p>This is a direct, real-world example of the move every streaming discovery team is discussing right now: adding a conversational, generative layer on top of an existing collaborative-filtering recommender, rather than replacing it. The test's design — small group, no user opt-in, explicitly framed as a reversible experiment — is a replicable template for any platform (Globoplay included) that wants to test generative discovery without risking the whole subscriber base's experience if it doesn't work out.</p>
 <div class="refs">
 <strong>References</strong>
 <ul>
-<li><a href="https://research.google/pubs/breaking-the-loop-an-empirical-comparison-of-strategies-for-novelty-and-freshness-in-youtube-music/">Google Research — "Breaking the Loop: An Empirical Comparison of Strategies for Novelty and Freshness in YouTube Music"</a></li>
-<li><a href="https://arxiv.org/pdf/2607.23749">arXiv:2607.23749</a></li>
+<li><a href="https://www.fox10tv.com/2026/11/06/netflix-rolls-out-new-ai-discover-tool-help-subscribers-find-what-watch/?outputType=amp">FOX10 News, November 6, 2026 — "Netflix rolls out new 'AI Discover' tool to help subscribers find what to watch"</a></li>
+<li><a href="https://www.tomsguide.com/entertainment/netflix/netflix-just-added-ai-discovery-as-test-kitchen-for-discovering-content-heres-how-to-find-and-use-it">Tom's Guide — "Netflix just added AI Discovery as 'test kitchen' for discovering content"</a></li>
 </ul>
 </div>
 </article>
 
 <article class="item">
-<h3>Anthropic closes its initial public offering at $83 per share — the company's biggest news this week is financial, not technical</h3>
-<p>On November 18, 2026, Anthropic priced its initial public offering at $83.00 per share of Class A common stock, with trading beginning on the Nasdaq Global Select Market (ticker "ANT") on November 19 and closing expected on November 20, subject to customary closing conditions. The total offering comes to 980 million shares — 956.35 million sold by Anthropic itself and 23.65 million by existing stockholders, with underwriters holding a 30-day option to buy up to 147 million additional shares. Anthropic receives no proceeds from shares sold by existing stockholders. At the offering price, the company's own primary offering alone represents roughly $79.4 billion — making this one of the largest technology IPOs of 2026. No new model, research paper or safety post from Anthropic appeared in this window: the last product news remains Claude Fable 5.2 and Mythos 5.2, launched November 9 and already covered in the previous edition.</p>
-<p class="caveat">Explicit note: this is a corporate and financial milestone, not a technical advance — we record it because this digest's author tracks Anthropic on a recurring basis regardless of the section's theme, without forcing a technical read the data doesn't support.</p>
+<h3>Fox Corporation names Databricks its data and AI platform, with live content recommendations under 200 milliseconds</h3>
+<p>On November 2, 2026, Fox Corporation and Databricks announced a multi-year strategic partnership naming Databricks as Fox's platform of choice for data, AI applications and agents across its sports and streaming operations. Fox is using Lakebase (Databricks' serverless Postgres database built for AI agents), Genie Code and Unity Gateway to build AI applications and agents. Per the announcement, the FOX One streaming service uses Lakebase-powered machine learning to recommend live and on-demand content in under 200 milliseconds.</p>
+<p class="caveat">Source note: the latency figures and the framing of the partnership come from the companies' own press release, reprinted by news outlets — not independently verified.</p>
 <span class="label">How the market is applying this</span>
-<p>Becoming a public company changes disclosure obligations in a way worth watching closely, precisely because of this edition's previous item: Anthropic has a history of voluntarily publishing internal safety thresholds and R&D acceleration metrics — exactly the kind of data METR cited as partly redacted in Section 1's report. With public shareholders, disclosures and investor relations now in play, it's worth watching whether the company's pattern of voluntary transparency about internal risk and capability metrics shifts — in either direction — after going public.</p>
+<p>Fox — a combination of live broadcast (sports) and on-demand streaming — is one of the most direct parallels available today to Globoplay's own situation, which faces that exact same combination. The choice of a low-latency operational database (Lakebase) as the layer feeding real-time recommendation, rather than relying solely on the traditional analytical data warehouse, is the architecture decision worth watching closely.</p>
+<div class="refs">
+<strong>References</strong>
+<ul>
+<li><a href="https://www.storagenewsletter.com/?p=306182">StorageNewsletter, November 2, 2026 — "Fox Corporation Selects Databricks as Strategic Partner for Next-Generation Data and AI Platform"</a></li>
+</ul>
+</div>
+</article>
+
+<article class="item">
+<h3>Databricks brings Lakebase Postgres to general availability on Google Cloud, with native vector search support</h3>
+<p>Also on November 2, 2026, Databricks announced general availability of Lakebase Postgres on Google Cloud — a fully managed, serverless Postgres database with autoscaling down to zero, instant zero-copy branching of production data, point-in-time recovery, and support for standard Postgres extensions, including pgvector-compatible search. Because operational, analytical and AI data share the same storage layer, teams avoid building and maintaining ETL pipelines just to keep the two in sync. The post cites a 99.99% SLA for multi-zone high-availability endpoints, 1TB written in under 5 minutes in testing, and Brazilian retailer KaBuM! as a use case: Lakebase serves as the ultra-low-latency memory layer for the company's conversational AI.</p>
+<span class="label">How the market is applying this</span>
+<p>Combined with the Fox item above, the pattern is clear: Databricks is specifically positioning Lakebase as the missing low-latency operational infrastructure piece between the traditional analytical data warehouse/lakehouse and real-time AI applications — recommendation, personalization, conversational agents — with vector support built in, no separate vector database required for that kind of workload.</p>
+<div class="refs">
+<strong>References</strong>
+<ul>
+<li><a href="https://databricks.com/blog/lakebase-postgres-now-generally-available-google-cloud">Databricks Blog, November 2, 2026 — "Lakebase Postgres Now Generally Available on Google Cloud"</a></li>
+</ul>
+</div>
+</article>
+
+<article class="item">
+<h3>Anthropic closes its initial public offering at $83 per share — the company's biggest news of the week is financial, again</h3>
+<p>On November 18, 2026, Anthropic priced its initial public offering at $83.00 per Class A share, above the projected range, with trading beginning on the Nasdaq Global Select Market (ticker "ANT") on November 19. On November 20, the company announced the closing of the offering, including the underwriters' full exercise of their option to purchase additional shares — roughly 147 million shares — and the closing of a concurrent private placement. Press coverage diverges on the total amount raised: the most-cited figure is $81.3 billion, while the Boston Globe and NPR report over $100 billion once the private placement is included, valuing the company at roughly $1.5 trillion. On its first trading session, Anthropic's shares reportedly closed at $97.17, up 17% from the offering price — per secondary coverage, unconfirmed in the primary source. This is the second consecutive week in which Anthropic's biggest news is financial rather than technical: the last product news remains the launch of Claude Fable 5.2 and Mythos 5.2 on November 9, already covered in the previous edition.</p>
+<span class="label">How the market is applying this</span>
+<p>With public shareholders and regulatory disclosure obligations now in play, it's worth watching whether Anthropic's historical pattern of voluntarily publishing internal safety and capability metrics (such as the R&D acceleration thresholds we covered two editions ago) changes — toward more rigor or more caution — now that the company answers to public investors rather than just its own disclosure policy.</p>
 <div class="refs">
 <strong>References</strong>
 <ul>
 <li><a href="https://www.anthropic.com/news/anthropic-prices-initial-public-offering">Anthropic, November 18, 2026 — "Anthropic Prices Initial Public Offering"</a></li>
+<li><a href="https://www.bostonglobe.com/2026/11/19/business/anthropic-sells-813-billion-worth-shares-worlds-largest-ipo/">The Boston Globe, November 19, 2026 — coverage of the closing and total amount raised</a></li>
 </ul>
 </div>
 </article>
 </section>
 
-<h2 class="section-title" id="sec3-en"><span class="num">03</span>The Data Science market in Brazil</h2>
-<p class="section-intro">We found no new, verifiable research from USP or Unicamp this week, nor a new round of State of Data Brazil results — the most recent edition with published data is from May 2026, and we use it as an anchor, as this digest's own rule provides for, flagging the date clearly. In exchange, we have a concrete, named case of AI investment tied to a Brazilian software company's financial results.</p>
+<h2 class="section-title" id="sec3-en"><span class="num">03</span>Data Science Market in Brazil</h2>
+<p class="section-intro">There was no new round of State of Data Brazil results this week — the Data Hackers community simply reopened the 2026 survey for new responses, with no data from that round published yet. We continue to use the May edition as our anchor, as this digest's own rule provides, and supplement it with PwC Brazil's 2026 AI Jobs Barometer. We also found no new, verifiable research from USP or Unicamp this window.</p>
 
 <article class="item">
-<h3>State of Data Brazil: 90% of Brazilian companies already use generative AI, but only 42% have structured spend on paid tools</h3>
-<p class="caveat">Timeliness note: the data below was published on May 8, 2026 by Bain, with fieldwork conducted between October 14 and December 18, 2025 — outside this edition's preferred three-month window, but the most current and complete reference available on the topic. Posts from the Data Hackers newsletter suggest a new cycle of the survey is already in the field, but we found no closing date or published results for that new edition.</p>
-<p>State of Data Brazil, a partnership between Bain & Company and the Data Hackers community now in its fifth consecutive year, surveyed 3,200 Brazilian respondents. The headline figure: 90% of companies already use some form of generative AI, but only 42% have structured, budgeted spend specifically on paid AI tools, with a stated focus on productivity and security. The survey also reports that companies, on average, doubled their AI investment versus the previous cycle — without Bain disclosing, in the sources we could access, the absolute baseline figure behind that comparison.</p>
-<figure class="chart">
-  <svg viewBox="0 0 320 170" role="img" aria-label="90% of Brazilian companies use generative AI, but only 42% have structured spend on paid AI tools">
-    <title>Generative AI usage vs. structured spend on paid tools</title>
-    <line x1="30" y1="140" x2="290" y2="140" stroke="var(--hairline)" stroke-width="1"/>
-    <rect x="60" y="30" width="60" height="110" fill="var(--text)"/>
-    <text x="90" y="24" text-anchor="middle" class="chart-val">90%</text>
-    <text x="90" y="158" text-anchor="middle" class="chart-lbl">Uses generative AI</text>
-    <rect x="200" y="89" width="60" height="51" fill="var(--muted)" opacity="0.4"/>
-    <text x="230" y="83" text-anchor="middle" class="chart-val">42%</text>
-    <text x="230" y="158" text-anchor="middle" class="chart-lbl">Structured spend</text>
-  </svg>
-  <figcaption>State of Data Brazil, Bain &amp; Company + Data Hackers, published May 2026.</figcaption>
-</figure>
+<h3>State of Data Brazil: the new survey round has reopened for responses, but the only available data is still from May</h3>
+<p class="caveat">Timeliness note: the data below was published May 8, 2026 by Bain & Company, with fieldwork conducted between October 14 and December 18, 2025 — the same reference already used in the previous edition, outside this digest's preferred three-month window. The Data Hackers community newsletter confirms a new State of Data Brazil 2026 round is in the field and offers the "Data Hackers Career + Salary Guide 2026" to respondents, but we found no published numerical results from that new round.</p>
+<p>State of Data Brazil, a partnership between Bain & Company and the Data Hackers community, surveyed 3,200 Brazilian respondents. The central figure stands: 90% of companies already use some form of generative AI, but only 42% have structured, budgeted spending specifically on paid AI tools, with stated focus on productivity and security. With no new results cycle published, this remains the most complete available picture of the Brazilian data market.</p>
 <span class="label">How the market is applying this</span>
-<p>The 48-point gap between "uses AI" and "has structured spend" is the number to watch for anyone needing to justify AI tooling budgets internally: much of generative AI adoption in Brazilian companies today is still informal — individual or team-level use with no formal budget provisioning, so-called "shadow AI" — rather than actually budgeted and approved spend. Historically, this kind of gap only closes once security and compliance teams get involved in the process, which lines up with Bain's own framing of the 42% figure, which already cites security as an explicit motivation for structured spend.</p>
+<p>While the new round hasn't published results, the May edition's practical lesson still holds for anyone needing to justify AI tooling budget internally: the 48-point gap between "uses AI" and "has structured spend" suggests much of the adoption is still informal — individual use without formal budget provisioning — rather than actually approved spend. It's worth watching whether the 2026 round, with more recent fieldwork, shows that gap narrowing.</p>
 <div class="refs">
 <strong>References</strong>
 <ul>
-<li><a href="https://www.bain.com/pt-br/about/media-center/press-releases/south-america/2026/empresas-dobram-investimento-em-ia-e-ampliam-uso-de-ferramentas-pagas-com-foco-em-produtividade-e-seguranca/">Bain & Company, May 8, 2026 — "Companies double AI investment and expand use of paid tools, focused on productivity and security" (PT)</a></li>
+<li><a href="https://www.bain.com/pt-br/about/media-center/press-releases/south-america/2026/empresas-dobram-investimento-em-ia-e-ampliam-uso-de-ferramentas-pagas-com-foco-em-produtividade-e-seguranca/">Bain & Company, May 8, 2026 — "Companies double AI investment and expand use of paid tools focused on productivity and security" (Portuguese)</a></li>
 <li><a href="https://www.bain.com/pt-br/insights/state-of-data-2025/">Bain & Company — State of Data Brazil 2025/2026, full report</a></li>
 </ul>
 </div>
 </article>
 
 <article class="item">
-<h3>TOTVS expands AI agent investment after a more profitable third quarter</h3>
-<p>In comments tied to the release of its third-quarter 2026 results — with adjusted profit up 8.8% year over year — the CEO of TOTVS, Brazil's largest management-software company, confirmed expanded company investment in AI agents, with a stated focus on automating accounting and payroll tasks. Available sources do not disclose a specific real (R$) figure for this investment — a point we flag explicitly, since without that number, the case can't yet be benchmarked against iFood's R$24 billion investment covered in the previous edition.</p>
-<span class="label">How the market is applying this</span>
-<p>The value of this case lies in being a named, verifiable example of a publicly traded Brazilian company tying increased AI investment directly to a more profitable quarter, rather than announcing it as a speculative long-term bet — a useful argument for anyone needing to make the internal case that AI investment can be justified by already-demonstrated return, not just future promise, even though in this specific case the number that would make that argument auditable is still missing.</p>
-<div class="refs">
-<strong>References</strong>
-<ul>
-<li><a href="https://www.cnnbrasil.com.br/economia/ceo-da-totvs-ampliamos-investimentos-para-ia/">CNN Brasil — "TOTVS CEO: 'We've expanded investment in AI'"</a></li>
-</ul>
-</div>
-</article>
-
-<h2 class="section-title" id="sec4-en"><span class="num">04</span>Trends in tools and solutions</h2>
-<p class="section-intro">A survey of 500 technical leaders exposes the gap between AI-maturity talk and the actual ability to measure return — the same gap pattern we saw in LangChain's survey in the previous edition, now at a different layer of the stack — and PyTorch 2.15 swaps out core pieces of its distributed-training infrastructure. We found no verifiable news this window in vector databases or in the market-share contest among data warehouses/lakehouses — we flag those gaps explicitly.</p>
-
-<article class="item">
-<h3>Survey of 500 technical leaders: 68% say they have AI maturity, but only 28% can prove the return in numbers</h3>
-<p class="caveat">Source note: this survey is sponsored by Komprise, a data-preparation software vendor, which may inflate the emphasis placed on data readiness as a barrier to AI — we treat the numbers as indicative of an interested vendor, not neutral research. Komprise's own site and HPCwire/BigDataWire's coverage were blocked by this execution environment's network; the figures below were cross-checked across multiple independent secondary outlets (SD Times, Blocks and Files, CFO Dive) citing the same primary report.</p>
-<p>Komprise's "State of Unstructured Data and AI" survey, of 500 technical leaders at companies with more than 1,000 employees, fielded in September 2026 and published October 15, 2026, finds a striking gap between perception and reality: 68% of organizations call themselves mature or near-mature in AI, but only 28% can actually quantify the return on that investment. At the data layer underpinning that AI, the picture is similar: only 4% of organizations have more than 70% of their unstructured data ready for lakehouse and analytics use, and only 24% pass the 50% mark.</p>
+<h3>AI-required job postings nearly triple in Brazil between 2024 and 2025, per PwC</h3>
+<p class="caveat">Timeliness note: PwC Brazil's 2026 AI Jobs Barometer was published August 6, 2026 — just past this digest's preferred three-month window, but the most substantial dedicated data found on AI-linked hiring in the country.</p>
+<p>The study, which analyzed over a billion job postings across six continents with Brazilian data supplied by Lightcast, finds that job postings requiring AI skills in Brazil jumped from roughly 63,000 in 2024 to 182,000 in 2025 — their share of all postings in the country rose from 1.1% to 3.6%. The technology, media and telecom sector holds the largest share of these postings. The occupation quartile most exposed to AI accounted for 2.5 million postings in 2025, about four times the least-exposed quartile.</p>
 <figure class="chart">
-  <svg viewBox="0 0 320 170" role="img" aria-label="68% of organizations say they have AI maturity, but only 28% can quantify the return on that investment">
-    <title>Claimed AI maturity vs. quantified return</title>
+  <svg viewBox="0 0 320 170" role="img" aria-label="Job postings requiring AI skills in Brazil rise from 63,000 in 2024 to 182,000 in 2025">
+    <title>AI-required job postings in Brazil: 2024 vs. 2025</title>
     <line x1="30" y1="140" x2="290" y2="140" stroke="var(--hairline)" stroke-width="1"/>
-    <rect x="60" y="30" width="60" height="110" fill="var(--text)"/>
-    <text x="90" y="24" text-anchor="middle" class="chart-val">68%</text>
-    <text x="90" y="158" text-anchor="middle" class="chart-lbl">Claim maturity</text>
-    <rect x="200" y="95" width="60" height="45" fill="var(--muted)" opacity="0.4"/>
-    <text x="230" y="89" text-anchor="middle" class="chart-val">28%</text>
-    <text x="230" y="158" text-anchor="middle" class="chart-lbl">Quantify return</text>
+    <rect x="60" y="102" width="60" height="38" fill="var(--muted)" opacity="0.4"/>
+    <text x="90" y="96" text-anchor="middle" class="chart-val">63k</text>
+    <text x="90" y="158" text-anchor="middle" class="chart-lbl">2024</text>
+    <rect x="200" y="30" width="60" height="110" fill="var(--text)"/>
+    <text x="230" y="24" text-anchor="middle" class="chart-val">182k</text>
+    <text x="230" y="158" text-anchor="middle" class="chart-lbl">2025</text>
   </svg>
-  <figcaption>Komprise, "State of Unstructured Data and AI," October 2026.</figcaption>
+  <figcaption>Job postings requiring AI skills in Brazil. PwC, 2026 AI Jobs Barometer, August 2026.</figcaption>
 </figure>
 <span class="label">How the market is applying this</span>
-<p>This result nearly mirrors the pattern LangChain's "State of Agent Engineering" survey found in the previous edition for AI agents in production: the adoption brake has shifted from cost to reliability and now to measurement capability. Taken together, the two surveys — covering different layers of the stack, agents on one side and unstructured data on the other — suggest the real bottleneck in enterprise AI maturity today isn't the model or the tool, it's instrumentation: most organizations still have no way to prove, in numbers, the return on what they already claim to have adopted.</p>
+<p>The nearly 3x growth in a single year, even with the still-small share of the total market (3.6%), suggests AI-skill demand in Brazil is concentrated and accelerating within a relatively small group of roles — which fits the State of Data Brazil finding that most generative-AI adoption inside companies is still informal: demand for people who can apply AI is growing faster than organizational maturity to budget for it in a structured way.</p>
 <div class="refs">
 <strong>References</strong>
 <ul>
-<li><a href="https://sdtimes.com/companies-are-collecting-more-unstructured-data-and-spending-more-to-manage-it-amid-mounting-ai-challenges/">SD Times, October 2026 — coverage of Komprise's "State of Unstructured Data and AI" report</a></li>
-<li><a href="https://www.blocksandfiles.com/data-management/2026/10/19/komprise-ai-needs-ai-ready-data-and-there-isnt-enough-of-it/5303841">Blocks and Files, October 19, 2026 — "Komprise: AI needs AI-ready data, and there isn't enough of it"</a></li>
+<li><a href="https://www.pwc.com.br/pt/estudos/servicos/consultoria-negocios/2026/barometro-de-empregos-de-ia-2026.html">PwC Brazil, August 6, 2026 — "2026 AI Jobs Barometer" (Portuguese)</a></li>
+</ul>
+</div>
+</article>
+
+<h2 class="section-title" id="sec4-en"><span class="num">04</span>Tool and Platform Adoption Trends</h2>
+<p class="section-intro">Databricks publishes its own detailed index on enterprise AI model adoption, with numbers showing open-weight models growing fast inside corporate environments. And the post-Airflow orchestrator consolidation announced in July still has no confirmed closing date.</p>
+
+<article class="item">
+<h3>Databricks Index: open-weight models jump from 7.3% to 30.9% of enterprise token traffic in four months</h3>
+<p class="caveat">Source note: the data comes from Databricks' own Unity Gateway — aggregated, anonymized usage on the company's platform, not global market share. Treat the numbers as a single vendor's sample, not neutral market research.</p>
+<p>Published November 16, 2026, the "Databricks AI Index" is a public, weekly-updated resource on enterprise AI model adoption, spending patterns and coding-agent performance, with aggregated Unity Gateway data covering July 20 through November 7, 2026. The central finding: the share of enterprise tokens served by open-weight models rose from 7.3% in July to 30.9% in November — more than quadrupling in under four months. Over the same period, single-vendor concentration fell from 64% of companies relying on just one provider in July to 28% in November, as multi-provider use grew. On the proprietary side, the launch of Claude Opus 5.5 raised its share from 7.2% to 37.9% in six weeks, lifting Anthropic's overall share from 57.6% to 68.8%.</p>
+<p>The index also compares cost per task among coding agents with equivalent performance: GPT-6 Luna and Claude Opus 5.5 tied at 89.1% success rate, but Luna cost an average of $0.05 per task versus $1.62 for Opus 5.5 — about 32 times less. Gemini 3.8 Flash, despite its low per-token price, averaged 140 turns per task and ended up costing $11.97 per task, among the most expensive in the index — evidence that per-token price alone doesn't predict real cost per task.</p>
+<figure class="chart">
+  <svg viewBox="0 0 320 170" role="img" aria-label="Share of enterprise tokens served by open-weight models rises from 7.3% in July to 30.9% in November 2026">
+    <title>Open-weight share of enterprise tokens</title>
+    <line x1="30" y1="140" x2="290" y2="140" stroke="var(--hairline)" stroke-width="1"/>
+    <rect x="60" y="114" width="60" height="26" fill="var(--muted)" opacity="0.4"/>
+    <text x="90" y="108" text-anchor="middle" class="chart-val">7.3%</text>
+    <text x="90" y="158" text-anchor="middle" class="chart-lbl">July 2026</text>
+    <rect x="200" y="30" width="60" height="110" fill="var(--text)"/>
+    <text x="230" y="24" text-anchor="middle" class="chart-val">30.9%</text>
+    <text x="230" y="158" text-anchor="middle" class="chart-lbl">November 2026</text>
+  </svg>
+  <figcaption>Share of Unity Gateway enterprise tokens served by open-weight models. Databricks AI Index, November 16, 2026.</figcaption>
+</figure>
+<span class="label">How the market is applying this</span>
+<p>The two numbers together — more open-weight, less single-vendor dependence — describe a concrete de-commoditization trend among enterprise model buyers: AI platform teams are actively diversifying their stack to avoid lock-in, and the selection criterion is no longer just "which model scores highest" but real cost per completed task, which the index itself shows varying by more than 300x among options of equivalent performance.</p>
+<div class="refs">
+<strong>References</strong>
+<ul>
+<li><a href="https://www.databricks.com/blog/introducing-databricks-ai-index-state-enterprise-ai-tokenomics">Databricks Blog, November 16, 2026 — "Introducing the Databricks AI Index: The State of Enterprise AI Tokenomics"</a></li>
 </ul>
 </div>
 </article>
 
 <article class="item">
-<h3>PyTorch 2.15 swaps its default distributed-training backend and speeds up low-precision decoding on Blackwell GPUs</h3>
-<p>Released October 28, 2026, with 3,117 commits from 583 contributors since version 2.14, PyTorch 2.15 makes a rewritten NCCL backend the default for every NCCL process group — the release's highest-impact change for anyone running distributed training at scale, since it takes effect automatically in any pipeline using that communication path, with no code change required on the team's part. The release also speeds up low-precision (NVFP4) decoding on Blackwell GPUs by folding dequantization directly into the GEMM kernel itself, reducing the number of kernel launches per layer — an efficiency gain that comes from kernel architecture, not added parallelism.</p>
-<p class="caveat">Note on a specific number: secondary coverage (AlphaSignal) cites a 1.32–1.34x gain in decode throughput for MoE models via a new `grouped_mm` path, but we could not confirm this figure directly in the official release notes, since pytorch.org was blocked by this execution environment's network — we treat this figure as a secondary, unverified citation.</p>
+<h3>Prefect absorbs Dagster Labs, consolidating two of the most-used post-Airflow orchestrators — but the deal's closing still has no confirmed date</h3>
+<p class="caveat">Timeliness note: the deal was announced on July 13, 2026 — well outside this digest's preferred three-month window — but is included because an independent analysis from November 6, 2026 found the deal's closing still unconfirmed as of that date, making this the most current development available on data-orchestrator consolidation.</p>
+<p>Prefect announced in July that it had agreed to acquire Dagster Labs, creator of the Dagster orchestrator — bringing the two most-adopted alternatives to Airflow in the data and ML orchestration space under one owner. Under the disclosed terms, Dagster and Dagster+ keep their own name, open-source license and roadmap, with unchanged pricing for both Dagster+ and Prefect Cloud; about 40 people from the Dagster team join Prefect, including founders Nick Schrock and Pete Hunt, who become strategic advisors. Financial terms of the deal were not disclosed.</p>
+<p>An independent analysis published November 6, 2026 found inconsistency between Dagster's own pages regarding the deal's status — a pricing page already treated the deal as closed, while the customer FAQ suggested closing was still "in the coming weeks." We found no dated announcement confirming formal closing of the acquisition as of this edition's deadline.</p>
 <span class="label">How the market is applying this</span>
-<p>For teams running large distributed training jobs, a default backend swap is exactly the kind of change that slips by unnoticed in release notes but can shift observed throughput and stability without the team changing a single line of its own code — worth re-running benchmarks on existing training pipelines after upgrading, rather than assuming performance parity with the previous version.</p>
+<p>For data teams evaluating orchestrators today, both companies' practical message is continuity: no immediate change to pricing, licensing or support for existing Dagster or Prefect users. But consolidating two of the most influential post-Airflow projects under the same company is the kind of move that, over the medium term, reduces the number of genuinely independent orchestration alternatives in the market — worth monitoring whether the two products' technical roadmaps really stay separate as promised, or converge over time.</p>
 <div class="refs">
 <strong>References</strong>
 <ul>
-<li><a href="https://dev-discuss.pytorch.org/t/pytorch-2-15-0-general-availability/3470">PyTorch Dev Discuss, October 28, 2026 — "PyTorch 2.15.0 General Availability"</a></li>
+<li><a href="https://thenewstack.io/prefect-acquires-dagster-orchestrator/">The New Stack, July 2026 — "Prefect Acquires Dagster Orchestrator"</a></li>
+<li><a href="https://www.getorchestra.io/guides/dagster-acquisition">Orchestra, November 6, 2026 — independent analysis of the deal's closing status</a></li>
 </ul>
 </div>
 </article>
 
 <h2 class="section-title archive-title">Previous reports</h2>
 <ul class="archive-list">
+<li><a href="archive/2026-11-20.html">November 20, 2026</a></li>
 <li><a href="archive/2026-11-13.html">November 13, 2026</a></li>
 <li><a href="archive/2026-11-06.html">November 6, 2026</a></li>
 <li><a href="archive/2026-10-30.html">October 30, 2026</a></li>
@@ -540,7 +600,7 @@ h2.section-title.archive-title{margin-top:56px;}
 </ul>
 
 <div class="methodology">
-<strong>Methodology note.</strong> This digest is produced weekly by a research agent that actively seeks out primary sources — academic papers on arXiv, research and engineering blogs from reference companies, universities, and market surveys — rather than answering from memory. Every non-trivial claim carries a verifiable link. In this edition, full-page direct fetch worked for anthropic.com and research.google, but was blocked by the execution environment's network for komprise.com, hpcwire.com, pytorch.org and metr.org; figures cited from those domains were confirmed by cross-referencing independent secondary coverage citing the same primary content and agreeing with each other. Two data points are older than the preferred three-month window — Google Research's "Breaking the Loop" paper on YouTube Music (arXiv, submitted around July 2026) and Bain's State of Data Brazil report (published May 2026) — and that is flagged explicitly in the respective articles, since, per our research, they are the most current and substantial references available on these topics as of this date. Some numbers carry conflicting or unconfirmed sourcing and are flagged as such: the share attributed to AI in Anthropic's R&D acceleration per METR (a highly uncertain estimate per METR itself), PyTorch 2.15's decode-throughput gain (cited only by secondary sourcing), and the absolute baseline figure Bain used to claim companies "doubled" AI investment. We found no new research from USP or Unicamp this week, no publication from Netflix Research or the Netflix TechBlog on recommendation or personalization, no Databricks Blog post specifically about media or streaming, and no verifiable news in vector databases or in the market-share contest among data warehouses/lakehouses — we'd rather flag these gaps explicitly than force a story that doesn't exist.
+<strong>Methodology note.</strong> This digest is produced weekly by a research agent that actively searches primary sources — academic papers on arXiv, research and engineering blogs from reference companies, universities, and market surveys — rather than answering from memory. Every non-trivial claim is backed by a verifiable link. In this edition, full-page direct fetch worked for research.google, anthropic.com and databricks.com, but was blocked by the execution environment's network for arxiv.org, netflixtechblog.com, techblog.netflix.com, dagster.io, towardsdatascience.com and www.datahackers.news; figures cited from those domains were obtained through searches indexing abstracts, figure captions and secondary coverage, and flagged as such where direct confirmation wasn't possible. Three data points are older than this edition's preferred three-month window — the May 2026 State of Data Brazil edition (Bain + Data Hackers), PwC Brazil's 2026 AI Jobs Barometer (August 2026), and the July 2026 announcement of Prefect's acquisition of Dagster Labs — and this is flagged explicitly in each respective item, as our research found these to be the most current and substantial references available on these topics as of this date. One figure is treated as unverified because it comes only from a secondary aggregator (alphaxiv) without confirmation against the speculative-decoding paper's full PDF. We found no new, verifiable research from USP or Unicamp this week, no Netflix Research publication specifically on recommendation or personalization, and no new numerical results from the 2026 State of Data Brazil round, which has only reopened for responses — we'd rather flag these gaps explicitly than force a story that doesn't exist.
 </div>
 
 <div class="contact">
@@ -554,6 +614,8 @@ h2.section-title.archive-title{margin-top:56px;}
 
 </div>
 
+</main>
+
 <script>
 (function(){
   var buttons = document.querySelectorAll('[data-lang-btn]');
@@ -563,13 +625,15 @@ h2.section-title.archive-title{margin-top:56px;}
       var lang = btn.getAttribute('data-lang-btn');
       buttons.forEach(function(b){ b.classList.toggle('active', b === btn); });
       blocks.forEach(function(block){
-        block.hidden = block.getAttribute('data-lang') !== lang;
+        if (block.getAttribute('data-lang') === lang) {
+          block.removeAttribute('hidden');
+        } else {
+          block.setAttribute('hidden', '');
+        }
       });
     });
   });
 })();
 </script>
-
-</main>
 </body>
 </html>
