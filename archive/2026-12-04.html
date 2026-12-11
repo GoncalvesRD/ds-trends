@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digest DS/ML/IA — 4 de dezembro de 2026</title>
+<style>
+:root{--bg:#ffffff;--text:#1a1a1a;--muted:#6b6b6b;--hairline:#e6e6e6;--link:#1a1a1a;--link-hover:#1a8917;--serif:Georgia,'Iowan Old Style','Palatino Linotype','Book Antiqua',Palatino,serif;--sans:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;--globoplay-red:#FB0234;}
+*{box-sizing:border-box;}
+body{background:var(--bg);color:var(--text);font-family:var(--serif);margin:0;padding:0 24px 100px;}
+main{max-width:700px;margin:0 auto;}
+[hidden]{display:none!important;}
+.lang-toggle{display:flex;justify-content:flex-end;gap:8px;align-items:center;padding:20px 0 0;font-family:var(--sans);font-size:.78rem;}
+.lang-toggle button{background:none;border:1px solid var(--hairline);border-radius:20px;padding:5px 14px;font-family:var(--sans);font-size:.78rem;font-weight:600;letter-spacing:.03em;color:var(--muted);cursor:pointer;}
+.lang-toggle button.active{color:#fff;background:var(--text);border-color:var(--text);}
+header.report-header{padding:24px 0 0;}
+header.report-header h1{font-size:2.4rem;line-height:1.25;font-weight:400;margin:0 0 16px;letter-spacing:-.01em;}
+header.report-header .dek{font-size:1.15rem;color:var(--muted);font-style:italic;margin:0 0 28px;line-height:1.5;}
+.byline{display:flex;align-items:center;gap:14px;padding:20px 0;border-top:1px solid var(--hairline);border-bottom:1px solid var(--hairline);margin-bottom:40px;font-family:var(--sans);}
+.avatar{width:52px;height:52px;border-radius:50%;object-fit:cover;background:#1a1a1a;color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.05rem;font-weight:600;flex-shrink:0;}
+.byline .name{font-weight:600;font-size:.98rem;color:var(--text);line-height:1.5;}
+.byline .sub{font-size:.85rem;color:var(--muted);line-height:1.5;}
+.byline .sub a{color:var(--muted);}
+nav.toc{font-family:var(--sans);background:#fafafa;border:1px solid var(--hairline);border-radius:10px;padding:22px 26px;margin-bottom:48px;}
+nav.toc .toc-title{font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:0 0 14px;}
+nav.toc ol{margin:0;padding-left:22px;}
+nav.toc li{margin-bottom:12px;font-size:.92rem;line-height:1.55;color:var(--muted);}
+nav.toc li:last-child{margin-bottom:0;}
+nav.toc li a{font-weight:600;color:var(--text);text-decoration:none;}
+nav.toc li a:hover{color:var(--link-hover);}
+h2.section-title{font-family:var(--serif);font-size:1.7rem;font-weight:400;margin:64px 0 8px;scroll-margin-top:20px;}
+h2.section-title .num{color:var(--muted);font-size:1.1rem;margin-right:6px;}
+p.section-intro{font-family:var(--sans);color:var(--muted);font-size:.92rem;margin:0 0 32px;line-height:1.6;}
+article.item{margin:0 0 32px;}
+article.item+article.item{border-top:1px solid var(--hairline);padding-top:32px;}
+article.item h3{font-size:1.45rem;font-weight:400;line-height:1.35;margin:0 0 14px;}
+article.item p{font-size:1.08rem;line-height:1.8;margin:0 0 16px;color:var(--text);}
+.label{display:block;font-family:var(--sans);font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:22px 0 8px;}
+.refs{margin-top:20px;font-family:var(--sans);font-size:.85rem;color:var(--muted);}
+.refs strong{font-size:.78rem;text-transform:uppercase;letter-spacing:.05em;}
+.refs ul{margin:6px 0 0;padding-left:0;list-style:none;}
+.refs li{margin-bottom:4px;}
+a{color:var(--link);text-decoration:underline;text-decoration-color:var(--hairline);text-underline-offset:2px;}
+a:hover{color:var(--link-hover);text-decoration-color:var(--link-hover);}
+.caveat{font-family:var(--sans);font-size:.85rem;color:var(--muted);font-style:italic;margin-top:6px;}
+section.globoplay h2.section-title,section.globoplay h2.section-title .num,section.globoplay .label{color:var(--globoplay-red);}
+section.globoplay article.item{border-left:3px solid var(--globoplay-red);padding-left:20px;}
+section.globoplay article.item+article.item{border-top:1px solid var(--hairline);}
+section.globoplay a{text-decoration-color:rgba(251,2,52,.3);}
+section.globoplay a:hover{color:var(--globoplay-red);text-decoration-color:var(--globoplay-red);}
+.methodology{font-family:var(--sans);background:#fafafa;border:1px solid var(--hairline);border-radius:8px;padding:18px 22px;font-size:.88rem;color:var(--muted);line-height:1.6;margin:64px 0 0;}
+.methodology strong{color:var(--text);}
+.contact{font-family:var(--sans);margin:28px 0 0;padding-top:24px;border-top:1px solid var(--hairline);font-size:.9rem;color:var(--muted);line-height:1.8;}
+.contact .name{color:var(--text);font-weight:600;}
+footer.report-footer{margin-top:24px;padding-top:20px;font-family:var(--sans);color:var(--muted);font-size:.82rem;}
+footer.report-footer a{color:var(--muted);}
+.archive-list{list-style:none;padding:0;margin:10px 0 0;font-family:var(--sans);}
+.archive-list li{padding:8px 0;border-bottom:1px solid var(--hairline);font-size:.92rem;}
+figure.chart{margin:24px 0;font-family:var(--sans);text-align:center;}
+figure.chart svg{width:100%;max-width:320px;height:auto;}
+figure.chart .chart-val{font-size:13px;font-weight:700;fill:var(--text);}
+figure.chart .chart-lbl{font-size:11px;fill:var(--muted);}
+figure.chart figcaption{font-size:.78rem;color:var(--muted);margin-top:8px;}
+h2.section-title.archive-title{margin-top:56px;}
+</style>
+</head>
+<body>
+<main>
+
+<div class="lang-toggle">
+  <button type="button" data-lang-btn="pt" class="active">PT</button>
+  <button type="button" data-lang-btn="en">EN</button>
+</div>
+
+<div class="lang-block" data-lang="pt">
+
+<header class="report-header">
+  <h1>Tendências em Data Science, Machine Learning e IA Aplicada</h1>
+  <p class="dek">A Netflix detalha como está testando substituir milhares de features de recomendação desenhadas à mão por um único modelo de linguagem, com ganho estatisticamente significativo em quatro semanas de tráfego real. O Google Research confirma, com testes ao vivo no YouTube Music, que não existe solução sem perda para o conflito entre popularidade e descoberta de conteúdo. E a Anthropic fecha a semana anunciando, em parceria com a AWS, a primeira versão do Claude que roda dentro do data center do próprio cliente.</p>
+</header>
+
+<div class="byline">
+  <div class="avatar">RG</div>
+  <div>
+    <div class="name">Ri Gonçalves</div>
+    <div class="sub"><a href="https://goncalvesrd.github.io/ds-trends/">goncalvesrd.github.io/ds-trends</a> · 4 de dezembro de 2026</div>
+  </div>
+</div>
+
+<nav class="toc">
+  <p class="toc-title">Nesta edição</p>
+  <ol>
+    <li><a href="#sec1-pt">Tendências gerais em Data Science / ML / IA aplicada</a> — a Epoch AI mostra que o maior data center de IA do mundo dobra de potência a cada dez meses, enquanto uma métrica vizinha de computação pura dobra ainda mais rápido; e uma pesquisa de outubro com empresas que já rodam agentes de IA em produção encontra uma reviravolta na preferência de plataforma para os próximos 12 meses.</li>
+    <li><a href="#sec2-pt">Streaming e concorrentes da Globoplay</a> — a Netflix testa trocar milhares de features manuais de recomendação por um único LLM, o Google Research confirma que não há solução sem perda para popularidade vs. descoberta no YouTube Music, e a Anthropic anuncia, com a AWS, a primeira versão on-premises do Claude.</li>
+    <li><a href="#sec3-pt">Mercado de Data Science no Brasil</a> — sem nova rodada do State of Data Brazil esta semana, voltamos ao mesmo levantamento para mostrar que 58,4% das empresas brasileiras ainda usam IA generativa sem qualquer governança formal, mesmo com 90% de adoção.</li>
+    <li><a href="#sec4-pt">Tendências de ferramentas e soluções</a> — o Gartner cria seu primeiro Magic Quadrant dedicado a plataformas de data lakehouse, e um relatório da Datadog (já com oito meses, mas ainda o mais robusto disponível) mostra adoção de frameworks de agentes quase dobrando em um ano.</li>
+  </ol>
+</nav>
+
+<h2 class="section-title" id="sec1-pt"><span class="num">01</span>Tendências gerais em Data Science, Machine Learning e IA Aplicada</h2>
+<p class="section-intro">Dois sinais sobre o estado operacional da IA empresarial nesta semana: a infraestrutura física por trás dos modelos de fronteira continua crescendo mais rápido do que qualquer lei de escala prevista, e as próprias empresas que já colocaram agentes de IA em produção — não apenas em piloto — estão repensando ativamente qual plataforma usar daqui a um ano.</p>
+
+<article class="item">
+<h3>O maior data center de IA do mundo dobra de potência a cada dez meses — e a métrica mais honesta mostra um ritmo ainda mais rápido</h3>
+<p>A Epoch AI, laboratório independente que rastreia tendências de computação em IA, atualizou em 23 de novembro de 2026 seu rastreador de data centers de IA, hoje cobrindo 86 instalações e estimando capturar 44% de toda a computação de IA entregue globalmente a grandes clientes — partindo de apenas 13 data centers e cerca de 15% de cobertura quando o rastreador foi lançado. O dado central: o recorde de maior data center de IA por capacidade de energia instalada vem dobrando a cada dez meses, aproximadamente, desde meados de 2024.</p>
+<p>Uma métrica vizinha conta uma história ainda mais acelerada: segundo outra publicação da própria Epoch, a capacidade de computação do maior site individual vem dobrando a cada sete meses desde o lançamento do Colossus 1 em agosto de 2024. A diferença entre as duas métricas não é ruído — energia instalada e computação efetivamente utilizável divergem porque eficiência de chip, densidade de GPUs por rack e taxas de utilização também mudam ano a ano. Dobrar em potência elétrica não é o mesmo que dobrar em capacidade de treinar modelos maiores.</p>
+<span class="label">Como o mercado está aplicando</span>
+<p>Para quem planeja orçamento de infraestrutura de IA — como comprador interno ou como fornecedor de nuvem — a lição prática é desconfiar de qualquer anúncio de "capacidade" sem perguntar qual das duas métricas está sendo citada. Equipes de dados que dependem de GPU alugada para treinar ou servir modelos devem esperar que o custo de acesso a computação de ponta continue pressionado por essa corrida, mas a disponibilidade real de um site específico pode não acompanhar o ritmo divulgado em press releases: a cobertura de rastreamento da própria Epoch ainda é desigual entre provedores, captando a maior parte da computação da Meta, mas pouco da Microsoft e da Amazon.</p>
+<div class="refs">
+<strong>Referências</strong>
+<ul>
+<li><a href="https://epoch.ai/topics/data-centers">Epoch AI, atualizado em 23 de novembro de 2026 — "AI Data Centers"</a></li>
+<li><a href="https://epoch.ai/data-insights/ai-computing-capacity-additions-doubling">Epoch AI — "AI computing capacity additions are doubling" (métrica de capacidade de computação a cada sete meses)</a></li>
+</ul>
+</div>
+</article>
+
+<article class="item">
+<h3>Pesquisa com empresas que já rodam agentes de IA em produção mostra maioria usando duas ou mais plataformas — e uma reviravolta na preferência para os próximos 12 meses</h3>
+<p>A VB Pulse, programa de pesquisa de mercado da VentureBeat com empresas de 100 ou mais funcionários, publicou em outubro de 2026 sua rodada mais recente sobre orquestração de agentes de IA, com 100 respondentes qualificados — todos em empresas que já operam agentes em produção, não apenas em piloto. O resultado mais imediato: 65% das empresas pesquisadas já rodam agentes em duas ou mais plataformas de orquestração simultaneamente, o que os autores leem como fragmentação real de pilha, não experimentação isolada. Em uso atual, a plataforma da OpenAI lidera com 61% das empresas, seguida pela Anthropic com 47% e pela Microsoft com 40% — números que, como a própria VentureBeat destaca, não devem ser comparados diretamente com rodadas anteriores da mesma pesquisa, que usam amostras e bases diferentes.</p>
+<p>A reviravolta está no que vem a seguir: entre as empresas que planejam adotar uma plataforma nova, adicional ou substituta nos próximos 12 meses, 54% dizem estar avaliando a Anthropic, contra 28% considerando a OpenAI — uma inversão quase completa frente à participação de uso atual.</p>
+<figure class="chart">
+  <svg viewBox="0 0 320 170" role="img" aria-label="Entre empresas que planejam trocar ou adicionar plataforma de agentes de IA nos próximos 12 meses, 54% avaliam a Anthropic contra 28% que avaliam a OpenAI">
+    <title>Plataforma em avaliação para os próximos 12 meses</title>
+    <line x1="30" y1="140" x2="290" y2="140" stroke="var(--hairline)" stroke-width="1"/>
+    <rect x="60" y="41" width="60" height="99" fill="var(--text)"/>
+    <text x="90" y="35" text-anchor="middle" class="chart-val">54%</text>
+    <text x="90" y="158" text-anchor="middle" class="chart-lbl">Anthropic</text>
+    <rect x="200" y="89" width="60" height="51" fill="var(--muted)" opacity="0.4"/>
+    <text x="230" y="83" text-anchor="middle" class="chart-val">28%</text>
+    <text x="230" y="158" text-anchor="middle" class="chart-lbl">OpenAI</text>
+  </svg>
+  <figcaption>Entre empresas avaliando nova plataforma de agentes nos próximos 12 meses — VB Pulse, outubro de 2026, n=100.</figcaption>
+</figure>
+<span class="label">Como o mercado está aplicando</span>
+<p>Para quem decide arquitetura de agentes dentro de uma empresa, o padrão de múltiplas plataformas simultâneas já citado em 65% dos casos é o dado operacionalmente mais relevante — sugere que equipes de engenharia estão evitando lock-in de um único provedor de orquestração mesmo quando um modelo específico domina o uso diário, e que a escolha de plataforma para novos agentes está, cada vez mais, sendo tratada separadamente da escolha para manter os agentes já em produção. A proporção de 54% contra 28% é direcional e vem de uma amostra pequena e autosselecionada — as próprias empresas que decidiram responder a uma pesquisa de mercado da VentureBeat —, então vale tratá-la como sinal de intenção declarada, não como participação de mercado medida.</p>
+<div class="refs">
+<strong>Referências</strong>
+<ul>
+<li><a href="https://venturebeat.com/vb-pulse-agentic-orchestration-report-october-2026">VentureBeat, outubro de 2026 — "VB Pulse: Agentic Orchestration Report, October 2026"</a></li>
+</ul>
+</div>
+</article>
+
+<section class="globoplay">
+<h2 class="section-title" id="sec2-pt"><span class="num">02</span>Streaming e concorrentes da Globoplay</h2>
+<p class="section-intro">A Netflix detalha como está repensando a própria arquitetura de recomendação com um único modelo de linguagem, o Google Research confirma com testes reais que não há solução sem perda para o dilema popularidade-vs-descoberta, e a Anthropic fecha a semana com uma mudança estrutural grande: seu modelo passa a poder rodar dentro do data center do cliente. Não encontramos, nesta janela, nenhuma publicação nova do Databricks Blog especificamente sobre mídia, streaming ou entretenimento além da parceria com a Fox Corporation já coberta na edição anterior.</p>
+
+<article class="item">
+<h3>A Netflix testa substituir milhares de features de recomendação desenhadas à mão por um único modelo de linguagem — e mede ganho estatisticamente significativo em quatro semanas de tráfego real</h3>
+<p class="caveat">Nota de atualidade: o post abaixo é do Netflix TechBlog, datado de 31 de julho de 2026 — fora da janela de três meses preferida nesta edição —, mas, segundo nossa pesquisa desta semana, ainda a publicação mais substancial e recente do Netflix Research/TechBlog sobre arquitetura de recomendação, sem sucessor identificado até a data deste digest.</p>
+<p>Em post técnico, a Netflix detalha o GenRec, um ranker de recomendação apoiado em LLM que substitui a etapa de ranqueamento — não a etapa de geração de candidatos — do sistema de recomendação da plataforma. A ideia central: em vez de alimentar um modelo de ranking com milhares de features numéricas desenhadas à mão (histórico de visualização, metadados de título, contexto de sessão), o GenRec escreve tudo isso como texto em linguagem natural e deixa um modelo de linguagem — adaptado ao catálogo da Netflix numa primeira fase de treino genérica e depois especializado como ranker numa segunda fase — pontuar cada título quanto à probabilidade de engajamento. Para viabilizar isso em escala, a inferência roda apenas em modo prefill (sem gerar texto token a token): o modelo é executado uma vez por usuário por requisição, com uma cabeça de pontuação adicional que avalia o catálogo inteiro num único forward pass, e compactação de contexto reduziu o texto de entrada de cerca de 5.000 para 1.700 tokens por requisição sem perda perceptível de qualidade.</p>
+<figure class="chart">
+  <svg viewBox="0 0 320 170" role="img" aria-label="Compactação de contexto do GenRec reduz o texto de entrada de cerca de 5.000 para 1.700 tokens por requisição">
+    <title>Tokens de contexto por requisição, antes e depois da compactação</title>
+    <line x1="30" y1="140" x2="290" y2="140" stroke="var(--hairline)" stroke-width="1"/>
+    <rect x="60" y="30" width="60" height="110" fill="var(--text)"/>
+    <text x="90" y="24" text-anchor="middle" class="chart-val">~5.000</text>
+    <text x="90" y="158" text-anchor="middle" class="chart-lbl">Antes</text>
+    <rect x="200" y="103" width="60" height="37" fill="var(--muted)" opacity="0.4"/>
+    <text x="230" y="97" text-anchor="middle" class="chart-val">~1.700</text>
+    <text x="230" y="158" text-anchor="middle" class="chart-lbl">Depois</text>
+  </svg>
+  <figcaption>Tokens de contexto por requisição no GenRec, antes e depois da compactação — Netflix TechBlog, julho de 2026.</figcaption>
+</figure>
+<p>Num teste A/B online cobrindo cerca de 10% do tráfego da Netflix por quatro semanas, o GenRec produziu ganhos estatisticamente significativos tanto em métricas de curto quanto de longo prazo do produto; offline, o paper associado (publicado no arXiv como "GenRec: An LLM-Backed Recommendation Ranker at Netflix") reporta uma melhoria geral de 1,6% no Mean Reciprocal Rank frente ao sistema de ranking anterior. A própria Netflix descreve o resultado como "um passo inicial, mas promissor" — não como substituição completa do sistema existente.</p>
+<p class="caveat">Nota de verificação: o acesso direto ao post original do Netflix TechBlog foi recusado pela rede deste ambiente de execução (HTTP 403); os números acima foram cruzados entre múltiplas coberturas independentes que citam o conteúdo original — incluindo o paper no arXiv associado e resumos técnicos de terceiros —, não confirmados por leitura direta do post.</p>
+<span class="label">Como o mercado está aplicando</span>
+<p>O detalhe mais replicável para qualquer equipe de recomendação fora da Netflix não é o ganho de 1,6% em si — pequeno, e medido numa única rodada — mas a arquitetura de inferência: transformar ranking em "pontuação do catálogo inteiro num único forward pass, só prefill" é o que torna economicamente viável usar um LLM de propósito geral como ranker em escala de centenas de milhões de usuários, sem o custo proibitivo de gerar uma resposta token a token por item. Para equipes menores, a lição de compactação de contexto — reduzir de 5.000 para 1.700 tokens sem perda de qualidade — é talvez mais aplicável no curto prazo do que a arquitetura completa: vale medir quanto do prompt de produção é, na prática, redundante antes de assumir que mais contexto é sempre melhor.</p>
+<div class="refs">
+<strong>Referências</strong>
+<ul>
+<li><a href="https://netflixtechblog.com/genrec-towards-llm-native-recommendation-at-netflix-f20be6f643e3">Netflix TechBlog, 31 de julho de 2026 — "GenRec: Towards LLM-Native Recommendation at Netflix"</a></li>
+<li><a href="https://arxiv.org/pdf/2608.10257">arXiv — "GenRec: An LLM-Backed Recommendation Ranker at Netflix"</a></li>
+</ul>
+</div>
+</article>
+
+<article class="item">
+<h3>O Google Research testa seis formas de romper o loop de popularidade no YouTube Music — e confirma que não existe solução sem perda</h3>
+<p>Em paper publicado em research.google, dez pesquisadores do Google descrevem "Breaking the Loop: An Empirical Comparison of Strategies for Novelty and Freshness in YouTube Music". O problema atacado é estrutural em qualquer recomendador treinado continuamente: modelos de ranking re-treinados sobre o próprio comportamento de clique entram em loops de realimentação em que itens já consumidos dominam cada vez mais as recomendações futuras, sufocando lançamentos novos (freshness) e itens do catálogo nunca ouvidos (novelty). Os autores rodaram testes A/B online de seis intervenções — alterando camadas de serving, treino, arquitetura e exploração do modelo de ranking, com a geração de candidatos mantida fixa — mais um experimento combinando as abordagens mais promissoras, direto na home do YouTube Music.</p>
+<p>Os resultados confirmam que cada abordagem resolve parte do problema à custa de outra parte: debiasing arquitetural (ajustar a própria arquitetura do modelo para reduzir o peso da popularidade) produziu a maior redução de dominância de conteúdo popular, mas penalizou lançamentos novos. Exploração guiada por incerteza, usando uma cabeça SNGP (Spectral-normalized Neural Gaussian Process) para estimar a confiança do modelo em cada recomendação, elevou o engajamento com lançamentos do "Dia 1" em 7,7% sem custo mensurável para a home como um todo — mas reduziu a diversidade de artistas recomendados. Empilhar as duas abordagens somou os ganhos de redistribuição de popularidade e de diversidade de artistas, mas absorveu de volta o ganho de lançamentos novos que a exploração isolada havia produzido.</p>
+<span class="label">Como o mercado está aplicando</span>
+<p>O achado mais transferível para qualquer plataforma de streaming de vídeo ou áudio — Globoplay incluído — é a confirmação empírica, com testes ao vivo e não apenas simulação, de que popularidade, novidade e diversidade formam um trade-off de três pontas, não um problema de engenharia a ser "resolvido" de uma vez. A escolha de qual intervenção priorizar depende do objetivo de negócio do momento: se a meta é performance de lançamento — importante para medir sucesso de conteúdo original, por exemplo —, a exploração por incerteza isolada supera a combinação; se a meta é reduzir dependência de um catálogo de sucessos recorrentes, o debiasing arquitetural puro é mais eficaz. Nenhuma das duas entrega os dois resultados ao mesmo tempo.</p>
+<div class="refs">
+<strong>Referências</strong>
+<ul>
+<li><a href="https://research.google/pubs/breaking-the-loop-an-empirical-comparison-of-strategies-for-novelty-and-freshness-in-youtube-music/">Google Research — "Breaking the Loop: An Empirical Comparison of Strategies for Novelty and Freshness in YouTube Music"</a></li>
+</ul>
+</div>
+</article>
+
+<article class="item">
+<h3>Anthropic leva o Claude para dentro do data center do cliente pela primeira vez, em parceria anunciada na re:Invent da AWS</h3>
+<p>Na re:Invent 2026 da AWS, realizada entre 1 e 5 de dezembro em Las Vegas, a AWS e a Anthropic anunciaram em 1 e 2 de dezembro que empresas poderão, pela primeira vez, rodar o Claude dentro de seus próprios data centers, por meio do serviço AI Factories da AWS combinado ao Amazon Bedrock. O AI Factories é descrito como um sistema de IA totalmente gerenciado pela AWS, mas instalado fisicamente dentro da instalação do próprio cliente — a AWS fornece e opera o restante da pilha de hardware e software, enquanto a Anthropic mantém o controle sobre os pesos do modelo. Em paralelo, a Anthropic lançou em preview público o Claude Managed Agents for Amazon Bedrock, permitindo que empresas rodem agentes baseados em Claude dentro da própria infraestrutura AWS que já controlam.</p>
+<p>Segundo a cobertura da TechCrunch, a AWS atribui a viabilidade de aceitação da Anthropic para essa configuração on-premises ao Nitro v7, sua tecnologia de isolamento de hardware — a lógica é que o isolamento seja forte o suficiente para que a Anthropic aceite expor o modelo fora de sua própria infraestrutura de nuvem sem comprometer a proteção dos pesos. Fontes discordam sobre se a oferta já está disponível ou apenas anunciada para disponibilização futura; preço e cronograma de atualização de modelo nessa modalidade ainda não foram divulgados publicamente pelas duas empresas.</p>
+<span class="label">Como o mercado está aplicando</span>
+<p>Para empresas em setores regulados — serviços financeiros, saúde, governo — que até agora dependiam de acordos de nuvem soberana ou de modelos abertos auto-hospedados para atender exigências de residência e isolamento de dados, essa é a primeira vez que um laboratório de fronteira oferece seu modelo proprietário de ponta nesse formato. Isso muda o cálculo de quem só usava modelos abertos por exigência de compliance: se a promessa de isolamento do AI Factories se confirmar na prática, parte dessa demanda pode migrar para modelos fechados de maior capacidade sem abandonar a exigência regulatória — um movimento que vale observar de perto nos próximos ciclos de contratação de infraestrutura de IA no setor financeiro brasileiro, dado o peso regulatório do Banco Central e da CVM sobre onde dados sensíveis podem residir.</p>
+<div class="refs">
+<strong>Referências</strong>
+<ul>
+<li><a href="https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/">TechCrunch, 2 de dezembro de 2026 — "AWS is making Anthropic Claude available on-premises for the first time"</a></li>
+<li><a href="https://anthropic.com/events/anthropic-at-aws-re-invent-2026">Anthropic — "Anthropic at AWS re:Invent 2026"</a></li>
+</ul>
+</div>
+</article>
+
+</section>
+
+<h2 class="section-title" id="sec3-pt"><span class="num">03</span>Mercado de Data Science no Brasil</h2>
+<p class="section-intro">Não há nova rodada de resultados do State of Data Brazil publicada nesta semana — a edição seguinte (2026/2027) segue em campo, sem data de encerramento divulgada. Também não encontramos pesquisa nova e verificável da USP ou da Unicamp especificamente sobre machine learning ou ciência de dados nesta janela: os resultados mais recentes que localizamos tratam de um evento internacional de matemática e IA na USP e do III Workshop do H.IAAC na Unicamp, nenhum com data exata confirmável dentro desta edição. Em vez de forçar uma notícia nova, voltamos ao mesmo levantamento 2025/2026 para um recorte específico ainda não coberto por este digest: governança.</p>
+
+<article class="item">
+<h3>O mesmo levantamento que mostrou 90% das empresas brasileiras usando IA generativa revela que quase 6 em cada 10 ainda o fazem sem qualquer governança</h3>
+<p class="caveat">Nota de atualidade: dado do State of Data Brazil 2025/2026 (Bain & Company + Data Hackers), pesquisa de campo realizada entre 14 de outubro e 18 de dezembro de 2025 e já usada como âncora em edições anteriores deste digest — fora da janela de três meses preferida, mas ainda a referência mais completa e atual sobre o mercado de dados no Brasil. O recorte abaixo (governança) ainda não havia sido coberto nas edições anteriores.</p>
+<p>Segundo material da Bain & Company e falas de executivos no podcast Data Hackers, 58,4% das empresas brasileiras — ou, segundo uma formulação usada por uma executiva do Itaú no mesmo podcast, dos colaboradores dentro das empresas — continuam usando IA generativa de forma independente e descentralizada, sem governança de dados formal. Isso acontece mesmo com 90% das empresas já usando alguma forma de IA generativa e 42% já tendo orçamento estruturado para ferramentas pagas, segundo a mesma pesquisa.</p>
+<figure class="chart">
+  <svg viewBox="0 0 320 170" role="img" aria-label="90% das empresas brasileiras usam IA generativa, mas 58,4% ainda o fazem sem governança formal">
+    <title>Uso de IA generativa vs. uso sem governança formal</title>
+    <line x1="30" y1="140" x2="290" y2="140" stroke="var(--hairline)" stroke-width="1"/>
+    <rect x="60" y="41" width="60" height="99" fill="var(--text)"/>
+    <text x="90" y="35" text-anchor="middle" class="chart-val">90%</text>
+    <text x="90" y="158" text-anchor="middle" class="chart-lbl">Usam IA generativa</text>
+    <rect x="200" y="76" width="60" height="64" fill="var(--muted)" opacity="0.4"/>
+    <text x="230" y="70" text-anchor="middle" class="chart-val">58,4%</text>
+    <text x="230" y="158" text-anchor="middle" class="chart-lbl">Sem governança</text>
+  </svg>
+  <figcaption>State of Data Brazil 2025/2026, Bain &amp; Company + Data Hackers.</figcaption>
+</figure>
+<p class="caveat">Nota de cautela: as fontes encontradas atribuem o número de 58,4% ora a uma base de empresas, ora a uma base de colaboradores dentro das empresas — a Bain e o podcast Data Hackers usam formulações diferentes para o mesmo dado —, e não conseguimos acessar o PDF completo do relatório, de acesso restrito a inscritos na newsletter da comunidade, para confirmar a base exata.</p>
+<span class="label">Como o mercado está aplicando</span>
+<p>A lacuna entre "90% usa" e "58,4% sem governança formal" é, na prática, o mesmo fenômeno de shadow AI já discutido em edições anteriores deste digest, mas visto pelo ângulo inverso: aqui o dado quantifica diretamente quanto da adoção de IA generativa no mercado brasileiro hoje escapa de qualquer processo central de aprovação, monitoramento de custo ou política de dados. Para times de dados e segurança da informação em empresas brasileiras, isso é argumento concreto para dimensionar orçamento de governança de IA não como item de compliance opcional, mas como item proporcional ao tamanho real da adoção informal já em curso — que, por definição, não aparece em nenhum dashboard de uso corporativo de ferramentas aprovadas.</p>
+<div class="refs">
+<strong>Referências</strong>
+<ul>
+<li><a href="https://www.bain.com/pt-br/insights/state-of-data-2025/">Bain &amp; Company — "State of Data 2025-2026: um raio-X dos profissionais de dados do Brasil"</a></li>
+<li><a href="https://www.datahackers.news/podcast/s/data_hackers/129_-_data_hackers_itau_dados_e_agentes_de_ia_desafios_oportunidades_e_boas_praticas">Data Hackers — Podcast Data Hackers #129, "Itaú: dados e agentes de IA, desafios, oportunidades e boas práticas"</a></li>
+</ul>
+</div>
+</article>
+
+<h2 class="section-title" id="sec4-pt"><span class="num">04</span>Tendências de ferramentas e soluções</h2>
+<p class="section-intro">Um sinal de consolidação institucional e um sinal de maturidade operacional: o Gartner formaliza o lakehouse como categoria própria de avaliação, separada do warehouse tradicional, e dados de telemetria real de produção mostram frameworks de agentes de IA quase dobrando de adoção em um ano — mesmo com o relatório que mediu isso já tendo oito meses.</p>
+
+<article class="item">
+<h3>O Gartner cria, pela primeira vez, um Magic Quadrant dedicado a plataformas de data lakehouse — e isso sozinho já é o sinal mais forte de consolidação da categoria</h3>
+<p>Publicado em 4 de novembro de 2026, o primeiro Gartner Magic Quadrant for Data Lakehouse Platforms avalia fornecedores especificamente pela arquitetura de lakehouse, separando-a formalmente da categoria histórica de data warehouse na metodologia do Gartner. Databricks, Snowflake e Google Cloud foram nomeados líderes na edição inaugural — a Databricks destaca ter ficado na posição mais alta em "capacidade de execução", a Snowflake descreve o resultado como reconhecimento da sua aposta em arquitetura "interoperável" baseada em Apache Iceberg e Apache Polaris, e o Google destaca ter ficado mais distante na dimensão de "visão completa". Alibaba Cloud, AWS e Cloudera também aparecem no quadrante, segundo o resumo público do relatório, mas as fontes que conseguimos acessar não detalham o posicionamento exato desses três.</p>
+<span class="label">Como o mercado está aplicando</span>
+<p>O próprio fato de o Gartner ter criado uma categoria de análise nova — em vez de apenas atualizar o Magic Quadrant de data warehouse já existente — é o dado mais importante aqui para quem decide arquitetura de dados: sinaliza que, na leitura do Gartner, lakehouse deixou de ser uma variação de warehouse e passou a ser tratado como arquitetura de referência própria, com fornecedores, critérios de avaliação e trajetória de investimento distintos. Para equipes que ainda rodam arquitetura de warehouse tradicional, esse é um dos sinais de mercado mais claros de que a conversa sobre modernização de plataforma de dados hoje já parte do pressuposto de lakehouse como destino, não como opção entre outras.</p>
+<div class="refs">
+<strong>Referências</strong>
+<ul>
+<li><a href="https://www.snowflake.com/en/blog/gartner-magic-quadrant-data-lakehouse-platforms/">Snowflake, novembro de 2026 — "Snowflake Named a Leader in the Inaugural 2026 Gartner Magic Quadrant for Data Lakehouse Platforms"</a></li>
+<li><a href="https://cloud.google.com/resources/content/datalakehousemq">Google Cloud — "Google named a Leader... in the 2026 Gartner Magic Quadrant for Data Lakehouse Platforms"</a></li>
+</ul>
+</div>
+</article>
+
+<article class="item">
+<h3>Frameworks de agentes de IA quase dobram de adoção em um ano — mas o próprio relatório que mediu isso já tem oito meses</h3>
+<p class="caveat">Nota de atualidade: os dados abaixo foram publicados pela Datadog em 21 de abril de 2026 — fora da janela de três meses preferida nesta edição — e não encontramos, nesta semana, uma atualização mais recente do mesmo relatório ou um substituto de rigor comparável (telemetria real de produção, não apenas pesquisa de opinião) sobre adoção de frameworks de agentes. Tratamos esta como a referência mais substancial disponível sobre o tema até a data deste digest.</p>
+<p>Com base em telemetria de produção de mais de mil clientes, a Datadog mediu que a adoção de frameworks de orquestração de agentes de IA — LangChain, LangGraph, Pydantic AI e Vercel AI SDK entre os mais citados — quase dobrou em um ano: de pouco mais de 9% das organizações no início de 2025 para quase 18% no início de 2026. O mesmo relatório mede que cerca de 5% das requisições a modelos de IA em produção falham, com quase 60% dessas falhas atribuídas a limites de capacidade (rate limits, quotas), não a erro do modelo em si.</p>
+<figure class="chart">
+  <svg viewBox="0 0 320 170" role="img" aria-label="Adoção de frameworks de agentes de IA sobe de 9% das organizações no início de 2025 para 18% no início de 2026">
+    <title>Organizações usando frameworks de agentes de IA</title>
+    <line x1="30" y1="140" x2="290" y2="140" stroke="var(--hairline)" stroke-width="1"/>
+    <rect x="60" y="90" width="60" height="50" fill="var(--text)"/>
+    <text x="90" y="84" text-anchor="middle" class="chart-val">9%</text>
+    <text x="90" y="158" text-anchor="middle" class="chart-lbl">Início de 2025</text>
+    <rect x="200" y="41" width="60" height="99" fill="var(--muted)" opacity="0.4"/>
+    <text x="230" y="35" text-anchor="middle" class="chart-val">18%</text>
+    <text x="230" y="158" text-anchor="middle" class="chart-lbl">Início de 2026</text>
+  </svg>
+  <figcaption>Datadog, "State of AI Engineering" 2026 — telemetria de mais de 1.000 clientes.</figcaption>
+</figure>
+<span class="label">Como o mercado está aplicando</span>
+<p>O próprio relatório da Datadog chama atenção para o lado invisível desse crescimento: frameworks de agente tornam comum adicionar fan-out de ferramentas, retries automáticos e ramificação condicional "a um import de distância", o que acelera prototipagem mas também torna custo, latência e taxa de falha mais difíceis de rastrear depois que o sistema está em produção — a cada framework adotado sem instrumentação de observabilidade equivalente, o time perde visibilidade sobre onde exatamente uma falha de agente aconteceu na cadeia de chamadas. Para qualquer equipe de dados adotando um desses frameworks agora, a recomendação prática embutida no próprio relatório é instrumentar observabilidade no nível de cada chamada de ferramenta/agente desde o primeiro dia, não depois que o sistema já estiver em produção.</p>
+<div class="refs">
+<strong>Referências</strong>
+<ul>
+<li><a href="https://www.datadoghq.com/newsroom/press-releases/datadog-state-of-ai-engineering-report-2026/">Datadog, 21 de abril de 2026 — "AI Is Hitting Operational Limits as Companies Rush to Scale"</a></li>
+</ul>
+</div>
+</article>
+
+<h2 class="section-title archive-title">Relatórios anteriores</h2>
+<ul class="archive-list">
+<li><a href="archive/2026-11-27.html">27 de novembro de 2026</a></li>
+<li><a href="archive/2026-11-20.html">20 de novembro de 2026</a></li>
+<li><a href="archive/2026-11-13.html">13 de novembro de 2026</a></li>
+<li><a href="archive/2026-11-06.html">6 de novembro de 2026</a></li>
+<li><a href="archive/2026-10-30.html">30 de outubro de 2026</a></li>
+<li><a href="archive/2026-10-23.html">23 de outubro de 2026</a></li>
+<li><a href="archive/2026-10-16.html">16 de outubro de 2026</a></li>
+<li><a href="archive/2026-10-09.html">9 de outubro de 2026</a></li>
+<li><a href="archive/2026-10-02.html">2 de outubro de 2026</a></li>
+<li><a href="archive/2026-09-25.html">25 de setembro de 2026</a></li>
+<li><a href="archive/2026-09-18.html">18 de setembro de 2026</a></li>
+<li><a href="archive/2026-09-11.html">11 de setembro de 2026</a></li>
+<li><a href="archive/2026-08-28.html">28 de agosto de 2026</a></li>
+<li><a href="archive/2026-08-21.html">21 de agosto de 2026</a></li>
+<li><a href="archive/2026-08-17.html">17 de agosto de 2026</a></li>
+<li><a href="archive/2026-08-16.html">16 de agosto de 2026</a></li>
+</ul>
+
+<div class="methodology">
+<strong>Nota metodológica.</strong> Este digest é produzido semanalmente por um agente de pesquisa que busca ativamente fontes primárias — papers acadêmicos no arXiv, blogs de pesquisa e engenharia de empresas de referência, universidades e surveys de mercado — em vez de responder de memória. Toda afirmação não trivial é acompanhada de um link verificável. Nesta edição, o acesso direto por fetch de página completa funcionou para research.google; para arxiv.org e hai.stanford.edu, o acesso foi bloqueado por falha de resolução de DNS da rede do ambiente de execução, e para netflixtechblog.com o acesso foi recusado com HTTP 403. Os números citados desses domínios foram confirmados por cruzamento entre buscas independentes que citam o mesmo conteúdo primário, incluindo o paper no arXiv associado ao GenRec e coberturas técnicas de terceiros. Três data points usados nesta edição são mais antigos que a janela preferencial de três meses, e isso é sinalizado explicitamente nos respectivos textos por serem, segundo nossa pesquisa, as referências mais atuais e substanciais disponíveis sobre os temas nesta data: o post do Netflix TechBlog sobre o GenRec (31 de julho de 2026), o relatório "State of AI Engineering" da Datadog sobre adoção de frameworks de agentes (21 de abril de 2026) e a pesquisa State of Data Brazil 2025/2026 usada como âncora do mercado brasileiro (pesquisa de campo de outubro a dezembro de 2025). Um número citado nesta edição tem base ambígua entre fontes: o percentual de 58,4% de adoção descentralizada de IA generativa no Brasil é atribuído, segundo a fonte, a uma base de empresas ou de colaboradores dentro das empresas, sem que o PDF completo do relatório (de acesso restrito a inscritos na newsletter da comunidade Data Hackers) estivesse disponível para confirmar a base exata. Não encontramos, nesta semana, pesquisa nova e verificável da USP ou da Unicamp especificamente sobre machine learning ou ciência de dados, nem publicação nova do Databricks Blog sobre mídia, streaming ou entretenimento além da parceria com a Fox Corporation já coberta na edição anterior — preferimos registrar essas lacunas explicitamente a forçar uma notícia que não existe.
+</div>
+
+<div class="contact">
+  <p class="name">Ri Gonçalves</p>
+  <p><a href="mailto:goncalves.r@pm.me">goncalves.r@pm.me</a> · <a href="https://github.com/GoncalvesRD">github.com/GoncalvesRD</a></p>
+</div>
+
+<footer class="report-footer">
+  <p>Publicado via GitHub Pages a partir de <a href="https://github.com/GoncalvesRD/ds-trends">github.com/GoncalvesRD/ds-trends</a>.</p>
+</footer>
+
+</div>
+
+<div class="lang-block" data-lang="en" hidden>
+
+<header class="report-header">
+  <h1>Trends in Data Science, Machine Learning and Applied AI</h1>
+  <p class="dek">Netflix details how it's testing the replacement of thousands of hand-engineered recommendation features with a single language model, with a statistically significant gain across four weeks of real traffic. Google Research confirms, with live tests on YouTube Music, that there's no free lunch in the trade-off between popularity and content discovery. And Anthropic closes the week by announcing, in partnership with AWS, the first version of Claude that runs inside the customer's own data center.</p>
+</header>
+
+<div class="byline">
+  <div class="avatar">RG</div>
+  <div>
+    <div class="name">Ri Gonçalves</div>
+    <div class="sub"><a href="https://goncalvesrd.github.io/ds-trends/">goncalvesrd.github.io/ds-trends</a> · December 4, 2026</div>
+  </div>
+</div>
+
+<nav class="toc">
+  <p class="toc-title">In this issue</p>
+  <ol>
+    <li><a href="#sec1-en">General trends in Data Science / ML / applied AI</a> — Epoch AI shows the world's largest AI data center doubling in power capacity every ten months, while a neighboring raw-compute metric doubles even faster; and an October survey of enterprises already running AI agents in production finds a reversal in platform preference for the next 12 months.</li>
+    <li><a href="#sec2-en">Streaming and Globoplay's competitors</a> — Netflix tests swapping thousands of hand-built recommendation features for a single LLM, Google Research confirms there's no free lunch for popularity vs. discovery on YouTube Music, and Anthropic announces, with AWS, the first on-premises version of Claude.</li>
+    <li><a href="#sec3-en">Data Science market in Brazil</a> — with no new round of State of Data Brazil results this week, we return to the same survey to show that 58.4% of Brazilian companies still use generative AI with no formal governance at all, despite 90% adoption.</li>
+    <li><a href="#sec4-en">Tool and platform adoption trends</a> — Gartner creates its first Magic Quadrant dedicated to data lakehouse platforms, and a Datadog report (already eight months old, but still the most robust one available) shows agent framework adoption nearly doubling in a year.</li>
+  </ol>
+</nav>
+
+<h2 class="section-title" id="sec1-en"><span class="num">01</span>General Trends in Data Science, Machine Learning and Applied AI</h2>
+<p class="section-intro">Two signals about the operational state of enterprise AI this week: the physical infrastructure behind frontier models keeps growing faster than any forecasted scaling law, and the very enterprises that have already put AI agents into production — not just pilots — are actively rethinking which platform to use a year from now.</p>
+
+<article class="item">
+<h3>The world's largest AI data center doubles in power every ten months — and the more honest metric shows an even faster pace</h3>
+<p>Epoch AI, an independent lab that tracks AI compute trends, updated its AI data center tracker on November 23, 2026. It now covers 86 facilities and estimates it captures 44% of all AI compute delivered globally to major customers — up from just 13 data centers and about 15% coverage when the tracker launched. The headline fact: the record for the largest AI data center by installed power capacity has been doubling roughly every ten months since mid-2024.</p>
+<p>A neighboring metric tells an even faster story: according to a separate Epoch publication, the compute capacity of the largest single site has been doubling every seven months since Colossus 1 launched in August 2024. The gap between the two metrics isn't noise — installed power and actually usable compute diverge because chip efficiency, GPU density per rack, and utilization rates also change year over year. Doubling in electrical power is not the same as doubling in capacity to train bigger models.</p>
+<span class="label">How the market is applying this</span>
+<p>For anyone budgeting AI infrastructure — as an internal buyer or as a cloud provider — the practical lesson is to distrust any "capacity" announcement that doesn't say which of the two metrics it's citing. Data teams that rely on rented GPUs to train or serve models should expect the cost of accessing frontier compute to keep being pressured down by this race, but the real availability of a specific site may not match the pace in press releases: Epoch's own tracking coverage is still uneven across providers, capturing most of Meta's compute but little of Microsoft's and Amazon's.</p>
+<div class="refs">
+<strong>References</strong>
+<ul>
+<li><a href="https://epoch.ai/topics/data-centers">Epoch AI, updated November 23, 2026 — "AI Data Centers"</a></li>
+<li><a href="https://epoch.ai/data-insights/ai-computing-capacity-additions-doubling">Epoch AI — "AI computing capacity additions are doubling" (seven-month compute-capacity metric)</a></li>
+</ul>
+</div>
+</article>
+
+<article class="item">
+<h3>Survey of enterprises already running AI agents in production finds most using two or more platforms — and a reversal in preference for the next 12 months</h3>
+<p>VB Pulse, VentureBeat's market research program for companies with 100 or more employees, published its latest round on AI agent orchestration in October 2026, with 100 qualified respondents — all at companies already operating agents in production, not just piloting them. The most immediate result: 65% of surveyed enterprises already run agents on two or more orchestration platforms at once, which the authors read as real stack fragmentation, not isolated experimentation. In current usage, OpenAI's platform leads with 61% of enterprises, followed by Anthropic at 47% and Microsoft at 40% — figures that, as VentureBeat itself notes, shouldn't be compared directly with earlier rounds of the same survey, which use different samples and sometimes different bases.</p>
+<p>The reversal shows up in what comes next: among enterprises planning to adopt a new, additional, or replacement platform in the next 12 months, 54% say they're evaluating Anthropic, against 28% considering OpenAI — a near-complete inversion of current usage share.</p>
+<figure class="chart">
+  <svg viewBox="0 0 320 170" role="img" aria-label="Among enterprises planning to switch or add an AI agent orchestration platform in the next 12 months, 54% are evaluating Anthropic versus 28% evaluating OpenAI">
+    <title>Platform under evaluation for the next 12 months</title>
+    <line x1="30" y1="140" x2="290" y2="140" stroke="var(--hairline)" stroke-width="1"/>
+    <rect x="60" y="41" width="60" height="99" fill="var(--text)"/>
+    <text x="90" y="35" text-anchor="middle" class="chart-val">54%</text>
+    <text x="90" y="158" text-anchor="middle" class="chart-lbl">Anthropic</text>
+    <rect x="200" y="89" width="60" height="51" fill="var(--muted)" opacity="0.4"/>
+    <text x="230" y="83" text-anchor="middle" class="chart-val">28%</text>
+    <text x="230" y="158" text-anchor="middle" class="chart-lbl">OpenAI</text>
+  </svg>
+  <figcaption>Among enterprises evaluating a new agent platform in the next 12 months — VB Pulse, October 2026, n=100.</figcaption>
+</figure>
+<span class="label">How the market is applying this</span>
+<p>For anyone deciding agent architecture inside a company, the multiple-simultaneous-platforms pattern already cited in 65% of cases is the operationally more relevant figure here — it suggests engineering teams are avoiding lock-in to a single orchestration provider even when one specific model dominates daily use, and that platform choice for new agents is increasingly being treated separately from the choice for maintaining agents already in production. The 54%-versus-28% split is directional and comes from a small, self-selected sample — the very companies that chose to respond to a VentureBeat market survey — so it's worth treating it as a signal of declared intent, not measured market share.</p>
+<div class="refs">
+<strong>References</strong>
+<ul>
+<li><a href="https://venturebeat.com/vb-pulse-agentic-orchestration-report-october-2026">VentureBeat, October 2026 — "VB Pulse: Agentic Orchestration Report, October 2026"</a></li>
+</ul>
+</div>
+</article>
+
+<section class="globoplay">
+<h2 class="section-title" id="sec2-en"><span class="num">02</span>Streaming and Globoplay's Competitors</h2>
+<p class="section-intro">Netflix details how it's rethinking its own recommendation architecture with a single language model, Google Research confirms with real tests that there's no free lunch for the popularity-vs-discovery dilemma, and Anthropic closes the week with a major structural shift: its model can now run inside the customer's own data center. We found no new Databricks Blog publication specifically about media, streaming, or entertainment this window beyond the Fox Corporation partnership already covered in the previous edition.</p>
+
+<article class="item">
+<h3>Netflix tests replacing thousands of hand-engineered recommendation features with a single language model — and measures a statistically significant gain across four weeks of real traffic</h3>
+<p class="caveat">Timeliness note: the post below is from the Netflix TechBlog, dated July 31, 2026 — outside this edition's preferred three-month window — but, per our research this week, still the most substantial and recent Netflix Research/TechBlog publication on recommendation architecture, with no successor identified as of this digest's date.</p>
+<p>In a technical post, Netflix details GenRec, an LLM-backed recommendation ranker that replaces the ranking step — not the candidate-generation step — of the platform's recommendation system. The core idea: instead of feeding a ranking model thousands of hand-engineered numerical features (viewing history, title metadata, session context), GenRec writes all of that out as natural-language text and lets a language model — adapted to Netflix's catalog in a first, generic training phase, then specialized as a ranker in a second phase — score each title for likely engagement. To make this viable at scale, inference runs in prefill-only mode (no token-by-token generation): the model runs once per user per request, with an additional scoring head that evaluates the entire catalog in a single forward pass, and context compaction cut the input text from roughly 5,000 to 1,700 tokens per request with no perceptible quality loss.</p>
+<figure class="chart">
+  <svg viewBox="0 0 320 170" role="img" aria-label="GenRec's context compaction cuts input text from roughly 5,000 to 1,700 tokens per request">
+    <title>Context tokens per request, before and after compaction</title>
+    <line x1="30" y1="140" x2="290" y2="140" stroke="var(--hairline)" stroke-width="1"/>
+    <rect x="60" y="30" width="60" height="110" fill="var(--text)"/>
+    <text x="90" y="24" text-anchor="middle" class="chart-val">~5,000</text>
+    <text x="90" y="158" text-anchor="middle" class="chart-lbl">Before</text>
+    <rect x="200" y="103" width="60" height="37" fill="var(--muted)" opacity="0.4"/>
+    <text x="230" y="97" text-anchor="middle" class="chart-val">~1,700</text>
+    <text x="230" y="158" text-anchor="middle" class="chart-lbl">After</text>
+  </svg>
+  <figcaption>Context tokens per request in GenRec, before and after compaction — Netflix TechBlog, July 2026.</figcaption>
+</figure>
+<p>In an online A/B test covering roughly 10% of Netflix traffic over four weeks, GenRec produced statistically significant gains on both short- and long-term product metrics; offline, the associated paper (published on arXiv as "GenRec: An LLM-Backed Recommendation Ranker at Netflix") reports an overall 1.6% improvement in Mean Reciprocal Rank over the previous ranking system. Netflix itself describes the result as "an early but promising step" — not a full replacement of the existing system.</p>
+<p class="caveat">Verification note: direct access to the original Netflix TechBlog post was refused by this execution environment's network (HTTP 403); the figures above were cross-checked across multiple independent sources citing the original content — including the associated arXiv paper and third-party technical summaries — not confirmed by a direct read of the post.</p>
+<span class="label">How the market is applying this</span>
+<p>The most replicable detail for any recommendation team outside Netflix isn't the 1.6% gain itself — small, and measured in a single round — but the inference architecture: turning ranking into "scoring the entire catalog in a single, prefill-only forward pass" is what makes it economically viable to use a general-purpose LLM as a ranker at hundreds-of-millions-of-users scale, without the prohibitive cost of generating a token-by-token response per item. For smaller teams, the context-compaction lesson — cutting from 5,000 to 1,700 tokens with no quality loss — may be more immediately applicable than the full architecture: it's worth measuring how much of a production prompt is actually redundant before assuming more context is always better.</p>
+<div class="refs">
+<strong>References</strong>
+<ul>
+<li><a href="https://netflixtechblog.com/genrec-towards-llm-native-recommendation-at-netflix-f20be6f643e3">Netflix TechBlog, July 31, 2026 — "GenRec: Towards LLM-Native Recommendation at Netflix"</a></li>
+<li><a href="https://arxiv.org/pdf/2608.10257">arXiv — "GenRec: An LLM-Backed Recommendation Ranker at Netflix"</a></li>
+</ul>
+</div>
+</article>
+
+<article class="item">
+<h3>Google Research tests six ways to break the popularity loop on YouTube Music — and confirms there's no free lunch</h3>
+<p>In a paper published on research.google, ten Google researchers describe "Breaking the Loop: An Empirical Comparison of Strategies for Novelty and Freshness in YouTube Music." The problem the paper tackles is structural to any continuously trained recommender: ranking models retrained on their own click behavior fall into feedback loops where already-consumed items increasingly dominate future recommendations, suppressing new releases (freshness) and never-heard catalog items (novelty). The authors ran online A/B tests of six interventions — changing the ranking model's serving, training, architecture, and exploration layers, while keeping candidate generation fixed — plus one experiment combining the most promising approaches, directly on the YouTube Music homepage.</p>
+<p>The results confirm that each approach solves part of the problem at the expense of another part: architectural debiasing (adjusting the model's own architecture to reduce the weight of popularity) produced the largest reduction in popularity dominance, but penalized new releases. Uncertainty-driven exploration, using an SNGP (Spectral-normalized Neural Gaussian Process) head to estimate the model's confidence in each recommendation, raised Day-1 new-release engagement by 7.7% with no measurable cost to the homepage as a whole — but it reduced artist diversity. Stacking both approaches added the gains in popularity redistribution and artist diversity, but absorbed back the new-release lift that the isolated exploration intervention had produced.</p>
+<span class="label">How the market is applying this</span>
+<p>The most transferable finding for any video or audio streaming platform — Globoplay included — is the empirical confirmation, via live tests rather than simulation alone, that popularity, novelty, and diversity form a three-way trade-off, not an engineering problem to be "solved" once and for all. Which intervention to prioritize depends on the business goal of the moment: if the goal is launch performance — important for measuring the success of original content, for instance — isolated uncertainty-driven exploration beats the combined approach; if the goal is reducing dependence on a catalog of recurring hits, pure architectural debiasing is more effective. Neither delivers both outcomes at once.</p>
+<div class="refs">
+<strong>References</strong>
+<ul>
+<li><a href="https://research.google/pubs/breaking-the-loop-an-empirical-comparison-of-strategies-for-novelty-and-freshness-in-youtube-music/">Google Research — "Breaking the Loop: An Empirical Comparison of Strategies for Novelty and Freshness in YouTube Music"</a></li>
+</ul>
+</div>
+</article>
+
+<article class="item">
+<h3>Anthropic brings Claude inside the customer's data center for the first time, in a partnership announced at AWS re:Invent</h3>
+<p>At AWS re:Invent 2026, held December 1–5 in Las Vegas, AWS and Anthropic announced on December 1 and 2 that enterprises will, for the first time, be able to run Claude inside their own data centers, through AWS's AI Factories service combined with Amazon Bedrock. AI Factories is described as an AI system fully managed by AWS but physically installed inside the customer's own facility — AWS supplies and operates the rest of the hardware and software stack, while Anthropic retains control over the model weights. In parallel, Anthropic launched Claude Managed Agents for Amazon Bedrock in public preview, letting enterprises run Claude-based agents inside the AWS infrastructure they already control.</p>
+<p>Per TechCrunch's coverage, AWS attributes Anthropic's willingness to accept this on-premises setup to Nitro v7, its hardware isolation technology — the logic being that isolation is strong enough for Anthropic to accept exposing the model outside its own cloud infrastructure without compromising weight protection. Sources disagree on whether the offering is already available or only announced for future availability; pricing and the model-update schedule under this arrangement haven't been publicly disclosed by either company.</p>
+<span class="label">How the market is applying this</span>
+<p>For companies in regulated sectors — financial services, healthcare, government — that until now relied on sovereign-cloud deals or self-hosted open models to meet data-residency and isolation requirements, this is the first time a frontier lab has offered its proprietary flagship model in this format. That changes the calculus for anyone who only used open models out of compliance necessity: if AI Factories' isolation promise holds up in practice, part of that demand could migrate to higher-capability closed models without abandoning the regulatory requirement — a move worth watching closely in upcoming AI infrastructure procurement cycles in Brazil's financial sector, given how much weight the Central Bank and the CVM (Brazil's securities regulator) place on where sensitive data may reside.</p>
+<div class="refs">
+<strong>References</strong>
+<ul>
+<li><a href="https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/">TechCrunch, December 2, 2026 — "AWS is making Anthropic Claude available on-premises for the first time"</a></li>
+<li><a href="https://anthropic.com/events/anthropic-at-aws-re-invent-2026">Anthropic — "Anthropic at AWS re:Invent 2026"</a></li>
+</ul>
+</div>
+</article>
+
+</section>
+
+<h2 class="section-title" id="sec3-en"><span class="num">03</span>Data Science Market in Brazil</h2>
+<p class="section-intro">There is no new round of State of Data Brazil results published this week — the next edition (2026/2027) is still in the field, with no closing date announced. We also found no new, verifiable research from USP or Unicamp specifically on machine learning or data science this window: the most recent results we located cover an international math-and-AI event at USP and H.IAAC's third workshop at Unicamp, neither with a confirmable exact date within this edition. Rather than force a new story, we return to the same 2025/2026 survey for a specific angle this digest hasn't covered yet: governance.</p>
+
+<article class="item">
+<h3>The same survey that showed 90% of Brazilian companies using generative AI reveals that nearly 6 in 10 still do so with no governance at all</h3>
+<p class="caveat">Timeliness note: data from State of Data Brazil 2025/2026 (Bain & Company + Data Hackers), field research conducted between October 14 and December 18, 2025, and already used as an anchor in previous editions of this digest — outside this edition's preferred three-month window, but still the most complete and current reference on Brazil's data market. The angle below (governance) had not been covered in previous editions.</p>
+<p>Per Bain & Company material and comments from executives on the Data Hackers podcast, 58.4% of Brazilian companies — or, per a formulation used by an Itaú executive on the same podcast, of employees within companies — continue using generative AI independently and in a decentralized way, with no formal data governance. This happens even though 90% of companies already use some form of generative AI and 42% already have a structured budget for paid tools, per the same survey.</p>
+<figure class="chart">
+  <svg viewBox="0 0 320 170" role="img" aria-label="90% of Brazilian companies use generative AI, but 58.4% still do so with no formal governance">
+    <title>Generative AI use vs. use with no formal governance</title>
+    <line x1="30" y1="140" x2="290" y2="140" stroke="var(--hairline)" stroke-width="1"/>
+    <rect x="60" y="41" width="60" height="99" fill="var(--text)"/>
+    <text x="90" y="35" text-anchor="middle" class="chart-val">90%</text>
+    <text x="90" y="158" text-anchor="middle" class="chart-lbl">Use generative AI</text>
+    <rect x="200" y="76" width="60" height="64" fill="var(--muted)" opacity="0.4"/>
+    <text x="230" y="70" text-anchor="middle" class="chart-val">58.4%</text>
+    <text x="230" y="158" text-anchor="middle" class="chart-lbl">No governance</text>
+  </svg>
+  <figcaption>State of Data Brazil 2025/2026, Bain &amp; Company + Data Hackers.</figcaption>
+</figure>
+<p class="caveat">Caution note: the sources found attribute the 58.4% figure sometimes to a base of companies, sometimes to a base of employees within companies — Bain and the Data Hackers podcast use different phrasings for what appears to be the same data point — and we could not access the full report PDF, restricted to community newsletter subscribers, to confirm the exact base.</p>
+<span class="label">How the market is applying this</span>
+<p>The gap between "90% use it" and "58.4% with no formal governance" is, in practice, the same shadow-AI phenomenon already discussed in previous editions of this digest, but seen from the reverse angle: here the figure directly quantifies how much generative AI adoption in the Brazilian market today escapes any central approval process, cost monitoring, or data policy. For data and information-security teams at Brazilian companies, this is concrete grounds for sizing AI governance budget not as an optional compliance line item, but as one proportional to the real size of the informal adoption already underway — which, by definition, doesn't show up on any dashboard of approved-tool corporate usage.</p>
+<div class="refs">
+<strong>References</strong>
+<ul>
+<li><a href="https://www.bain.com/pt-br/insights/state-of-data-2025/">Bain &amp; Company — "State of Data 2025-2026: a snapshot of Brazil's data professionals"</a></li>
+<li><a href="https://www.datahackers.news/podcast/s/data_hackers/129_-_data_hackers_itau_dados_e_agentes_de_ia_desafios_oportunidades_e_boas_praticas">Data Hackers — Data Hackers Podcast #129, "Itaú: data and AI agents, challenges, opportunities and best practices"</a></li>
+</ul>
+</div>
+</article>
+
+<h2 class="section-title" id="sec4-en"><span class="num">04</span>Tool and Platform Adoption Trends</h2>
+<p class="section-intro">One signal of institutional consolidation and one of operational maturity: Gartner formalizes the lakehouse as its own evaluation category, separate from the traditional warehouse, and real production telemetry data show AI agent frameworks nearly doubling in adoption in a year — even with the report that measured it already eight months old.</p>
+
+<article class="item">
+<h3>Gartner creates its first Magic Quadrant dedicated to data lakehouse platforms — and that alone is the strongest signal yet of category consolidation</h3>
+<p>Published on November 4, 2026, the first Gartner Magic Quadrant for Data Lakehouse Platforms evaluates vendors specifically on lakehouse architecture, formally separating it from the historical data warehouse category in Gartner's methodology. Databricks, Snowflake, and Google Cloud were named Leaders in the inaugural edition — Databricks highlights having placed highest on "ability to execute," Snowflake describes the result as recognition of its bet on an "interoperable" architecture built on Apache Iceberg and Apache Polaris, and Google highlights being positioned furthest on "completeness of vision." Alibaba Cloud, AWS, and Cloudera also appear in the quadrant per the report's public summary, but the sources we could access don't detail their exact placement.</p>
+<span class="label">How the market is applying this</span>
+<p>The fact that Gartner created a brand-new analysis category — rather than simply updating the existing data warehouse Magic Quadrant — is the most important data point here for anyone deciding data architecture: it signals that, in Gartner's reading, lakehouse has stopped being a variation on warehouse and is now treated as its own reference architecture, with distinct vendors, evaluation criteria, and investment trajectory. For teams still running traditional warehouse architecture, this is one of the clearest market signals that the conversation about data-platform modernization today already starts from the assumption that lakehouse is the destination, not one option among others.</p>
+<div class="refs">
+<strong>References</strong>
+<ul>
+<li><a href="https://www.snowflake.com/en/blog/gartner-magic-quadrant-data-lakehouse-platforms/">Snowflake, November 2026 — "Snowflake Named a Leader in the Inaugural 2026 Gartner Magic Quadrant for Data Lakehouse Platforms"</a></li>
+<li><a href="https://cloud.google.com/resources/content/datalakehousemq">Google Cloud — "Google named a Leader... in the 2026 Gartner Magic Quadrant for Data Lakehouse Platforms"</a></li>
+</ul>
+</div>
+</article>
+
+<article class="item">
+<h3>AI agent frameworks nearly double in adoption in a year — but the report that measured it is already eight months old</h3>
+<p class="caveat">Timeliness note: the data below was published by Datadog on April 21, 2026 — outside this edition's preferred three-month window — and we found no more recent update to the same report, nor a substitute of comparable rigor (real production telemetry, not just opinion polling), on agent framework adoption this week. We're treating this as the most substantial reference available on the topic as of this digest's date.</p>
+<p>Based on production telemetry from more than a thousand customers, Datadog measured that adoption of AI agent orchestration frameworks — LangChain, LangGraph, Pydantic AI, and Vercel AI SDK among the most cited — nearly doubled in a year: from just over 9% of organizations in early 2025 to almost 18% in early 2026. The same report measures that about 5% of production AI model requests fail, with nearly 60% of those failures attributed to capacity limits (rate limits, quotas), not model error itself.</p>
+<figure class="chart">
+  <svg viewBox="0 0 320 170" role="img" aria-label="AI agent framework adoption rises from 9% of organizations in early 2025 to 18% in early 2026">
+    <title>Organizations using AI agent frameworks</title>
+    <line x1="30" y1="140" x2="290" y2="140" stroke="var(--hairline)" stroke-width="1"/>
+    <rect x="60" y="90" width="60" height="50" fill="var(--text)"/>
+    <text x="90" y="84" text-anchor="middle" class="chart-val">9%</text>
+    <text x="90" y="158" text-anchor="middle" class="chart-lbl">Early 2025</text>
+    <rect x="200" y="41" width="60" height="99" fill="var(--muted)" opacity="0.4"/>
+    <text x="230" y="35" text-anchor="middle" class="chart-val">18%</text>
+    <text x="230" y="158" text-anchor="middle" class="chart-lbl">Early 2026</text>
+  </svg>
+  <figcaption>Datadog, "State of AI Engineering" 2026 — telemetry from 1,000+ customers.</figcaption>
+</figure>
+<span class="label">How the market is applying this</span>
+<p>Datadog's own report flags the invisible side of this growth: agent frameworks make it common to add tool fan-out, automatic retries, and conditional branching "one import away," which speeds up prototyping but also makes cost, latency, and failure rate harder to track once the system is in production — with every framework adopted without equivalent observability instrumentation, the team loses visibility into exactly where an agent failure happened in the call chain. For any data team adopting one of these frameworks now, the practical recommendation embedded in the report itself is to instrument observability at the level of every tool/agent call from day one, not after the system is already in production.</p>
+<div class="refs">
+<strong>References</strong>
+<ul>
+<li><a href="https://www.datadoghq.com/newsroom/press-releases/datadog-state-of-ai-engineering-report-2026/">Datadog, April 21, 2026 — "AI Is Hitting Operational Limits as Companies Rush to Scale"</a></li>
+</ul>
+</div>
+</article>
+
+<h2 class="section-title archive-title">Previous reports</h2>
+<ul class="archive-list">
+<li><a href="archive/2026-11-27.html">November 27, 2026</a></li>
+<li><a href="archive/2026-11-20.html">November 20, 2026</a></li>
+<li><a href="archive/2026-11-13.html">November 13, 2026</a></li>
+<li><a href="archive/2026-11-06.html">November 6, 2026</a></li>
+<li><a href="archive/2026-10-30.html">October 30, 2026</a></li>
+<li><a href="archive/2026-10-23.html">October 23, 2026</a></li>
+<li><a href="archive/2026-10-16.html">October 16, 2026</a></li>
+<li><a href="archive/2026-10-09.html">October 9, 2026</a></li>
+<li><a href="archive/2026-10-02.html">October 2, 2026</a></li>
+<li><a href="archive/2026-09-25.html">September 25, 2026</a></li>
+<li><a href="archive/2026-09-18.html">September 18, 2026</a></li>
+<li><a href="archive/2026-09-11.html">September 11, 2026</a></li>
+<li><a href="archive/2026-08-28.html">August 28, 2026</a></li>
+<li><a href="archive/2026-08-21.html">August 21, 2026</a></li>
+<li><a href="archive/2026-08-17.html">August 17, 2026</a></li>
+<li><a href="archive/2026-08-16.html">August 16, 2026</a></li>
+</ul>
+
+<div class="methodology">
+<strong>Methodology note.</strong> This digest is produced weekly by a research agent that actively searches primary sources — academic papers on arXiv, research and engineering blogs from reference companies, universities, and market surveys — rather than answering from memory. Every non-trivial claim is backed by a verifiable link. In this edition, full-page direct fetch worked for research.google; for arxiv.org and hai.stanford.edu, access was blocked by a DNS resolution failure in the execution environment's network, and for netflixtechblog.com access was refused with HTTP 403. Figures cited from those domains were confirmed by cross-checking independent searches citing the same primary content, including the arXiv paper associated with GenRec and third-party technical coverage. Three data points used in this edition are older than the preferred three-month window, and this is flagged explicitly in their respective texts, as they are, per our research, the most current and substantial references available on these topics as of this date: the Netflix TechBlog post on GenRec (July 31, 2026), Datadog's "State of AI Engineering" report on agent framework adoption (April 21, 2026), and the State of Data Brazil 2025/2026 survey used as this edition's anchor for the Brazilian market (field research from October to December 2025). One figure cited in this edition has an ambiguous base across sources: the 58.4% figure for decentralized generative-AI adoption in Brazil is attributed, depending on the source, to a base of companies or of employees within companies, and the full report PDF (restricted to Data Hackers community newsletter subscribers) was not available to confirm the exact base. We found no new, verifiable research from USP or Unicamp specifically on machine learning or data science this week, nor a new Databricks Blog publication on media, streaming, or entertainment beyond the Fox Corporation partnership already covered in the previous edition — we'd rather flag these gaps explicitly than force a story that doesn't exist.
+</div>
+
+<div class="contact">
+  <p class="name">Ri Gonçalves</p>
+  <p><a href="mailto:goncalves.r@pm.me">goncalves.r@pm.me</a> · <a href="https://github.com/GoncalvesRD">github.com/GoncalvesRD</a></p>
+</div>
+
+<footer class="report-footer">
+  <p>Published via GitHub Pages from <a href="https://github.com/GoncalvesRD/ds-trends">github.com/GoncalvesRD/ds-trends</a>.</p>
+</footer>
+
+</div>
+
+</main>
+
+<script>
+(function(){
+  var buttons = document.querySelectorAll('[data-lang-btn]');
+  var blocks = document.querySelectorAll('.lang-block');
+  buttons.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var lang = btn.getAttribute('data-lang-btn');
+      buttons.forEach(function(b){ b.classList.toggle('active', b === btn); });
+      blocks.forEach(function(block){
+        if (block.getAttribute('data-lang') === lang) {
+          block.removeAttribute('hidden');
+        } else {
+          block.setAttribute('hidden', '');
+        }
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>
