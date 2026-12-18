@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digest DS/ML/IA — 11 de dezembro de 2026</title>
+<style>
+:root{--bg:#ffffff;--text:#1a1a1a;--muted:#6b6b6b;--hairline:#e6e6e6;--link:#1a1a1a;--link-hover:#1a8917;--serif:Georgia,'Iowan Old Style','Palatino Linotype','Book Antiqua',Palatino,serif;--sans:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;--globoplay-red:#FB0234;}
+*{box-sizing:border-box;}
+body{background:var(--bg);color:var(--text);font-family:var(--serif);margin:0;padding:0 24px 100px;}
+main{max-width:700px;margin:0 auto;}
+[hidden]{display:none!important;}
+.lang-toggle{display:flex;justify-content:flex-end;gap:8px;align-items:center;padding:20px 0 0;font-family:var(--sans);font-size:.78rem;}
+.lang-toggle button{background:none;border:1px solid var(--hairline);border-radius:20px;padding:5px 14px;font-family:var(--sans);font-size:.78rem;font-weight:600;letter-spacing:.03em;color:var(--muted);cursor:pointer;}
+.lang-toggle button.active{color:#fff;background:var(--text);border-color:var(--text);}
+header.report-header{padding:24px 0 0;}
+header.report-header h1{font-size:2.4rem;line-height:1.25;font-weight:400;margin:0 0 16px;letter-spacing:-.01em;}
+header.report-header .dek{font-size:1.15rem;color:var(--muted);font-style:italic;margin:0 0 28px;line-height:1.5;}
+.byline{display:flex;align-items:center;gap:14px;padding:20px 0;border-top:1px solid var(--hairline);border-bottom:1px solid var(--hairline);margin-bottom:40px;font-family:var(--sans);}
+.avatar{width:52px;height:52px;border-radius:50%;object-fit:cover;background:#1a1a1a;color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.05rem;font-weight:600;flex-shrink:0;}
+.byline .name{font-weight:600;font-size:.98rem;color:var(--text);line-height:1.5;}
+.byline .sub{font-size:.85rem;color:var(--muted);line-height:1.5;}
+.byline .sub a{color:var(--muted);}
+nav.toc{font-family:var(--sans);background:#fafafa;border:1px solid var(--hairline);border-radius:10px;padding:22px 26px;margin-bottom:48px;}
+nav.toc .toc-title{font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:0 0 14px;}
+nav.toc ol{margin:0;padding-left:22px;}
+nav.toc li{margin-bottom:12px;font-size:.92rem;line-height:1.55;color:var(--muted);}
+nav.toc li:last-child{margin-bottom:0;}
+nav.toc li a{font-weight:600;color:var(--text);text-decoration:none;}
+nav.toc li a:hover{color:var(--link-hover);}
+h2.section-title{font-family:var(--serif);font-size:1.7rem;font-weight:400;margin:64px 0 8px;scroll-margin-top:20px;}
+h2.section-title .num{color:var(--muted);font-size:1.1rem;margin-right:6px;}
+p.section-intro{font-family:var(--sans);color:var(--muted);font-size:.92rem;margin:0 0 32px;line-height:1.6;}
+article.item{margin:0 0 32px;}
+article.item+article.item{border-top:1px solid var(--hairline);padding-top:32px;}
+article.item h3{font-size:1.45rem;font-weight:400;line-height:1.35;margin:0 0 14px;}
+article.item p{font-size:1.08rem;line-height:1.8;margin:0 0 16px;color:var(--text);}
+.label{display:block;font-family:var(--sans);font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:22px 0 8px;}
+.refs{margin-top:20px;font-family:var(--sans);font-size:.85rem;color:var(--muted);}
+.refs strong{font-size:.78rem;text-transform:uppercase;letter-spacing:.05em;}
+.refs ul{margin:6px 0 0;padding-left:0;list-style:none;}
+.refs li{margin-bottom:4px;}
+a{color:var(--link);text-decoration:underline;text-decoration-color:var(--hairline);text-underline-offset:2px;}
+a:hover{color:var(--link-hover);text-decoration-color:var(--link-hover);}
+.caveat{font-family:var(--sans);font-size:.85rem;color:var(--muted);font-style:italic;margin-top:6px;}
+section.globoplay h2.section-title,section.globoplay h2.section-title .num,section.globoplay .label{color:var(--globoplay-red);}
+section.globoplay article.item{border-left:3px solid var(--globoplay-red);padding-left:20px;}
+section.globoplay article.item+article.item{border-top:1px solid var(--hairline);}
+section.globoplay a{text-decoration-color:rgba(251,2,52,.3);}
+section.globoplay a:hover{color:var(--globoplay-red);text-decoration-color:var(--globoplay-red);}
+.methodology{font-family:var(--sans);background:#fafafa;border:1px solid var(--hairline);border-radius:8px;padding:18px 22px;font-size:.88rem;color:var(--muted);line-height:1.6;margin:64px 0 0;}
+.methodology strong{color:var(--text);}
+.contact{font-family:var(--sans);margin:28px 0 0;padding-top:24px;border-top:1px solid var(--hairline);font-size:.9rem;color:var(--muted);line-height:1.8;}
+.contact .name{color:var(--text);font-weight:600;}
+footer.report-footer{margin-top:24px;padding-top:20px;font-family:var(--sans);color:var(--muted);font-size:.82rem;}
+footer.report-footer a{color:var(--muted);}
+.archive-list{list-style:none;padding:0;margin:10px 0 0;font-family:var(--sans);}
+.archive-list li{padding:8px 0;border-bottom:1px solid var(--hairline);font-size:.92rem;}
+figure.chart{margin:24px 0;font-family:var(--sans);text-align:center;}
+figure.chart svg{width:100%;max-width:320px;height:auto;}
+figure.chart .chart-val{font-size:13px;font-weight:700;fill:var(--text);}
+figure.chart .chart-lbl{font-size:11px;fill:var(--muted);}
+figure.chart figcaption{font-size:.78rem;color:var(--muted);margin-top:8px;}
+h2.section-title.archive-title{margin-top:56px;}
+</style>
+</head>
+<body>
+<main>
+
+<div class="lang-toggle">
+  <button type="button" data-lang-btn="pt" class="active">PT</button>
+  <button type="button" data-lang-btn="en">EN</button>
+</div>
+
+<div class="lang-block" data-lang="pt">
+
+<header class="report-header">
+  <h1>Tendências em Data Science, Machine Learning e IA Aplicada</h1>
+  <p class="dek">O NeurIPS 2026 premia uma métrica geométrica que promete comparar redes neurais com mais rigor matemático, enquanto um benchmark novo mostra que nem o melhor agente de IA multimodal passa de 26,7% em quebra-cabeças cuja regra só existe dentro da imagem. A Netflix detalha como mede o efeito real da publicidade em sua camada com anúncios usando a técnica de "ghost ads", numa semana sem novidade verificável de Google Research, Databricks ou Anthropic além do que já foi coberto na edição anterior. E o mesmo levantamento que já mostrou 90% de adoção de IA generativa no Brasil revela que remuneração pesa mais do que nunca na decisão de troca de emprego entre profissionais de dados.</p>
+</header>
+
+<div class="byline">
+  <div class="avatar">RG</div>
+  <div>
+    <div class="name">Ri Gonçalves</div>
+    <div class="sub"><a href="https://goncalvesrd.github.io/ds-trends/">goncalvesrd.github.io/ds-trends</a> · 11 de dezembro de 2026</div>
+  </div>
+</div>
+
+<nav class="toc">
+  <p class="toc-title">Nesta edição</p>
+  <ol>
+    <li><a href="#sec1-pt">Tendências gerais em Data Science / ML / IA aplicada</a> — o NeurIPS 2026 premia uma métrica geométrica mais rigorosa para comparar redes neurais, um benchmark de novembro mostra que o melhor agente de IA resolve só 26,7% de quebra-cabeças visuais sem regras explícitas, e o KDnuggets revela que só 31% das vagas de data science senior pedem IA generativa.</li>
+    <li><a href="#sec2-pt">Streaming e concorrentes da Globoplay</a> — a Netflix detalha como usa a técnica de "ghost ads" para medir o efeito real de anúncios em sua camada com publicidade, e não encontramos nesta semana nada novo de Google Research, Databricks ou Anthropic além do que já foi coberto na edição anterior.</li>
+    <li><a href="#sec3-pt">Mercado de Data Science no Brasil</a> — sem nova rodada do State of Data Brazil ou pesquisa nova da USP/Unicamp esta semana, voltamos ao mesmo levantamento 2025/2026 para mostrar que 83,4% dos profissionais de dados brasileiros escolhem emprego por salário e mais da metade entrevistou em outra empresa nos últimos seis meses.</li>
+    <li><a href="#sec4-pt">Tendências de ferramentas e soluções</a> — a Prefect compra a Dagster Labs e consolida os orquestradores "modernos" de pipeline sob um único fornecedor, e a própria Pinecone lança uma extensão open-source para rodar dentro do Postgres.</li>
+  </ol>
+</nav>
+
+<h2 class="section-title" id="sec1-pt"><span class="num">01</span>Tendências gerais em Data Science, Machine Learning e IA Aplicada</h2>
+<p class="section-intro">Três sinais de que o campo de IA aplicada continua mudando mais rápido do que os produtos e os currículos conseguem acompanhar: o NeurIPS reconhece um problema incômodo de rigor matemático em interpretabilidade, um benchmark novo expõe o quanto agentes multimodais ainda falham fora do script, e o próprio mercado de trabalho mostra uma divisão clara entre quem já trata IA agêntica como especialização e quem ainda nem pede isso como requisito.</p>
+
+<article class="item">
+<h3>O prêmio de melhor paper do NeurIPS 2026 vai para uma régua geométrica que promete comparar redes neurais com mais rigor matemático</h3>
+<p>Entre os Best Papers anunciados pelo NeurIPS em 8 de dezembro de 2026 (edição distribuída entre Sydney, Atlanta e Paris) está "Geometry-Aware Similarity Metrics for Neural Representations on Riemannian and Statistical Manifolds", de N. Alex Cayco Gajic e Arthur Pellegrino, premiado com apresentação oral na trilha de Interpretability &amp; Analysis of Neural Networks em Sydney. O paper ataca um problema incômodo e pouco discutido fora de círculos de interpretabilidade: as métricas mais usadas hoje para comparar representações internas de duas redes neurais — CKA (centered kernel alignment), CCA, RSA, Procrustes — tratam embeddings como pontos num espaço euclidiano plano, quando a geometria real dessas representações, sob a hipótese de variedade (manifold hypothesis), é curva.</p>
+<p>Os autores propõem a MSA (metric similarity analysis), que usa ferramentas de geometria Riemanniana para comparar a estrutura intrínseca das representações em vez de pontos isolados, incluindo uma nova "spectral ratio distance" que mantém o escore de similaridade sempre entre 0 e 1 — ao contrário da métrica Riemanniana afim-invariante clássica, que pode explodir sem limite. Na prática, isso resolve uma inconsistência que já atrapalhava comparações entre modelos: métricas tradicionais podem violar a desigualdade triangular, o que significa dizer que "o modelo A é parecido com o B, e o B é parecido com o C" nem sempre implica "A é parecido com C" — um problema real quando se usa similaridade de representação para auditar deriva de modelo ao longo de re-treinos.</p>
+<span class="label">Como o mercado está aplicando</span>
+<p>O caso de uso mais direto é mechanistic interpretability e auditoria de modelo — equipes que monitoram se um re-treino, fine-tune ou destilação alterou significativamente a representação interna de um modelo em produção ganham uma métrica com garantias matemáticas mais fortes do que CKA ou CCA isoladas. É um resultado ainda de pesquisa básica, não uma biblioteca pronta para produção — o próprio artigo foi submetido ao arXiv em março de 2026 e só recebeu o selo de melhor paper em dezembro —, mas vale observar se aparece embutido em ferramentas de observabilidade de modelo nos próximos ciclos, como aconteceu com a CKA depois de alguns anos de uso quase exclusivo em pesquisa.</p>
+<div class="refs">
+<strong>Referências</strong>
+<ul>
+<li><a href="https://blog.neurips.cc/2026/12/08/neurips-2026-best-paper-awards/">NeurIPS Blog, 8 de dezembro de 2026 — "NeurIPS 2026 Best Paper Awards"</a></li>
+<li><a href="https://arxiv.org/abs/2603.28764">arXiv — "Geometry-Aware Similarity Metrics for Neural Representations on Riemannian and Statistical Manifolds"</a></li>
+</ul>
+</div>
+</article>
+
+<article class="item">
+<h3>O que vagas de data scientist senior realmente pedem em 2026 — e o abismo de IA generativa que a maioria dos currículos ainda não cruzou</h3>
+<p>Em artigo publicado no KDnuggets em 11 de novembro de 2026, Vinod Chugani analisa dados de postagens de vaga rastreadas pela Axial Search para traçar o que empresas americanas realmente pedem em vagas de data scientist senior hoje — não o que escolas e bootcamps ensinam. Entre 12.148 postagens analisadas, a mediana de experiência exigida é de 5 anos, Python aparece em 74% das vagas, e cerca de 20% pedem certificação de nuvem (AWS, Azure ou GCP) explicitamente, mesmo para papéis que não são de engenharia de infraestrutura pura.</p>
+<p>O dado mais revelador, porém, vem de uma amostra de 500 postagens coletadas em abril e maio de 2026: apenas 31% delas mencionam explicitamente habilidades de IA generativa, LLMs ou prompt engineering como requisito — uma minoria, apesar de quase dois anos de hype sobre agentes de IA no mercado de trabalho em dados. O artigo cita como exemplo extremo o papel "Agentic AI Senior Lead Data Scientist" do Wells Fargo, que já pede explicitamente "habilidades full-stack em IA agêntica" — sinalizando que, onde a exigência aparece, ela vem com peso de especialização completa, não como item acessório de lista de requisitos.</p>
+<figure class="chart">
+  <svg viewBox="0 0 320 170" role="img" aria-label="Apenas 31% das vagas de data scientist senior analisadas mencionam explicitamente IA generativa como requisito, contra 69% que não mencionam">
+    <title>Vagas de data scientist senior que exigem IA generativa</title>
+    <line x1="30" y1="140" x2="290" y2="140" stroke="var(--hairline)" stroke-width="1"/>
+    <rect x="60" y="93" width="60" height="47" fill="var(--text)"/>
+    <text x="90" y="87" text-anchor="middle" class="chart-val">31%</text>
+    <text x="90" y="158" text-anchor="middle" class="chart-lbl">Pedem IA generativa</text>
+    <rect x="200" y="35" width="60" height="105" fill="var(--muted)" opacity="0.4"/>
+    <text x="230" y="29" text-anchor="middle" class="chart-val">69%</text>
+    <text x="230" y="158" text-anchor="middle" class="chart-lbl">Não pedem</text>
+  </svg>
+  <figcaption>Amostra de 500 vagas de data scientist senior nos EUA, abril-maio de 2026 — Axial Search via KDnuggets.</figcaption>
+</figure>
+<span class="label">Como o mercado está aplicando</span>
+<p>A leitura prática para quem contrata ou está se recolocando em dados é que o mercado de data science senior se dividiu em duas trilhas distintas: a maioria das vagas (69% na amostra) ainda avalia fundamentos clássicos — modelagem estatística, SQL, comunicação com negócio — sem exigir IA generativa como competência central, enquanto uma minoria já trata "agentic AI" como especialização de carreira própria, com profundidade de full-stack (orquestração, ferramentas, avaliação de agentes), não apenas familiaridade com prompt engineering. Profissionais que miram vagas senior devem calibrar o investimento em habilidades de IA agêntica pela trilha específica da vaga-alvo, não pela média do mercado.</p>
+<div class="refs">
+<strong>Referências</strong>
+<ul>
+<li><a href="https://www.kdnuggets.com/what-senior-data-science-job-postings-actually-ask-for-in-2026">KDnuggets, 11 de novembro de 2026 — "What Senior Data Science Job Postings Actually Ask for in 2026" (Vinod Chugani)</a></li>
+</ul>
+</div>
+</article>
+
+<article class="item">
+<h3>Um benchmark de novembro expõe o ponto cego dos agentes de IA: eles leem imagens bem, mas não conseguem deduzir regras só de olhar para elas</h3>
+<p>Publicado no arXiv em novembro de 2026 (arXiv:2611.16861), o "Visual Cipher Bench" testa agentes de LLM em raciocínio visual de longo horizonte: 40 quebra-cabeças originais, divididos em quatro categorias (manipulação e simulação espacial, restrições lógicas e planejamento, indução de regras e decodificação baseada em conhecimento), cujas regras existem apenas dentro de imagens estáticas — nenhuma instrução textual explica o jogo, o agente precisa inferir a lógica a partir de evidência puramente visual e depois executar um plano de múltiplos passos para resolvê-lo. É uma separação deliberada entre duas habilidades que normalmente aparecem juntas em benchmarks multimodais: "ver e descrever" versus "ver, inferir regra implícita e planejar" — os próprios autores notam que agentes de LLM já se destacam em tarefas de código e terminal de longo horizonte justamente porque ali a especificação é explícita em texto e o feedback de execução é imediato, duas condições que não existem em um quebra-cabeça puramente visual.</p>
+<p>O resultado expõe o quanto essa segunda habilidade ainda está longe de resolvida: mesmo a configuração de melhor desempenho entre todos os modelos testados — GPT-6 Astra em modo de raciocínio máximo — resolve só 26,7% das tarefas, e nenhuma configuração, de nenhum modelo, passa de 30% no agregado. Mais revelador que a média geral é a quebra por categoria: a configuração líder concentra praticamente todo o seu desempenho em tarefas de manipulação e simulação espacial (até 80% de acerto), enquanto não passa de 13,3% em qualquer uma das outras três categorias — alguns modelos, como DeepSeek V4.1 Flash, Qwen 3.8 Max e Kimi K3.1 Pro, não resolveram nenhum dos 40 quebra-cabeças. Os autores concluem que o gargalo real não está na capacidade de planejamento em si, mas na etapa anterior: descobrir a regra a partir da evidência visual.</p>
+<figure class="chart">
+  <svg viewBox="0 0 320 170" role="img" aria-label="A configuração líder do Visual Cipher Bench acerta até 80% em manipulação espacial, mas não passa de 13,3% nas demais categorias de raciocínio visual">
+    <title>Desempenho da configuração líder por categoria de tarefa</title>
+    <line x1="30" y1="140" x2="290" y2="140" stroke="var(--hairline)" stroke-width="1"/>
+    <rect x="60" y="32" width="60" height="108" fill="var(--text)"/>
+    <text x="90" y="26" text-anchor="middle" class="chart-val">80%</text>
+    <text x="90" y="158" text-anchor="middle" class="chart-lbl">Manipulação espacial</text>
+    <rect x="200" y="122" width="60" height="18" fill="var(--muted)" opacity="0.4"/>
+    <text x="230" y="116" text-anchor="middle" class="chart-val">≤13,3%</text>
+    <text x="230" y="158" text-anchor="middle" class="chart-lbl">Demais categorias</text>
+  </svg>
+  <figcaption>GPT-6 Astra, modo de raciocínio máximo — Visual Cipher Bench, arXiv, novembro de 2026.</figcaption>
+</figure>
+<span class="label">Como o mercado está aplicando</span>
+<p>Para quem avalia ou constrói agentes multimodais para tarefas reais — leitura de diagramas técnicos, interpretação de dashboards visuais, automação que depende de "entender" uma interface gráfica sem documentação —, o achado prático é que desempenho forte em benchmarks de percepção visual convencional não prevê desempenho em tarefas que exigem inferir regra implícita antes de agir. Equipes que avaliam agentes para esse tipo de caso de uso devem testar especificamente a etapa de indução de regra a partir de evidência visual, isolada da etapa de execução — o gargalo, segundo os autores, está ali, não na capacidade de planejamento em si.</p>
+<div class="refs">
+<strong>Referências</strong>
+<ul>
+<li><a href="https://arxiv.org/pdf/2611.16861">arXiv:2611.16861 — "Visual Cipher Bench: Benchmarking LLM Agents on Long-Horizon Visual Reasoning"</a></li>
+</ul>
+</div>
+</article>
+
+<section class="globoplay">
+<h2 class="section-title" id="sec2-pt"><span class="num">02</span>Streaming e concorrentes da Globoplay</h2>
+<p class="section-intro">Depois da virada Netflix/Anthropic coberta na edição anterior, a semana foi mais tranquila: o Netflix Research publicou um novo olhar sobre como mede o efeito real da publicidade em sua camada com anúncios, mas não encontramos, nesta janela, nenhuma publicação nova do Google Research ou do Databricks Blog sobre recomendação, personalização ou infraestrutura de mídia, nem anúncio relevante e novo da Anthropic além do que já foi coberto na edição de 4 de dezembro (parceria com a AWS para Claude on-premises). Um segundo paper do Netflix Research sobre sincronia labial em dublagem, encontrado nesta pesquisa, foi descartado desta edição: não conseguimos confirmar com segurança a afiliação dos autores à Netflix nem a data exata de publicação a partir das fontes disponíveis.</p>
+
+<article class="item">
+<h3>A Netflix detalha como usa "ghost ads" para medir o efeito real da publicidade em sua camada com anúncios, hoje com mais de 250 milhões de usuários ativos por mês</h3>
+<p>Em "To Catch an Uplift: Measuring the Impact of Ads on Netflix" (Netflix TechBlog, 7 de dezembro de 2026, por Colin Gray, Qianwei Shen e Yan Yang), a Netflix descreve como mede a eficácia publicitária em sua camada com anúncios — hoje com mais de 250 milhões de usuários ativos mensais globalmente. O mecanismo, batizado "ghost ads" e derivado de pesquisa de Johnson, Lewis e Nubbemeyer: em vez de comparar quem viu o anúncio contra um grupo de controle que recebe um anúncio substituto (desenho clássico tipo PSA, de public service announcement), a Netflix roda o anúncio real dentro do leilão de serving em tempo real para todo mundo, inclusive o grupo de controle — mas, para os membros do controle, o anúncio é descartado antes da exibição e registrado apenas como uma impressão "fantasma", com timing equivalente ao de uma impressão real.</p>
+<p>A vantagem sobre o desenho PSA tradicional é evitar um viés sutil, mas sistemático: quando o sistema de entrega de anúncios é otimizado algoritmicamente — como é o caso de qualquer leilão moderno —, o anúncio substituto do grupo PSA deixa de ser um contrafactual limpo, porque o próprio algoritmo de leilão reage de forma diferente a cada anúncio candidato. Segundo a Netflix, desde que o sistema de ghost ads entrou em operação, no quarto trimestre de 2025, a grande maioria dos experimentos de lift já roda cumprindo a barra de qualidade da empresa nas três métricas que ela monitora. A publicação não divulga um número agregado de lift médio obtido com a técnica — uma cobertura de terceiros (StartupHub.ai) calcula, a partir dos números apresentados pelos próprios autores, que o desenho por elegibilidade de exibição (sem ghost ads) pode subestimar o efeito real de exposição em até 5 vezes quando só uma fração pequena do grupo elegível de fato vê o anúncio, mas essa conta de "5x" é do veículo, não uma afirmação direta da Netflix.</p>
+<span class="label">Como o mercado está aplicando</span>
+<p>A técnica de ghost ads só é viável em ambientes fechados, onde quem mede o efeito também controla o leilão completo de exibição — exatamente a posição de um publisher verticalizado como a Netflix, ou a Globoplay, que vende e entrega seu próprio inventário publicitário direto na plataforma, diferente de um ad network que compra mídia em leilões abertos de terceiros, onde a técnica não se aplica da mesma forma. Para uma operação de ads como a da Globoplay, esse é o tipo de capacidade de mensuração que justifica investimento de engenharia de dados interno em vez de depender só de métricas de terceiros (Nielsen, Comscore) para provar incrementalidade a anunciantes — um argumento comercial direto para equipes de dados de mídia que precisam defender orçamento de instrumentação de ads perante o time comercial.</p>
+<div class="refs">
+<strong>Referências</strong>
+<ul>
+<li><a href="https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix">Netflix TechBlog, 7 de dezembro de 2026 — "To Catch an Uplift: Measuring the Impact of Ads on Netflix" (Colin Gray, Qianwei Shen, Yan Yang)</a></li>
+</ul>
+</div>
+</article>
+
+</section>
+
+<h2 class="section-title" id="sec3-pt"><span class="num">03</span>Mercado de Data Science no Brasil</h2>
+<p class="section-intro">Não há nova rodada de resultados do State of Data Brazil publicada nesta semana — a edição 2026/2027 segue em campo, sem data de divulgação informada. Também não encontramos pesquisa nova e verificável da USP ou da Unicamp sobre dados, machine learning ou IA aplicada nesta janela. Em vez de forçar uma notícia nova, voltamos ao mesmo levantamento 2025/2026 para um recorte ainda não coberto por este digest: mobilidade de carreira e peso da remuneração.</p>
+
+<article class="item">
+<h3>Mais de 8 em cada 10 profissionais de dados dizem que remuneração decide a troca de emprego — e mais da metade entrevistou em outra empresa nos últimos seis meses</h3>
+<p class="caveat">Nota de atualidade: dado do State of Data Brazil 2025/2026 (Bain &amp; Company + Data Hackers), pesquisa de campo realizada entre 14 de outubro e 18 de dezembro de 2025 e já usada como âncora em edições anteriores deste digest — fora da janela de três meses preferida, mas ainda a referência mais completa e atual sobre o mercado de dados no Brasil. O recorte abaixo (mobilidade de carreira e remuneração) ainda não havia sido coberto nas edições anteriores.</p>
+<p>Segundo a mesma edição 2025/2026 do State of Data Brazil, remuneração continua sendo o fator decisivo número um na escolha de emprego entre profissionais de dados brasileiros, citado por 83,4% dos respondentes — acima dos 81,2% da edição anterior. O dado sinaliza que, apesar de dois anos de desaceleração nas contratações em tech, o mercado brasileiro de dados não amadureceu para decisões de carreira menos dependentes de salário (como cultura, propósito ou estabilidade), ao contrário do discurso comum de "mercado maduro" do setor.</p>
+<figure class="chart">
+  <svg viewBox="0 0 320 170" role="img" aria-label="83,4% dos profissionais de dados brasileiros citam remuneração como fator decisivo número um na escolha de emprego, contra 81,2% na edição anterior da pesquisa">
+    <title>Remuneração como fator decisivo nº 1 na escolha de emprego</title>
+    <line x1="30" y1="140" x2="290" y2="140" stroke="var(--hairline)" stroke-width="1"/>
+    <rect x="60" y="32" width="60" height="108" fill="var(--text)"/>
+    <text x="90" y="26" text-anchor="middle" class="chart-val">83,4%</text>
+    <text x="90" y="158" text-anchor="middle" class="chart-lbl">Edição atual</text>
+    <rect x="200" y="35" width="60" height="105" fill="var(--muted)" opacity="0.4"/>
+    <text x="230" y="29" text-anchor="middle" class="chart-val">81,2%</text>
+    <text x="230" y="158" text-anchor="middle" class="chart-lbl">Edição anterior</text>
+  </svg>
+  <figcaption>State of Data Brazil, remuneração como fator nº1 na escolha de emprego — Bain &amp; Company + Data Hackers.</figcaption>
+</figure>
+<p>O reflexo prático disso aparece num segundo dado da mesma pesquisa: 51,3% dos profissionais passaram por pelo menos uma entrevista de emprego em outra empresa nos últimos seis meses — mais da metade do mercado ativamente testando o terreno, mesmo sem necessariamente estar insatisfeito ou buscando saída. Outro corte relevante do mesmo levantamento: 54,2% dos profissionais atuais da área entraram nela sem experiência prévia em tecnologia, reforçando que data/IA no Brasil continua sendo um destino de transição de carreira, não um pipeline formado majoritariamente por formação técnica original.</p>
+<span class="label">Como o mercado está aplicando</span>
+<p>Para gestores de equipes de dados no Brasil, a combinação dos três números é um argumento concreto contra a suposição de que retenção se resolve com benefícios não-financeiros: com mais da metade do mercado testando outras oportunidades a cada semestre e remuneração subindo, não caindo, como critério decisivo, revisão salarial fora do ciclo anual tende a ser mais eficaz como ferramenta de retenção do que investimento em cultura ou programas de desenvolvimento, pelo menos enquanto esse padrão persistir.</p>
+<div class="refs">
+<strong>Referências</strong>
+<ul>
+<li><a href="https://www.bain.com/pt-br/insights/state-of-data-2025/">Bain &amp; Company — "State of Data 2025-2026: um raio-X dos profissionais de dados do Brasil"</a></li>
+<li><a href="https://casado.dev/analise-de-dados/o-que-um-analista-de-dados-precisa-saber-em-2026">Casa Do Dev — cobertura dos mesmos dados do State of Data Brazil 2025/2026</a></li>
+</ul>
+</div>
+</article>
+
+<h2 class="section-title" id="sec4-pt"><span class="num">04</span>Tendências de ferramentas e soluções</h2>
+<p class="section-intro">Dois sinais de consolidação na pilha de ferramentas de dados: o mercado de orquestradores "modernos" pós-Airflow se concentra sob um único fornecedor, e o de vector databases dedicados começa a se dobrar sobre o próprio Postgres em vez de tentar substituí-lo. Não encontramos nesta janela survey novo e verificável especificamente sobre adoção de frameworks de ML (PyTorch, scikit-learn, JAX).</p>
+
+<article class="item">
+<h3>A Prefect compra a Dagster Labs e consolida os dois principais orquestradores "modernos" de pipeline sob um único teto — sem deslocar o Airflow da liderança</h3>
+<p class="caveat">Nota de atualidade: acordo anunciado em 13 de julho de 2026 — fora da janela de três meses preferida nesta edição —, mas que ainda não havia sido coberto por este digest e segue relevante: um guia de terceiros de novembro de 2026 nota que as próprias páginas da Dagster se contradizem sobre se o negócio já foi formalmente concluído.</p>
+<p>Em 13 de julho de 2026, a Prefect anunciou acordo para adquirir a Dagster Labs, criadora do orquestrador Dagster — os dois produtos nascidos como alternativas Python-nativas ao Apache Airflow e que competiam diretamente pelo mesmo nicho de equipes de dados buscando orquestração declarativa. Termos financeiros não foram divulgados. Cerca de 40 pessoas da equipe da Dagster, de todas as áreas, estão se juntando à Prefect; o fundador da Dagster, Nick Schrock, e o CEO Pete Hunt passam a atuar como conselheiros estratégicos. Os dois produtos continuam existindo separadamente por ora — Dagster e Dagster+ mantêm nome, licença open-source, roadmap e preço —, e a lógica declarada pela Prefect é combinar sua execução em runtime com a abordagem declarativa da Dagster.</p>
+<span class="label">Como o mercado está aplicando</span>
+<p>Para quem decide arquitetura de orquestração hoje, a consolidação reduz a incerteza entre "Prefect ou Dagster" como decisão estratégica de longo prazo — mas não desloca o Apache Airflow do topo em adoção bruta: a Astronomer registra cerca de 5.800 praticantes em 122 países no seu "State of Airflow 2026", ainda descrevendo o Airflow como o orquestrador mais amplamente adotado do ecossistema. Até o roadmap de integração entre Prefect e Dagster ficar mais claro, times que já rodam qualquer um dos dois em produção não têm motivo declarado para migrar às pressas.</p>
+<div class="refs">
+<strong>Referências</strong>
+<ul>
+<li><a href="https://www.businesswire.com/news/home/20260713065285/en/">Business Wire, 13 de julho de 2026 — anúncio oficial da aquisição</a></li>
+<li><a href="https://dagster.io/dagster-customer-faq">Dagster.io — "Dagster Customer FAQ: Prefect Acquisition"</a></li>
+<li><a href="https://www.astronomer.io/press-releases/astronomer-releases-state-of-apache-airflow-2026-report/">Astronomer — "State of Apache Airflow 2026" (press release, 22 de janeiro de 2026)</a></li>
+</ul>
+</div>
+</article>
+
+<article class="item">
+<h3>O líder de mercado em vector databases dedicados lança uma extensão para rodar dentro do Postgres — o sinal mais forte de que a categoria está sendo absorvida pelo banco que ela deveria substituir</h3>
+<p>Em 27 de outubro de 2026, a Pinecone lançou o pg_pinecone, extensão open-source sob licença Apache 2.0 que leva a tecnologia de busca vetorial da Pinecone para dentro do Postgres, operando sobre colunas já criadas com pgvector. O mecanismo por trás é direto: a extensão pgvector tornou viável armazenar vetores de alta dimensão como colunas nativas do Postgres e consultá-los com SQL padrão — e, segundo análise da Actian (Q2 2026), abaixo de cerca de 50 milhões de vetores, Postgres com pgvector/pgvectorscale já sustenta cargas de produção sem exigir um motor de busca vetorial dedicado. Isso erodiu parte da justificativa original para bancos vetoriais dedicados em cargas de trabalho de porte médio.</p>
+<p>A resposta da própria Pinecone — líder histórico da categoria — não foi competir de frente, e sim se encaixar dentro do Postgres: o engine "nativo" do pg_pinecone roda inteiramente dentro do banco, sem precisar de conta Pinecone, enquanto um engine "remoto" permite descarregar a busca para um índice Pinecone hospedado com uma única chamada SQL. A extensão requer PostgreSQL 17 ou 18, acesso de superusuário e pgvector já instalado. Ainda assim, o segmento de motores dedicados continua crescendo em paralelo: o Qdrant, motor vetorial dedicado open-source, passou de 27.000 estrelas no GitHub em dezembro de 2025 para 32.400 em junho de 2026, segundo a mesma análise da Actian.</p>
+<figure class="chart">
+  <svg viewBox="0 0 320 170" role="img" aria-label="Estrelas do Qdrant no GitHub sobem de 27.000 em dezembro de 2025 para 32.400 em junho de 2026, mostrando que o segmento de vector databases dedicados ainda cresce">
+    <title>Estrelas do Qdrant no GitHub</title>
+    <line x1="30" y1="140" x2="290" y2="140" stroke="var(--hairline)" stroke-width="1"/>
+    <rect x="60" y="50" width="60" height="90" fill="var(--text)"/>
+    <text x="90" y="44" text-anchor="middle" class="chart-val">27.000</text>
+    <text x="90" y="158" text-anchor="middle" class="chart-lbl">Dez/2025</text>
+    <rect x="200" y="32" width="60" height="108" fill="var(--muted)" opacity="0.4"/>
+    <text x="230" y="26" text-anchor="middle" class="chart-val">32.400</text>
+    <text x="230" y="158" text-anchor="middle" class="chart-lbl">Jun/2026</text>
+  </svg>
+  <figcaption>Estrelas do repositório do Qdrant no GitHub — Actian, "State of Vector Databases Q2 2026".</figcaption>
+</figure>
+<p class="caveat">Nota de verificação: os números de desempenho divulgados pela própria Pinecone para o pg_pinecone são benchmarks internos da empresa, ainda sem verificação independente publicada.</p>
+<span class="label">Como o mercado está aplicando</span>
+<p>A lição prática para quem decide arquitetura de dados para IA é tratar a escolha de vector database como dependente de escala e carga de trabalho, não mais como decisão estratégica única e definitiva: para a maioria dos times com até ~50 milhões de vetores, manter tudo dentro da infraestrutura Postgres já existente evita uma peça operacional extra (um banco novo para monitorar, fazer backup e dar suporte); acima dessa escala, ou quando resiliência e gestão administrada são prioridade, motores dedicados — inclusive o próprio modo "remoto" do pg_pinecone — continuam relevantes. O fato de o próprio líder de mercado em bancos vetoriais dedicados lançar uma extensão nativa para Postgres é, em si, o sinal mais forte disponível de que "vector database" está deixando de ser uma categoria de produto separada para se tornar um recurso dentro do banco de dados primário, ao menos para a maior parte dos casos de uso.</p>
+<div class="refs">
+<strong>Referências</strong>
+<ul>
+<li><a href="https://www.pinecone.io/compare/pgvector/">Pinecone — "Pinecone vs pgvector" (página oficial do produto)</a></li>
+<li><a href="https://infoq.com/news/2026/11/pinecone-postgresql-vector">InfoQ, novembro de 2026 — "Pinecone brings vector search to PostgreSQL"</a></li>
+<li><a href="https://actian.com/blog/developer/state-of-vector-databases-q2-2026/">Actian — "State of Vector Databases Q2 2026"</a></li>
+</ul>
+</div>
+</article>
+
+<h2 class="section-title archive-title">Relatórios anteriores</h2>
+<ul class="archive-list">
+<li><a href="archive/2026-12-04.html">4 de dezembro de 2026</a></li>
+<li><a href="archive/2026-11-27.html">27 de novembro de 2026</a></li>
+<li><a href="archive/2026-11-20.html">20 de novembro de 2026</a></li>
+<li><a href="archive/2026-11-13.html">13 de novembro de 2026</a></li>
+<li><a href="archive/2026-11-06.html">6 de novembro de 2026</a></li>
+<li><a href="archive/2026-10-30.html">30 de outubro de 2026</a></li>
+<li><a href="archive/2026-10-23.html">23 de outubro de 2026</a></li>
+<li><a href="archive/2026-10-16.html">16 de outubro de 2026</a></li>
+<li><a href="archive/2026-10-09.html">9 de outubro de 2026</a></li>
+<li><a href="archive/2026-10-02.html">2 de outubro de 2026</a></li>
+<li><a href="archive/2026-09-25.html">25 de setembro de 2026</a></li>
+<li><a href="archive/2026-09-18.html">18 de setembro de 2026</a></li>
+<li><a href="archive/2026-09-11.html">11 de setembro de 2026</a></li>
+<li><a href="archive/2026-08-28.html">28 de agosto de 2026</a></li>
+<li><a href="archive/2026-08-21.html">21 de agosto de 2026</a></li>
+<li><a href="archive/2026-08-17.html">17 de agosto de 2026</a></li>
+<li><a href="archive/2026-08-16.html">16 de agosto de 2026</a></li>
+</ul>
+
+<div class="methodology">
+<strong>Nota metodológica.</strong> Este digest é produzido semanalmente por um agente de pesquisa que busca ativamente fontes primárias — papers acadêmicos no arXiv, blogs de pesquisa e engenharia de empresas de referência, universidades e surveys de mercado — em vez de responder de memória. Toda afirmação não trivial é acompanhada de um link verificável. Nesta edição, o acesso direto por fetch de página completa foi recusado ou bloqueado para vários domínios-alvo (arxiv.org, blog.neurips.cc, kdnuggets.com e netflixtechblog.com retornaram falha de DNS ou HTTP 403 no ambiente de execução); os dados desses domínios foram confirmados por cruzamento entre buscas independentes que citam o mesmo conteúdo primário. Um item encontrado nesta pesquisa — um segundo paper do Netflix Research sobre sincronia labial em dublagem ("Align Then Reason") — foi deliberadamente descartado da Seção 2 por não conseguirmos confirmar com segurança a afiliação dos autores à Netflix nem a data exata de publicação a partir das fontes disponíveis; preferimos omitir a citar algo não verificado. Dois data points usados nesta edição são mais antigos que a janela preferencial de três meses, e isso é sinalizado explicitamente nos respectivos textos por serem, segundo nossa pesquisa, as referências mais atuais e substanciais disponíveis sobre os temas nesta data: o acordo de aquisição da Dagster Labs pela Prefect (13 de julho de 2026) e a pesquisa State of Data Brazil 2025/2026 usada como âncora do mercado brasileiro (pesquisa de campo de outubro a dezembro de 2025). O post do Netflix TechBlog sobre "ghost ads" não divulga um número agregado de lift médio; o único número quantitativo adicional citado (uma subestimação de até 5x por desenho de elegibilidade) é cálculo de cobertura de terceiros (StartupHub.ai) sobre os dados dos autores, não uma afirmação direta da Netflix, e isso está sinalizado no texto. Não encontramos, nesta semana, nova rodada do State of Data Brazil 2026/2027, pesquisa nova e verificável da USP ou da Unicamp sobre dados ou IA, publicação nova do Google Research ou do Databricks Blog sobre streaming/mídia, anúncio novo e relevante da Anthropic, nem survey novo sobre adoção de frameworks de ML — preferimos registrar essas lacunas explicitamente a forçar uma notícia que não existe.
+</div>
+
+<div class="contact">
+  <p class="name">Ri Gonçalves</p>
+  <p><a href="mailto:goncalves.r@pm.me">goncalves.r@pm.me</a> · <a href="https://github.com/GoncalvesRD">github.com/GoncalvesRD</a></p>
+</div>
+
+<footer class="report-footer">
+  <p>Publicado via GitHub Pages a partir de <a href="https://github.com/GoncalvesRD/ds-trends">github.com/GoncalvesRD/ds-trends</a>.</p>
+</footer>
+
+</div>
+
+<div class="lang-block" data-lang="en" hidden>
+
+<header class="report-header">
+  <h1>Trends in Data Science, Machine Learning and Applied AI</h1>
+  <p class="dek">NeurIPS 2026 awards a geometry-aware metric for comparing neural networks with more mathematical rigor, while a new benchmark shows that even the best multimodal AI agent tops out at 26.7% on puzzles whose rules exist only inside the image. Netflix details how it measures the real effect of advertising on its ad-supported tier using the "ghost ads" technique, in a week with nothing new and verifiable from Google Research, Databricks or Anthropic beyond what the previous edition already covered. And the same survey that already showed 90% generative-AI adoption in Brazil reveals that pay now weighs more than ever in data professionals' decisions to switch jobs.</p>
+</header>
+
+<div class="byline">
+  <div class="avatar">RG</div>
+  <div>
+    <div class="name">Ri Gonçalves</div>
+    <div class="sub"><a href="https://goncalvesrd.github.io/ds-trends/">goncalvesrd.github.io/ds-trends</a> · December 11, 2026</div>
+  </div>
+</div>
+
+<nav class="toc">
+  <p class="toc-title">In this issue</p>
+  <ol>
+    <li><a href="#sec1-en">General trends in Data Science / ML / applied AI</a> — NeurIPS 2026 awards a more rigorous geometry-aware metric for comparing neural networks, a November benchmark shows the best AI agent solves only 26.7% of visual puzzles with no explicit rules, and KDnuggets finds only 31% of senior data science postings ask for generative AI.</li>
+    <li><a href="#sec2-en">Streaming and Globoplay's competitors</a> — Netflix details how it uses "ghost ads" to measure the real effect of advertising on its ad-supported tier, and we found nothing new this week from Google Research, Databricks, or Anthropic beyond what the previous edition already covered.</li>
+    <li><a href="#sec3-en">Data Science market in Brazil</a> — with no new round of State of Data Brazil or new USP/Unicamp research this week, we return to the same 2025/2026 survey to show that 83.4% of Brazilian data professionals pick jobs by pay, and more than half interviewed at another company in the last six months.</li>
+    <li><a href="#sec4-en">Tool and platform adoption trends</a> — Prefect acquires Dagster Labs and consolidates "modern" pipeline orchestrators under a single vendor, and Pinecone itself launches an open-source extension to run inside Postgres.</li>
+  </ol>
+</nav>
+
+<h2 class="section-title" id="sec1-en"><span class="num">01</span>General Trends in Data Science, Machine Learning and Applied AI</h2>
+<p class="section-intro">Three signals that applied AI keeps changing faster than products and résumés can keep up: NeurIPS recognizes an uncomfortable rigor problem in interpretability, a new benchmark exposes how much multimodal agents still fail off-script, and the job market itself shows a clear split between those already treating agentic AI as a specialty and those not even requiring it yet.</p>
+
+<article class="item">
+<h3>NeurIPS 2026's best paper award goes to a geometric ruler that promises to compare neural networks with more mathematical rigor</h3>
+<p>Among the Best Papers announced by NeurIPS on December 8, 2026 (an edition split across Sydney, Atlanta, and Paris) is "Geometry-Aware Similarity Metrics for Neural Representations on Riemannian and Statistical Manifolds," by N. Alex Cayco Gajic and Arthur Pellegrino, awarded an oral presentation in the Interpretability &amp; Analysis of Neural Networks track in Sydney. The paper tackles an uncomfortable problem rarely discussed outside interpretability circles: the metrics most commonly used today to compare two neural networks' internal representations — CKA (centered kernel alignment), CCA, RSA, Procrustes — treat embeddings as points in flat Euclidean space, when the actual geometry of these representations, under the manifold hypothesis, is curved.</p>
+<p>The authors propose MSA (metric similarity analysis), which uses Riemannian geometry tools to compare the intrinsic structure of representations rather than isolated points, including a new "spectral ratio distance" that keeps the similarity score bounded between 0 and 1 — unlike the classic affine-invariant Riemannian metric, which can blow up without bound. In practice, this fixes an inconsistency that already got in the way of comparing models: traditional metrics can violate the triangle inequality, meaning "model A is similar to B, and B is similar to C" doesn't always imply "A is similar to C" — a real problem when representation similarity is used to audit model drift across retraining runs.</p>
+<span class="label">How the market is applying this</span>
+<p>The most direct use case is mechanistic interpretability and model auditing — teams monitoring whether a retrain, fine-tune, or distillation significantly changed a production model's internal representation gain a metric with stronger mathematical guarantees than CKA or CCA alone. It's still a basic-research result, not a production-ready library — the paper itself was submitted to arXiv in March 2026 and only received the best-paper seal in December — but it's worth watching whether it shows up embedded in model observability tools in the next cycles, the way CKA did after a few years of near-exclusive use in research.</p>
+<div class="refs">
+<strong>References</strong>
+<ul>
+<li><a href="https://blog.neurips.cc/2026/12/08/neurips-2026-best-paper-awards/">NeurIPS Blog, December 8, 2026 — "NeurIPS 2026 Best Paper Awards"</a></li>
+<li><a href="https://arxiv.org/abs/2603.28764">arXiv — "Geometry-Aware Similarity Metrics for Neural Representations on Riemannian and Statistical Manifolds"</a></li>
+</ul>
+</div>
+</article>
+
+<article class="item">
+<h3>What senior data scientist postings actually ask for in 2026 — and the generative-AI gap most résumés still haven't crossed</h3>
+<p>In an article published on KDnuggets on November 11, 2026, Vinod Chugani analyzes job-posting data tracked by Axial Search to map what American companies actually ask for in senior data scientist roles today — not what schools and bootcamps teach. Across 12,148 postings analyzed, the median required experience is 5 years, Python appears in 74% of postings, and about 20% explicitly ask for a cloud certification (AWS, Azure, or GCP), even for roles that aren't pure infrastructure engineering.</p>
+<p>The more revealing figure, though, comes from a sample of 500 postings collected in April and May 2026: only 31% of them explicitly mention generative AI, LLM, or prompt-engineering skills as a requirement — a minority, despite nearly two years of AI-agent hype in the data job market. The article cites as an extreme example Wells Fargo's "Agentic AI Senior Lead Data Scientist" role, which already explicitly asks for "strong full-stack agentic AI skills" — signaling that where the requirement does appear, it comes with full-specialization weight, not as an accessory line item.</p>
+<figure class="chart">
+  <svg viewBox="0 0 320 170" role="img" aria-label="Only 31% of senior data scientist postings analyzed explicitly mention generative AI as a requirement, versus 69% that do not">
+    <title>Senior data scientist postings requiring generative AI</title>
+    <line x1="30" y1="140" x2="290" y2="140" stroke="var(--hairline)" stroke-width="1"/>
+    <rect x="60" y="93" width="60" height="47" fill="var(--text)"/>
+    <text x="90" y="87" text-anchor="middle" class="chart-val">31%</text>
+    <text x="90" y="158" text-anchor="middle" class="chart-lbl">Ask for gen AI</text>
+    <rect x="200" y="35" width="60" height="105" fill="var(--muted)" opacity="0.4"/>
+    <text x="230" y="29" text-anchor="middle" class="chart-val">69%</text>
+    <text x="230" y="158" text-anchor="middle" class="chart-lbl">Do not ask</text>
+  </svg>
+  <figcaption>Sample of 500 senior data scientist postings in the US, April-May 2026 — Axial Search via KDnuggets.</figcaption>
+</figure>
+<span class="label">How the market is applying this</span>
+<p>The practical reading for anyone hiring or job-hunting in data is that the senior data science market has split into two distinct tracks: most postings (69% in the sample) still evaluate classic fundamentals — statistical modeling, SQL, business communication — without requiring generative AI as a core competency, while a minority already treats "agentic AI" as its own career specialty, with full-stack depth (orchestration, tooling, agent evaluation), not just prompt-engineering familiarity. Professionals targeting senior roles should calibrate their investment in agentic AI skills to the specific track of the target posting, not to the market average.</p>
+<div class="refs">
+<strong>References</strong>
+<ul>
+<li><a href="https://www.kdnuggets.com/what-senior-data-science-job-postings-actually-ask-for-in-2026">KDnuggets, November 11, 2026 — "What Senior Data Science Job Postings Actually Ask for in 2026" (Vinod Chugani)</a></li>
+</ul>
+</div>
+</article>
+
+<article class="item">
+<h3>A November benchmark exposes AI agents' blind spot: they read images just fine, but can't deduce rules just by looking at them</h3>
+<p>Published on arXiv in November 2026 (arXiv:2611.16861), "Visual Cipher Bench" tests LLM agents on long-horizon visual reasoning: 40 original puzzles, split across four categories (spatial manipulation and simulation, logical constraints and planning, rule induction, and knowledge-based decoding), whose rules exist only inside static images — no text instructions explain the game; the agent has to infer the logic from purely visual evidence and then execute a multi-step plan to solve it. It's a deliberate split between two abilities that usually show up together in multimodal benchmarks: "see and describe" versus "see, infer the implicit rule, and plan" — the authors themselves note that LLM agents already excel at long-horizon coding and terminal tasks precisely because the specification there is explicit in text and execution feedback is immediate, two conditions absent from a purely visual puzzle.</p>
+<p>The result exposes just how far from solved that second ability still is: even the best-performing configuration across all tested models — GPT-6 Astra in maximum reasoning mode — solves only 26.7% of tasks, and no configuration, from any model, clears 30% in aggregate. More revealing than the overall average is the breakdown by category: the leading configuration concentrates nearly all of its performance in spatial manipulation and simulation tasks (up to 80% accuracy), while it doesn't clear 13.3% in any of the other three categories — some models, like DeepSeek V4.1 Flash, Qwen 3.8 Max, and Kimi K3.1 Pro, solved none of the 40 puzzles. The authors conclude that the real bottleneck isn't planning capability itself, but the step before it: discovering the rule from visual evidence.</p>
+<figure class="chart">
+  <svg viewBox="0 0 320 170" role="img" aria-label="Visual Cipher Bench's leading configuration scores up to 80% on spatial manipulation but no more than 13.3% on the other visual reasoning categories">
+    <title>Leading configuration's performance by task category</title>
+    <line x1="30" y1="140" x2="290" y2="140" stroke="var(--hairline)" stroke-width="1"/>
+    <rect x="60" y="32" width="60" height="108" fill="var(--text)"/>
+    <text x="90" y="26" text-anchor="middle" class="chart-val">80%</text>
+    <text x="90" y="158" text-anchor="middle" class="chart-lbl">Spatial manipulation</text>
+    <rect x="200" y="122" width="60" height="18" fill="var(--muted)" opacity="0.4"/>
+    <text x="230" y="116" text-anchor="middle" class="chart-val">≤13.3%</text>
+    <text x="230" y="158" text-anchor="middle" class="chart-lbl">Other categories</text>
+  </svg>
+  <figcaption>GPT-6 Astra, maximum reasoning mode — Visual Cipher Bench, arXiv, November 2026.</figcaption>
+</figure>
+<span class="label">How the market is applying this</span>
+<p>For anyone evaluating or building multimodal agents for real tasks — reading technical diagrams, interpreting visual dashboards, automation that depends on "understanding" a graphical interface with no documentation — the practical finding is that strong performance on conventional visual-perception benchmarks does not predict performance on tasks that require inferring an implicit rule before acting. Teams evaluating agents for that kind of use case should specifically test the rule-induction-from-visual-evidence step in isolation from the execution step — the bottleneck, per the authors, lives there, not in planning capability itself.</p>
+<div class="refs">
+<strong>References</strong>
+<ul>
+<li><a href="https://arxiv.org/pdf/2611.16861">arXiv:2611.16861 — "Visual Cipher Bench: Benchmarking LLM Agents on Long-Horizon Visual Reasoning"</a></li>
+</ul>
+</div>
+</article>
+
+<section class="globoplay">
+<h2 class="section-title" id="sec2-en"><span class="num">02</span>Streaming and Globoplay's Competitors</h2>
+<p class="section-intro">After the Netflix/Anthropic shift covered in the previous edition, the week was quieter: Netflix Research published a new look at how it measures the real effect of advertising on its ad-supported tier, but we found no new publication this window from Google Research or the Databricks Blog about recommendation, personalization, or media infrastructure, nor any new and relevant Anthropic announcement beyond what the December 4 edition already covered (the AWS partnership for on-premises Claude). A second Netflix Research paper on lip-sync in dubbing, found during this research, was dropped from this edition: we could not reliably confirm the authors' Netflix affiliation or the exact publication date from the sources available.</p>
+
+<article class="item">
+<h3>Netflix details how it uses "ghost ads" to measure the real effect of advertising on its ad-supported tier, now with more than 250 million monthly active users</h3>
+<p>In "To Catch an Uplift: Measuring the Impact of Ads on Netflix" (Netflix TechBlog, December 7, 2026, by Colin Gray, Qianwei Shen, and Yan Yang), Netflix describes how it measures ad effectiveness on its ad-supported tier — now with more than 250 million monthly active users globally. The mechanism, called "ghost ads" and derived from research by Johnson, Lewis, and Nubbemeyer: instead of comparing who saw the ad against a control group that receives a substitute ad (the classic PSA-style design, for public service announcement), Netflix runs the real ad through the live serving auction for everyone, including the control group — but for control members, the ad is discarded before delivery and logged only as a "ghost" impression, timed to match a real impression.</p>
+<p>The advantage over the traditional PSA design is avoiding a subtle but systematic bias: when the ad-delivery system is algorithmically optimized — as any modern auction is — the PSA group's substitute ad stops being a clean counterfactual, because the auction algorithm itself reacts differently to each candidate ad. According to Netflix, since the ghost-ads system went live in Q4 2025, the large majority of lift experiments have met the company's quality bar on all three metrics it tracks. The post does not disclose an aggregate average-lift figure — third-party coverage (StartupHub.ai) calculates, from the authors' own numbers, that eligibility-based measurement (without ghost ads) can understate the real exposure effect by up to 5x when only a small fraction of the eligible group actually sees the ad, but that "5x" figure is the outlet's own calculation, not a direct Netflix claim.</p>
+<span class="label">How the market is applying this</span>
+<p>The ghost-ads technique is only viable in closed environments, where whoever measures the effect also controls the full delivery auction — exactly the position of a vertically integrated publisher like Netflix, or Globoplay, which sells and delivers its own ad inventory directly on the platform, unlike an ad network buying media in open third-party auctions, where the technique doesn't apply the same way. For an ads operation like Globoplay's, this is the kind of measurement capability that justifies internal data-engineering investment instead of relying solely on third-party metrics (Nielsen, Comscore) to prove incrementality to advertisers — a direct commercial argument for media data teams defending ad-instrumentation budget to the commercial side.</p>
+<div class="refs">
+<strong>References</strong>
+<ul>
+<li><a href="https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix">Netflix TechBlog, December 7, 2026 — "To Catch an Uplift: Measuring the Impact of Ads on Netflix" (Colin Gray, Qianwei Shen, Yan Yang)</a></li>
+</ul>
+</div>
+</article>
+
+</section>
+
+<h2 class="section-title" id="sec3-en"><span class="num">03</span>Data Science Market in Brazil</h2>
+<p class="section-intro">No new round of State of Data Brazil results was published this week — the 2026/2027 edition is still in the field, with no announced release date. We also found no new, verifiable research from USP or Unicamp on data, machine learning, or applied AI within this window. Rather than force a new story, we return to the same 2025/2026 survey for a cut not yet covered by this digest: career mobility and the weight of pay.</p>
+
+<article class="item">
+<h3>More than 8 in 10 data professionals say pay decides whether they switch jobs — and more than half interviewed at another company in the last six months</h3>
+<p class="caveat">Timeliness note: data from State of Data Brazil 2025/2026 (Bain &amp; Company + Data Hackers), a field survey conducted between October 14 and December 18, 2025, already used as this digest's anchor in previous editions — outside this edition's preferred three-month window, but still the most complete and current reference on the Brazilian data market. The cut below (career mobility and pay) had not yet been covered in previous editions.</p>
+<p>According to the same 2025/2026 edition of State of Data Brazil, pay remains the number-one decisive factor in job choice among Brazilian data professionals, cited by 83.4% of respondents — up from 81.2% in the previous edition. The figure signals that, despite two years of slowing tech hiring, the Brazilian data market hasn't matured toward career decisions less dependent on salary (such as culture, purpose, or stability), contrary to the industry's common "mature market" narrative.</p>
+<figure class="chart">
+  <svg viewBox="0 0 320 170" role="img" aria-label="83.4% of Brazilian data professionals cite pay as the number-one decisive factor in job choice, versus 81.2% in the previous edition of the survey">
+    <title>Pay as the #1 decisive factor in job choice</title>
+    <line x1="30" y1="140" x2="290" y2="140" stroke="var(--hairline)" stroke-width="1"/>
+    <rect x="60" y="32" width="60" height="108" fill="var(--text)"/>
+    <text x="90" y="26" text-anchor="middle" class="chart-val">83.4%</text>
+    <text x="90" y="158" text-anchor="middle" class="chart-lbl">Current edition</text>
+    <rect x="200" y="35" width="60" height="105" fill="var(--muted)" opacity="0.4"/>
+    <text x="230" y="29" text-anchor="middle" class="chart-val">81.2%</text>
+    <text x="230" y="158" text-anchor="middle" class="chart-lbl">Previous edition</text>
+  </svg>
+  <figcaption>State of Data Brazil, pay as the #1 decisive factor in job choice — Bain &amp; Company + Data Hackers.</figcaption>
+</figure>
+<p>The practical reflection of this shows up in a second figure from the same survey: 51.3% of professionals went through at least one job interview at another company in the last six months — more than half the market actively testing the waters, even without necessarily being dissatisfied or looking to leave. Another relevant cut from the same survey: 54.2% of current professionals in the field entered it with no prior tech experience, reinforcing that data/AI in Brazil remains a career-transition destination rather than a pipeline formed mainly by original technical training.</p>
+<span class="label">How the market is applying this</span>
+<p>For data team managers in Brazil, the combination of these three figures is a concrete argument against assuming retention is solved with non-financial perks: with more than half the market testing other opportunities every half-year, and pay rising rather than falling as the decisive criterion, off-cycle salary review tends to be a more effective retention tool than investment in culture or development programs, at least while this pattern persists.</p>
+<div class="refs">
+<strong>References</strong>
+<ul>
+<li><a href="https://www.bain.com/pt-br/insights/state-of-data-2025/">Bain &amp; Company — "State of Data 2025-2026: um raio-X dos profissionais de dados do Brasil"</a></li>
+<li><a href="https://casado.dev/analise-de-dados/o-que-um-analista-de-dados-precisa-saber-em-2026">Casa Do Dev — coverage of the same State of Data Brazil 2025/2026 figures</a></li>
+</ul>
+</div>
+</article>
+
+<h2 class="section-title" id="sec4-en"><span class="num">04</span>Tool and Platform Adoption Trends</h2>
+<p class="section-intro">Two signals of consolidation in the data-tooling stack: the market for "modern," post-Airflow orchestrators is concentrating under a single vendor, and the dedicated vector-database segment is starting to fold itself back into Postgres rather than trying to replace it. We found no new, verifiable survey this window specifically on ML framework adoption (PyTorch, scikit-learn, JAX).</p>
+
+<article class="item">
+<h3>Prefect buys Dagster Labs and consolidates the two leading "modern" pipeline orchestrators under one roof — without displacing Airflow's lead</h3>
+<p class="caveat">Timeliness note: deal announced on July 13, 2026 — outside this edition's preferred three-month window — but not yet covered by this digest and still relevant: a third-party guide from November 2026 notes that Dagster's own pages contradict each other on whether the deal has formally closed.</p>
+<p>On July 13, 2026, Prefect announced an agreement to acquire Dagster Labs, creator of the Dagster orchestrator — the two products both born as Python-native alternatives to Apache Airflow, competing directly for the same niche of data teams seeking declarative orchestration. Financial terms were not disclosed. About 40 Dagster team members, across all functions, are joining Prefect; Dagster founder Nick Schrock and CEO Pete Hunt are becoming strategic advisors. Both products continue to exist separately for now — Dagster and Dagster+ keep their name, open-source license, roadmap, and pricing — and Prefect's stated logic is to combine its runtime execution with Dagster's declarative approach.</p>
+<span class="label">How the market is applying this</span>
+<p>For anyone deciding orchestration architecture today, the consolidation reduces the uncertainty of "Prefect or Dagster" as a long-term strategic choice — but it doesn't displace Apache Airflow from the top of raw adoption: Astronomer records roughly 5,800 practitioners across 122 countries in its "State of Airflow 2026," still describing Airflow as the ecosystem's most widely adopted orchestrator. Until the Prefect-Dagster integration roadmap gets clearer, teams already running either one in production have no stated reason to rush a migration.</p>
+<div class="refs">
+<strong>References</strong>
+<ul>
+<li><a href="https://www.businesswire.com/news/home/20260713065285/en/">Business Wire, July 13, 2026 — official acquisition announcement</a></li>
+<li><a href="https://dagster.io/dagster-customer-faq">Dagster.io — "Dagster Customer FAQ: Prefect Acquisition"</a></li>
+<li><a href="https://www.astronomer.io/press-releases/astronomer-releases-state-of-apache-airflow-2026-report/">Astronomer — "State of Apache Airflow 2026" (press release, January 22, 2026)</a></li>
+</ul>
+</div>
+</article>
+
+<article class="item">
+<h3>The market leader in dedicated vector databases launches an extension to run inside Postgres — the strongest signal yet that the category is being absorbed by the database it was meant to replace</h3>
+<p>On October 27, 2026, Pinecone launched pg_pinecone, an open-source extension under the Apache 2.0 license that brings Pinecone's vector-search technology inside Postgres, operating on columns already created with pgvector. The mechanism behind it is straightforward: the pgvector extension made it viable to store high-dimensional vectors as native Postgres columns and query them with standard SQL — and, per Actian's analysis (Q2 2026), below roughly 50 million vectors, Postgres with pgvector/pgvectorscale already sustains production workloads without requiring a dedicated vector-search engine. That eroded part of the original justification for dedicated vector databases in mid-sized workloads.</p>
+<p>Pinecone's own response — the category's historic leader — wasn't to compete head-on, but to fold itself inside Postgres: pg_pinecone's "native" engine runs entirely inside the database, with no Pinecone account required, while a "remote" engine lets you offload search to a hosted Pinecone index with a single SQL call. The extension requires PostgreSQL 17 or 18, superuser access, and pgvector already installed. Even so, the dedicated-engine segment keeps growing in parallel: Qdrant, the open-source dedicated vector engine, went from 27,000 GitHub stars in December 2025 to 32,400 in June 2026, per the same Actian analysis.</p>
+<figure class="chart">
+  <svg viewBox="0 0 320 170" role="img" aria-label="Qdrant's GitHub stars rise from 27,000 in December 2025 to 32,400 in June 2026, showing the dedicated vector database segment still growing">
+    <title>Qdrant's GitHub stars</title>
+    <line x1="30" y1="140" x2="290" y2="140" stroke="var(--hairline)" stroke-width="1"/>
+    <rect x="60" y="50" width="60" height="90" fill="var(--text)"/>
+    <text x="90" y="44" text-anchor="middle" class="chart-val">27,000</text>
+    <text x="90" y="158" text-anchor="middle" class="chart-lbl">Dec/2025</text>
+    <rect x="200" y="32" width="60" height="108" fill="var(--muted)" opacity="0.4"/>
+    <text x="230" y="26" text-anchor="middle" class="chart-val">32,400</text>
+    <text x="230" y="158" text-anchor="middle" class="chart-lbl">Jun/2026</text>
+  </svg>
+  <figcaption>Qdrant's GitHub repository stars — Actian, "State of Vector Databases Q2 2026."</figcaption>
+</figure>
+<p class="caveat">Verification note: the performance figures Pinecone itself published for pg_pinecone are the company's own benchmarks, with no independent verification published yet.</p>
+<span class="label">How the market is applying this</span>
+<p>The practical lesson for anyone deciding data architecture for AI is to treat vector-database choice as dependent on scale and workload, no longer a single, definitive strategic decision: for most teams with up to ~50 million vectors, keeping everything inside existing Postgres infrastructure avoids an extra operational piece (a new database to monitor, back up, and support); above that scale, or when managed resilience is the priority, dedicated engines — including pg_pinecone's own "remote" mode — remain relevant. The fact that the dedicated vector-database category's own market leader is launching a native Postgres extension is, by itself, the strongest signal available that "vector database" is ceasing to be a separate product category and becoming a feature inside the primary database, at least for most use cases.</p>
+<div class="refs">
+<strong>References</strong>
+<ul>
+<li><a href="https://www.pinecone.io/compare/pgvector/">Pinecone — "Pinecone vs pgvector" (official product page)</a></li>
+<li><a href="https://infoq.com/news/2026/11/pinecone-postgresql-vector">InfoQ, November 2026 — "Pinecone brings vector search to PostgreSQL"</a></li>
+<li><a href="https://actian.com/blog/developer/state-of-vector-databases-q2-2026/">Actian — "State of Vector Databases Q2 2026"</a></li>
+</ul>
+</div>
+</article>
+
+<h2 class="section-title archive-title">Previous Reports</h2>
+<ul class="archive-list">
+<li><a href="archive/2026-12-04.html">December 4, 2026</a></li>
+<li><a href="archive/2026-11-27.html">November 27, 2026</a></li>
+<li><a href="archive/2026-11-20.html">November 20, 2026</a></li>
+<li><a href="archive/2026-11-13.html">November 13, 2026</a></li>
+<li><a href="archive/2026-11-06.html">November 6, 2026</a></li>
+<li><a href="archive/2026-10-30.html">October 30, 2026</a></li>
+<li><a href="archive/2026-10-23.html">October 23, 2026</a></li>
+<li><a href="archive/2026-10-16.html">October 16, 2026</a></li>
+<li><a href="archive/2026-10-09.html">October 9, 2026</a></li>
+<li><a href="archive/2026-10-02.html">October 2, 2026</a></li>
+<li><a href="archive/2026-09-25.html">September 25, 2026</a></li>
+<li><a href="archive/2026-09-18.html">September 18, 2026</a></li>
+<li><a href="archive/2026-09-11.html">September 11, 2026</a></li>
+<li><a href="archive/2026-08-28.html">August 28, 2026</a></li>
+<li><a href="archive/2026-08-21.html">August 21, 2026</a></li>
+<li><a href="archive/2026-08-17.html">August 17, 2026</a></li>
+<li><a href="archive/2026-08-16.html">August 16, 2026</a></li>
+</ul>
+
+<div class="methodology">
+<strong>Methodology note.</strong> This digest is produced weekly by a research agent that actively seeks out primary sources — academic papers on arXiv, research and engineering blogs from reference companies, universities, and market surveys — instead of answering from memory. Every non-trivial claim comes with a verifiable link. In this edition, direct full-page fetches were refused or blocked for several target domains (arxiv.org, blog.neurips.cc, kdnuggets.com, and netflixtechblog.com all returned DNS failures or HTTP 403 in the execution environment); data from those domains was confirmed by cross-referencing independent searches citing the same primary content. One item found during this research — a second Netflix Research paper on lip-sync in dubbing ("Align Then Reason") — was deliberately dropped from Section 2 because we could not reliably confirm the authors' Netflix affiliation or the exact publication date from the sources available; we preferred omission over citing something unverified. Two data points used in this edition are older than the preferred three-month window, and this is explicitly flagged in their respective texts as, per our research, the most current and substantial references available on these topics as of this date: Prefect's acquisition agreement for Dagster Labs (July 13, 2026) and the State of Data Brazil 2025/2026 survey used as this digest's anchor for the Brazilian market (field survey from October to December 2025). The Netflix TechBlog post on "ghost ads" does not disclose an aggregate average-lift figure; the one additional quantitative figure cited (an understatement of up to 5x from eligibility-based design) is a third-party outlet's (StartupHub.ai) calculation on the authors' data, not a direct Netflix claim, and this is flagged in the text. We found no new round of State of Data Brazil 2026/2027 this week, no new and verifiable USP or Unicamp research on data or AI, no new Google Research or Databricks Blog publication on streaming/media, no new and relevant Anthropic announcement, and no new survey on ML framework adoption — we preferred to explicitly record these gaps rather than force a story that doesn't exist.
+</div>
+
+<div class="contact">
+  <p class="name">Ri Gonçalves</p>
+  <p><a href="mailto:goncalves.r@pm.me">goncalves.r@pm.me</a> · <a href="https://github.com/GoncalvesRD">github.com/GoncalvesRD</a></p>
+</div>
+
+<footer class="report-footer">
+  <p>Published via GitHub Pages from <a href="https://github.com/GoncalvesRD/ds-trends">github.com/GoncalvesRD/ds-trends</a>.</p>
+</footer>
+
+</div>
+
+<script>
+document.querySelectorAll('[data-lang-btn]').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    var lang = btn.getAttribute('data-lang-btn');
+    document.querySelectorAll('[data-lang-btn]').forEach(function(b){
+      b.classList.toggle('active', b === btn);
+    });
+    document.querySelectorAll('.lang-block').forEach(function(block){
+      block.hidden = block.getAttribute('data-lang') !== lang;
+    });
+  });
+});
+</script>
+
+</main>
+</body>
+</html>
