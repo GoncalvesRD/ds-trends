@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digest DS/ML/IA — 18 de dezembro de 2026</title>
+<style>
+:root{--bg:#ffffff;--text:#1a1a1a;--muted:#6b6b6b;--hairline:#e6e6e6;--link:#1a1a1a;--link-hover:#1a8917;--serif:Georgia,'Iowan Old Style','Palatino Linotype','Book Antiqua',Palatino,serif;--sans:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;--globoplay-red:#FB0234;}
+*{box-sizing:border-box;}
+body{background:var(--bg);color:var(--text);font-family:var(--serif);margin:0;padding:0 24px 100px;}
+main{max-width:700px;margin:0 auto;}
+[hidden]{display:none!important;}
+.lang-toggle{display:flex;justify-content:flex-end;gap:8px;align-items:center;padding:20px 0 0;font-family:var(--sans);font-size:.78rem;}
+.lang-toggle button{background:none;border:1px solid var(--hairline);border-radius:20px;padding:5px 14px;font-family:var(--sans);font-size:.78rem;font-weight:600;letter-spacing:.03em;color:var(--muted);cursor:pointer;}
+.lang-toggle button.active{color:#fff;background:var(--text);border-color:var(--text);}
+header.report-header{padding:24px 0 0;}
+header.report-header h1{font-size:2.4rem;line-height:1.25;font-weight:400;margin:0 0 16px;letter-spacing:-.01em;}
+header.report-header .dek{font-size:1.15rem;color:var(--muted);font-style:italic;margin:0 0 28px;line-height:1.5;}
+.byline{display:flex;align-items:center;gap:14px;padding:20px 0;border-top:1px solid var(--hairline);border-bottom:1px solid var(--hairline);margin-bottom:40px;font-family:var(--sans);}
+.avatar{width:52px;height:52px;border-radius:50%;object-fit:cover;background:#1a1a1a;color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.05rem;font-weight:600;flex-shrink:0;}
+.byline .name{font-weight:600;font-size:.98rem;color:var(--text);line-height:1.5;}
+.byline .sub{font-size:.85rem;color:var(--muted);line-height:1.5;}
+.byline .sub a{color:var(--muted);}
+nav.toc{font-family:var(--sans);background:#fafafa;border:1px solid var(--hairline);border-radius:10px;padding:22px 26px;margin-bottom:48px;}
+nav.toc .toc-title{font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:0 0 14px;}
+nav.toc ol{margin:0;padding-left:22px;}
+nav.toc li{margin-bottom:12px;font-size:.92rem;line-height:1.55;color:var(--muted);}
+nav.toc li:last-child{margin-bottom:0;}
+nav.toc li a{font-weight:600;color:var(--text);text-decoration:none;}
+nav.toc li a:hover{color:var(--link-hover);}
+h2.section-title{font-family:var(--serif);font-size:1.7rem;font-weight:400;margin:64px 0 8px;scroll-margin-top:20px;}
+h2.section-title .num{color:var(--muted);font-size:1.1rem;margin-right:6px;}
+p.section-intro{font-family:var(--sans);color:var(--muted);font-size:.92rem;margin:0 0 32px;line-height:1.6;}
+article.item{margin:0 0 32px;}
+article.item+article.item{border-top:1px solid var(--hairline);padding-top:32px;}
+article.item h3{font-size:1.45rem;font-weight:400;line-height:1.35;margin:0 0 14px;}
+article.item p{font-size:1.08rem;line-height:1.8;margin:0 0 16px;color:var(--text);}
+.label{display:block;font-family:var(--sans);font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:22px 0 8px;}
+.refs{margin-top:20px;font-family:var(--sans);font-size:.85rem;color:var(--muted);}
+.refs strong{font-size:.78rem;text-transform:uppercase;letter-spacing:.05em;}
+.refs ul{margin:6px 0 0;padding-left:0;list-style:none;}
+.refs li{margin-bottom:4px;}
+a{color:var(--link);text-decoration:underline;text-decoration-color:var(--hairline);text-underline-offset:2px;}
+a:hover{color:var(--link-hover);text-decoration-color:var(--link-hover);}
+.caveat{font-family:var(--sans);font-size:.85rem;color:var(--muted);font-style:italic;margin-top:6px;}
+section.globoplay h2.section-title,section.globoplay h2.section-title .num,section.globoplay .label{color:var(--globoplay-red);}
+section.globoplay article.item{border-left:3px solid var(--globoplay-red);padding-left:20px;}
+section.globoplay article.item+article.item{border-top:1px solid var(--hairline);}
+section.globoplay a{text-decoration-color:rgba(251,2,52,.3);}
+section.globoplay a:hover{color:var(--globoplay-red);text-decoration-color:var(--globoplay-red);}
+.methodology{font-family:var(--sans);background:#fafafa;border:1px solid var(--hairline);border-radius:8px;padding:18px 22px;font-size:.88rem;color:var(--muted);line-height:1.6;margin:64px 0 0;}
+.methodology strong{color:var(--text);}
+.contact{font-family:var(--sans);margin:28px 0 0;padding-top:24px;border-top:1px solid var(--hairline);font-size:.9rem;color:var(--muted);line-height:1.8;}
+.contact .name{color:var(--text);font-weight:600;}
+footer.report-footer{margin-top:24px;padding-top:20px;font-family:var(--sans);color:var(--muted);font-size:.82rem;}
+footer.report-footer a{color:var(--muted);}
+.archive-list{list-style:none;padding:0;margin:10px 0 0;font-family:var(--sans);}
+.archive-list li{padding:8px 0;border-bottom:1px solid var(--hairline);font-size:.92rem;}
+figure.chart{margin:24px 0;font-family:var(--sans);text-align:center;}
+figure.chart svg{width:100%;max-width:320px;height:auto;}
+figure.chart .chart-val{font-size:13px;font-weight:700;fill:var(--text);}
+figure.chart .chart-lbl{font-size:11px;fill:var(--muted);}
+figure.chart figcaption{font-size:.78rem;color:var(--muted);margin-top:8px;}
+h2.section-title.archive-title{margin-top:56px;}
+</style>
+</head>
+<body>
+<main>
+
+<div class="lang-toggle">
+  <button type="button" data-lang-btn="pt" class="active">PT</button>
+  <button type="button" data-lang-btn="en">EN</button>
+</div>
+
+<div class="lang-block" data-lang="pt">
+
+<header class="report-header">
+  <h1>Tendências em Data Science, Machine Learning e IA Aplicada</h1>
+  <p class="dek">Um benchmark de dezembro mostra agentes de IA superando o estado da arte humano em 45 de 48 tarefas ativas de pesquisa em machine learning — mas por recombinação de técnicas já conhecidas, não por insight original — enquanto o Google Research propõe uma única função de perda que elimina a necessidade de anotar raciocínios para treinar modelos. A Netflix detalha a arquitetura de agentes por trás do AI Discover e lança o GlowNet para reconstruir vídeo em HDR, e a Anthropic coloca milhares de agentes Claude para vasculhar dados biológicos públicos, abrindo até US$ 100 milhões em bolsas para testar as descobertas candidatas. Sem rodada nova do State of Data Brazil esta semana, voltamos ao levantamento 2025/2026 para mostrar que mais da metade dos profissionais de dados no Brasil entrou na área sem experiência prévia em tecnologia. E o Google coloca o TensorFlow em modo de manutenção com a versão 2.22, no mesmo mês em que o ranking do DB-Engines mostra o Databricks como o maior ganho de pontuação do ano entre todos os sistemas de banco de dados.</p>
+</header>
+
+<div class="byline">
+  <div class="avatar">RG</div>
+  <div>
+    <div class="name">Ri Gonçalves</div>
+    <div class="sub"><a href="https://goncalvesrd.github.io/ds-trends/">goncalvesrd.github.io/ds-trends</a> · 18 de dezembro de 2026</div>
+  </div>
+</div>
+
+<nav class="toc">
+  <p class="toc-title">Nesta edição</p>
+  <ol>
+    <li><a href="#sec1-pt">Tendências gerais em Data Science / ML / IA aplicada</a> — um benchmark de dezembro mostra agentes de IA batendo o estado da arte humano em 45 de 48 tarefas de pesquisa em ML por recombinação, não por insight novo, e o Google Research propõe uma função de perda que treina modelos de raciocínio sem anotação humana de raciocínio.</li>
+    <li><a href="#sec2-pt">Streaming e concorrentes da Globoplay</a> — a Netflix detalha a arquitetura de agentes do AI Discover e lança o GlowNet para upscaling de vídeo em HDR, a Databricks argumenta que a mídia está virando uma "economia de previsão", e a Anthropic usa milhares de agentes Claude para vasculhar dados biológicos públicos e abre até US$ 100 milhões em bolsas.</li>
+    <li><a href="#sec3-pt">Mercado de Data Science no Brasil</a> — sem rodada nova do State of Data Brazil esta semana, voltamos ao levantamento 2025/2026 para destacar que mais da metade dos profissionais de dados no Brasil entrou na área sem experiência prévia em tecnologia.</li>
+    <li><a href="#sec4-pt">Tendências de ferramentas e soluções</a> — o Google coloca o TensorFlow em modo de manutenção com a versão 2.22, e o ranking de novembro do DB-Engines mostra o Databricks com o maior ganho de pontuação do ano entre todos os sistemas, enquanto o Oracle segue perdendo terreno.</li>
+  </ol>
+</nav>
+
+<h2 class="section-title" id="sec1-pt"><span class="num">01</span>Tendências gerais em Data Science, Machine Learning e IA Aplicada</h2>
+<p class="section-intro">Dois sinais do mesmo movimento: agentes de IA já produzem, em escala, métodos que batem baselines humanos em pesquisa de ML — mas por recombinação ampla, não por diagnóstico original — e a própria engenharia de treino desses modelos está sendo reformulada para depender cada vez menos de anotação humana.</p>
+
+<article class="item">
+<h3>Um benchmark de dezembro mostra agentes de IA batendo o estado da arte humano em 45 de 48 tarefas ativas de pesquisa em machine learning — mas por recombinação, não por insight original</h3>
+<p>O paper "Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research" (arXiv:2612.03329, dezembro de 2026, Bohan Lyu e mais de 70 coautores, com cobertura própria do Berkeley AI Research em 5 de dezembro) testou sete LLMs de fronteira, rodando como agentes de codificação no esforço máximo de raciocínio, contra 48 problemas retirados de subcampos de pesquisa em ML atualmente ativos — não benchmarks estáticos e já resolvidos, mas questões em aberto no momento da coleta. Em 45 dos 48 problemas, os agentes produziram métodos que superaram a melhor baseline humana conhecida. O dado central do paper, porém, não é o placar: revisores especialistas humanos analisaram as soluções vencedoras e concluíram que a maioria delas é recombinação ampla de técnicas já existentes na literatura, não diagnóstico novo de por que os métodos atuais falham. Ou seja, os agentes exploram bem um espaço de busca já mapeado, mas não demonstraram a capacidade de identificar a causa raiz de um problema não resolvido — a diferença entre otimizar dentro de um paradigma e propor um paradigma novo.</p>
+<figure class="chart">
+  <svg viewBox="0 0 320 170" role="img" aria-label="Agentes de IA superaram a melhor baseline humana conhecida em 45 das 48 tarefas de pesquisa em ML testadas, contra 3 tarefas em que humanos mantiveram a liderança">
+    <title>Tarefas de pesquisa em ML vencidas por agentes de IA vs. por humanos</title>
+    <line x1="30" y1="140" x2="290" y2="140" stroke="var(--hairline)" stroke-width="1"/>
+    <rect x="60" y="30" width="60" height="110" fill="var(--text)"/>
+    <text x="90" y="24" text-anchor="middle" class="chart-val">45 de 48</text>
+    <text x="90" y="158" text-anchor="middle" class="chart-lbl">Agentes venceram</text>
+    <rect x="200" y="133" width="60" height="7" fill="var(--muted)" opacity="0.4"/>
+    <text x="230" y="127" text-anchor="middle" class="chart-val">3 de 48</text>
+    <text x="230" y="158" text-anchor="middle" class="chart-lbl">Humanos mantiveram</text>
+  </svg>
+  <figcaption>FantasticML, dez/2026 — tarefas de pesquisa em ML ativa vencidas por agentes de 7 LLMs de fronteira vs. baseline humana.</figcaption>
+</figure>
+<span class="label">Como o mercado está aplicando</span>
+<p>Para equipes de pesquisa aplicada, o resultado é um argumento a favor de usar agentes de codificação para varreduras amplas de hiperparâmetros, ablações e recombinação de técnicas conhecidas — tarefas de busca em espaço já mapeado, onde "tentar muitas coisas rápido" é a vantagem comparativa do agente —, mas não como evidência de que já é seguro delegar a formulação do problema ou o diagnóstico de por que uma abordagem atual está travada: essa parte continua sendo trabalho humano, segundo o próprio desenho do benchmark.</p>
+<div class="refs">
+<strong>Referências</strong>
+<ul>
+<li><a href="https://arxiv.org/abs/2612.03329">arXiv:2612.03329 — "Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research" (Bohan Lyu et al.), dezembro de 2026</a></li>
+<li><a href="https://bair.berkeley.edu/blog/2026/12/05/fantasticml/">Berkeley AI Research (BAIR) Blog, 5 de dezembro de 2026</a></li>
+</ul>
+</div>
+</article>
+
+<article class="item">
+<h3>O Google Research propõe uma única função de perda que substitui SFT e RL por um "parâmetro de comprometimento" — eliminando a necessidade de anotar raciocínios para treinar modelos</h3>
+<p>Em "Commitment tuning: training reasoning models without annotated rationales" (Google Research Blog, 4 de dezembro de 2026), pesquisadores atacam um problema estrutural do pós-treino padrão de modelos de raciocínio: a receita usual encadeia SFT (fine-tuning supervisionado sobre traços de raciocínio anotados por humanos) seguido de RLVR (RL com recompensas verificáveis), mas SFT se ajusta a ruído nos rótulos e RLVR trava em "cold start" quando o modelo quase nunca acerta de início. O paper propõe a família de perdas J_Q, construída sobre o q-logaritmo de Tsallis, com um único parâmetro de "comprometimento" q entre 0 e 1: q=0 recupera exatamente RLVR; q=1 recupera a log-verossimilhança da resposta correta tratando o raciocínio como variável latente — o mesmo limite inferior que o SFT otimiza. Comprometimento define uma amplificação de gradiente por exemplo, proporcional à probabilidade de sucesso elevada a -q, que dá mais peso a exemplos difíceis e ajuda a escapar do cold start. O algoritmo derivado, GARL (Gradient-Amplified RL), treina em um único estágio a partir de pares entrada-saída, sem nenhum raciocínio anotado — e se reduz ao algoritmo VeriFree quando q=0.</p>
+<p>O dado mais relevante para quem avalia robustez: com 20% dos rótulos corrompidos no benchmark FinQA (modelo Qwen3 0.6B), o treino com q=1 — equivalente a SFT puro — sofreu queda relativa de 29% no pass@1 (de 21,9 para 15,6), enquanto q=0,75 sofreu queda relativa de no máximo 3% em qualquer métrica. Comparado a um GRPO guiado por prompt e recompensa moldada (com q ajustado em dados de validação), o GARL venceu em majority-vote@16 e pass@16 em todos os modelos e benchmarks testados, com vantagens de +1,5 a +29,7 pontos dependendo do modelo.</p>
+<figure class="chart">
+  <svg viewBox="0 0 320 170" role="img" aria-label="Sob 20% de rótulos corrompidos, o treino com q=1 (equivalente a SFT puro) sofreu queda relativa de 29% no pass@1, contra no máximo 3% com q=0,75"><title>Queda relativa de pass@1 sob rótulos corrompidos</title>
+    <line x1="30" y1="140" x2="290" y2="140" stroke="var(--hairline)" stroke-width="1"/>
+    <rect x="60" y="30" width="60" height="110" fill="var(--text)"/>
+    <text x="90" y="24" text-anchor="middle" class="chart-val">29%</text>
+    <text x="90" y="158" text-anchor="middle" class="chart-lbl">q = 1 (SFT puro)</text>
+    <rect x="200" y="129" width="60" height="11" fill="var(--muted)" opacity="0.4"/>
+    <text x="230" y="123" text-anchor="middle" class="chart-val">≤3%</text>
+    <text x="230" y="158" text-anchor="middle" class="chart-lbl">q = 0,75</text>
+  </svg>
+  <figcaption>Queda relativa de pass@1 com 20% de rótulos corrompidos, FinQA, Qwen3 0.6B (Google Research, dez/2026).</figcaption>
+</figure>
+<span class="label">Como o mercado está aplicando</span>
+<p>Para times que treinam modelos de raciocínio ou agentes fora do domínio de texto puro — robótica, automação de fluxos financeiros, qualquer caso onde só existe rótulo de resultado final, não um traço de raciocínio anotado por humano —, isso remove uma dependência cara de pipelines de anotação e entrega robustez materialmente maior a ruído de rótulo do que SFT puro, uma alavanca concreta para quem hoje está preso a um pipeline de dois estágios frágil à qualidade dos dados do primeiro estágio.</p>
+<div class="refs">
+<strong>Referências</strong>
+<ul>
+<li><a href="https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/">Google Research Blog, 4 de dezembro de 2026 — "Commitment tuning: training reasoning models without annotated rationales"</a></li>
+</ul>
+</div>
+</article>
+
+<section class="globoplay">
+<h2 class="section-title" id="sec2-pt"><span class="num">02</span>Streaming e Concorrentes da Globoplay</h2>
+<p class="section-intro">A Netflix publicou duas peças técnicas relevantes em novembro — a arquitetura de agentes por trás da nova aba de descoberta por IA, e um modelo de reconstrução de vídeo para HDR — enquanto a Databricks defende que mídia está virando uma "economia de previsão". E, como sempre acompanhamos a Anthropic independente do tema, a semana trouxe o anúncio mais recente da empresa: milhares de agentes Claude vasculhando dados biológicos públicos.</p>
+
+<article class="item">
+<h3>A Netflix detalha a arquitetura por trás do AI Discover: um "harness" de agentes que decide, a cada pedido, como combinar LLMs com os sistemas de recomendação já existentes</h3>
+<p>Em "Engineering AI Discover" (Netflix TechBlog, 17 de novembro de 2026), a Netflix descreve a arquitetura por trás do AI Discover, uma nova aba experimental do app de TV liberada para um grupo pequeno de membros nos EUA. A decisão de design central não é usar um modelo único para tudo, mas uma "camada de inteligência": um harness de agentes com arquitetura controller-executor que decide, a cada pedido, como combinar LLMs com os sistemas de recomendação já existentes da Netflix, em vez de substituí-los por um modelo monolítico. Um componente chamado MemberLLM pré-computa "resumos de gosto" (taste summaries) de forma offline, mantendo o trabalho pesado de LLM fora do caminho de resposta em tempo real — um controle direto de latência. E as regras de segurança e elegibilidade de conteúdo vivem em código determinístico, não em prompts: a saída do LLM é tratada como entrada não confiável, nunca como a fonte de verdade para uma regra que precisa ser garantida. A publicação não divulga números de latência, taxa de fallback ou impacto em métricas de membro — é uma descrição de arquitetura, não um relatório de resultado.</p>
+<span class="label">Como o mercado está aplicando</span>
+<p>Para uma plataforma como a Globoplay avaliando descoberta conversacional ou agêntica, a lição de design não é "adicionar uma caixa de chat com LLM" — é essa decisão de arquitetura: tratar o LLM como um componente intercambiável orquestrado por um controlador determinístico que continua usando a infraestrutura de elegibilidade, compliance e orçamento de latência já existente em código, em vez de delegar essas garantias a um prompt, que não pode ser confiado para impor uma restrição rígida.</p>
+<div class="refs">
+<strong>Referências</strong>
+<ul>
+<li><a href="https://netflixtechblog.com/engineering-ai-discover">Netflix TechBlog, 17 de novembro de 2026 — "Engineering AI Discover"</a></li>
+<li><a href="https://about.netflix.com/en/news/introducing-ai-discover">Netflix — "Introducing AI Discover" (anúncio oficial)</a></li>
+</ul>
+</div>
+</article>
+
+<article class="item">
+<h3>A Netflix lança o GlowNet, que reconstrói vídeo SDR comprimido de 8 bits em HDR de 16 bits pronto para produção — ainda em piloto, com revisão humana obrigatória</h3>
+<p>Em "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet" (Netflix TechBlog, 30 de novembro de 2026), a empresa descreve o GlowNet, um modelo que reconstrói material SDR comprimido de 8 bits em HDR de 16 bits no espaço de cor amplo ACES2065-1. Em vez de uma rede única fazendo tudo, a tarefa é dividida em três módulos especializados — motor de estrutura, motor de cena e motor de cor —, treinados sobre um novo conjunto de dados curado internamente, a "HDR Media Table". A Netflix comparou o GlowNet contra ferramentas comerciais (LTX HDR, Runway Ruby, Topaz Hyperion 2.5), mas não divulgou números quantitativos de qualidade. O modelo segue em piloto com um conjunto pequeno de produções, e a publicação é explícita: revisão humana é obrigatória antes de qualquer plano ser considerado final — não é um pipeline de remasterização autônomo.</p>
+<span class="label">Como o mercado está aplicando</span>
+<p>É relevante para o catálogo próprio da Globoplay de conteúdo mais antigo ou adquirido em bitrate baixo: o sinal é que mesmo a Netflix, com orçamento de ML e infraestrutura muito maior, trata isso como ferramenta de aumento de produtividade de um colorista humano, não como automação completa — um contraponto útil contra qualquer pressão interna para "automatizar de ponta a ponta" decisões de remasterização de catálogo.</p>
+<div class="refs">
+<strong>Referências</strong>
+<ul>
+<li><a href="https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet">Netflix TechBlog, 30 de novembro de 2026 — "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet"</a></li>
+</ul>
+</div>
+</article>
+
+<article class="item">
+<h3>A Databricks argumenta que a medição de mídia está migrando de atenção pós-fato para previsão de demanda antes do investimento — e que isso exige dados unificados, não mais pipelines isolados</h3>
+<p class="caveat">Nota de atualidade: este é um texto de posicionamento da própria Databricks (que vende a infraestrutura de dados que o argumento recomenda), não um case técnico independente — sem números de antes/depois divulgados. Mantido porque o diagnóstico tem mecanismo concreto e relevância direta para operações de mídia e dados de audiência.</p>
+<p>Em "The media industry is becoming a prediction economy" (Databricks Blog, 26 de outubro de 2026), a empresa argumenta que a medição de mídia e publicidade está deixando de olhar métricas de atenção pós-fato (visualizações, taxa de conclusão) para focar em previsão de demanda antes do investimento — decidir o que produzir e o quanto investir em mídia com base em previsão, não em relatório posterior. O argumento central é que essa mudança exige uma base de dados unificada e governada, e não mais pipelines isolados por time ou fornecedor. Uma citação do CEO Ali Ghodsi resume o diagnóstico: os modelos hoje têm "um problema de contexto, não de inteligência" — ou seja, o gargalo para aplicar IA a decisões de mídia raramente é a qualidade do modelo, é o acesso fragmentado e não governado aos dados.</p>
+<span class="label">Como o mercado está aplicando</span>
+<p>O diagnóstico é útil justamente por vir de uma fonte interessada: ele combina com o que operações de mídia como a própria Globoplay costumam viver na prática — a restrição real para usar LLMs ou ML em decisões de conteúdo e publicidade raramente é a capacidade do modelo, é se os dados de vendas de anúncio, operação de conteúdo e assinantes estão em tabelas governadas e combináveis que um agente consiga de fato consultar. É um argumento para priorizar unificação de dados sobre perseguir o modelo mais novo.</p>
+<div class="refs">
+<strong>Referências</strong>
+<ul>
+<li><a href="https://www.databricks.com/blog/media-industry-becoming-prediction-economy">Databricks Blog, 26 de outubro de 2026 — "The media industry is becoming a prediction economy"</a></li>
+</ul>
+</div>
+</article>
+
+<article class="item">
+<h3>A Anthropic usa milhares de agentes Claude para vasculhar dados biológicos públicos e lança um catálogo de "conjecturas" — com até US$ 100 milhões em bolsas para testá-las</h3>
+<p>Em "Introducing Claude Conjectures" (anthropic.com, 17 de dezembro de 2026), a Anthropic descreve um problema estrutural da ciência: mesmo um cientista produtivo tem sorte se gerar um punhado de ideias de pesquisa igualmente fortes por ano — o gargalo costuma ser geração de hipótese, não capacidade experimental. A iniciativa ataca isso com times de milhares de agentes Claude analisando dados públicos de genômica e estrutura de proteínas, em geral com apenas orientação de alto nível ("encontre algo novo ou sem precedentes"). As técnicas incluem análises customizadas (como busca de repetições de DNA), modelos de predição de dobra de proteína, uma base chamada mgdb, e uma técnica batizada "genome gazing": dar ao Claude até 64 mil letras de DNA bruto e pedir que encontre padrões sem nenhum software especializado. A empresa também construiu o VIA-align, uma ferramenta open-source de comparação de forma de proteínas que iguala a precisão das ferramentas lentas na velocidade das rápidas. Agentes "pares" criticam cada leitura candidata, checam ineditismo contra a literatura, tentam reproduzir o resultado e avaliam importância; só então cientistas da Anthropic revisam e refinam as leituras mais fortes.</p>
+<p>O resultado, acumulado nos últimos dois meses: dezenas de milhares de descobertas candidatas rastreadas, das quais algumas centenas entraram num catálogo público curado, com evidência preliminar de laboratório já sustentando quatro conjecturas. Um exemplo dado pela própria empresa: uma família proposta de receptores olfativos em tubarões, do tipo GPR139, com centenas a milhares de genes em algumas espécies — contra famílias classicamente conhecidas, que não passam de cerca de 138 genes. O financiamento soma até US$ 100 milhões: cada projeto aceito recebe US$ 120 mil em dinheiro (incluindo até US$ 20 mil para custos indiretos) mais US$ 100 mil em créditos de uso do Claude, uma bolsa por conjectura, exigindo afiliação acadêmica ou sem fins lucrativos e acesso ao Claude Enterprise ou Team — com a exigência de publicar os resultados, incluindo resultados nulos, em até seis meses.</p>
+<span class="label">Como o mercado está aplicando</span>
+<p>Para quem acompanha a Anthropic de perto, independente do recorte de streaming, o padrão estrutural transfere bem para outros domínios: usar enxames de agentes baratos para geração ampla e de baixo custo de hipóteses sobre um corpus grande e não estruturado, com triagem por agentes-pares antes de gastar tempo caro de especialista humano — um padrão aplicável a garimpar metadados de conteúdo, logs de produção ou anomalias de padrão de audiência em busca de correlações não óbvias que mereçam a atenção de um cientista de dados humano, em vez de tratar cada tarefa de LLM como uma chamada única e cara.</p>
+<div class="refs">
+<strong>Referências</strong>
+<ul>
+<li><a href="https://www.anthropic.com/conjectures">Anthropic, 17 de dezembro de 2026 — "Introducing Claude Conjectures"</a></li>
+</ul>
+</div>
+</article>
+</section>
+
+<h2 class="section-title" id="sec3-pt"><span class="num">03</span>Mercado de Data Science no Brasil</h2>
+<p class="section-intro">Não encontramos nesta semana nenhuma rodada nova do State of Data Brazil, nenhuma pesquisa nova e verificável da USP ou da Unicamp sobre dados, ML ou IA aplicada, nem outro sinal de mercado brasileiro com fonte primária confiável e ainda não coberto. Em vez de forçar uma notícia, voltamos ao levantamento 2025/2026 (Bain &amp; Company + Data Hackers) — já usado como âncora em diversas edições anteriores — para um recorte específico que apareceu só de passagem na semana passada, mas nunca havia sido o item principal.</p>
+
+<article class="item">
+<h3>Mais da metade dos profissionais de dados no Brasil entrou na área sem nenhuma experiência prévia em tecnologia</h3>
+<p class="caveat">Nota de atualidade: dado do State of Data Brazil 2025/2026 (Bain &amp; Company + Data Hackers), pesquisa de campo realizada entre 14 de outubro e 18 de dezembro de 2025 e já usada como âncora em diversas edições anteriores deste digest — fora da janela de três meses preferida, mas ainda a referência mais completa e atual sobre o mercado de dados no Brasil. Este recorte específico (origem de carreira) só havia aparecido de passagem na edição da semana passada; esta semana o trazemos como item principal, na ausência de dado novo.</p>
+<p>Segundo a mesma edição 2025/2026 do State of Data Brazil, 54,2% dos profissionais que hoje atuam na área de dados no Brasil entraram nela sem nenhuma experiência prévia em tecnologia — vindos de áreas como administração, ciências sociais, engenharias não relacionadas a computação ou mudança de carreira via bootcamp. O dado reforça um ponto estrutural do mercado brasileiro: dados e IA aqui continuam sendo majoritariamente um destino de transição de carreira, não um pipeline formado principalmente por formação técnica original em ciência da computação ou áreas afins.</p>
+<figure class="chart">
+  <svg viewBox="0 0 320 170" role="img" aria-label="54,2% dos profissionais de dados no Brasil entraram na área sem experiência prévia em tecnologia, contra 45,8% que já vinham de áreas técnicas">
+    <title>Origem de carreira dos profissionais de dados no Brasil</title>
+    <line x1="30" y1="140" x2="290" y2="140" stroke="var(--hairline)" stroke-width="1"/>
+    <rect x="60" y="30" width="60" height="110" fill="var(--text)"/>
+    <text x="90" y="24" text-anchor="middle" class="chart-val">54,2%</text>
+    <text x="90" y="158" text-anchor="middle" class="chart-lbl">Sem experiência prévia</text>
+    <rect x="200" y="47" width="60" height="93" fill="var(--muted)" opacity="0.4"/>
+    <text x="230" y="41" text-anchor="middle" class="chart-val">45,8%</text>
+    <text x="230" y="158" text-anchor="middle" class="chart-lbl">Com experiência prévia</text>
+  </svg>
+  <figcaption>State of Data Brazil 2025/2026 — origem de carreira dos profissionais de dados, Bain &amp; Company + Data Hackers.</figcaption>
+</figure>
+<span class="label">Como o mercado está aplicando</span>
+<p>Para quem contrata e desenvolve equipes de dados no Brasil, isso é um argumento contra ancorar critério de contratação ou nivelamento salarial em pedigree de diploma de ciência da computação: a maioria do mercado atual chegou por outro caminho. Estruturar avaliação por portfólio e projeto prático, e manter investimento em programas internos de mobilidade de analista para cientista de dados, mapeia melhor como a maior parte da força de trabalho atual de fato chegou à área do que assumir uma linha de base de formação técnica que já não é majoritária.</p>
+<div class="refs">
+<strong>Referências</strong>
+<ul>
+<li><a href="https://www.bain.com/pt-br/insights/state-of-data-2025/">Bain &amp; Company — "State of Data Brazil 2025/2026" (com Data Hackers)</a></li>
+</ul>
+</div>
+</article>
+
+<h2 class="section-title" id="sec4-pt"><span class="num">04</span>Tendências de Ferramentas e Soluções</h2>
+<p class="section-intro">Duas peças de movimento na pilha de dados: o Google reduz formalmente o investimento no TensorFlow justo quando o ranking de popularidade de bancos de dados mostra o lakehouse como a categoria que mais ganhou terreno no ano — com o Oracle, o líder histórico, perdendo mais pontos do que qualquer outro sistema.</p>
+
+<article class="item">
+<h3>O Google coloca o TensorFlow em modo de manutenção com a versão 2.22 — só correções críticas e atualização de dependências dali em diante</h3>
+<p>Com o lançamento da versão 2.22, por volta de 9 ou 10 de dezembro de 2026 (no blog oficial de desenvolvedores do Google, com cobertura detalhada por veículos como Help Net Security e LetsDataScience), o TensorFlow entra formalmente em modo de manutenção: a partir dali, o projeto recebe apenas correções críticas de bug e atualizações de dependência (incluindo suporte a novas versões do Python), sem data definida para o fim desse regime, e sem desenvolvimento de novas funcionalidades. Para trabalho novo de IA generativa, o próprio Google recomenda migrar para Keras 3, JAX ou TorchTPU. O TensorFlow Lite segue o mesmo caminho, direcionando novos usuários para o sucessor LiteRT. Uma mudança incompatível já chega com a 2.22: o pacote não instala mais o TensorBoard por padrão, então qualquer chamada às APIs tf.summary ou ao callback do Keras para TensorBoard passa a falhar até o pacote ser instalado manualmente.</p>
+<span class="label">Como o mercado está aplicando</span>
+<p>Isso não é uma surpresa técnica — é a formalização de uma migração que já estava em curso havia anos, com a maior parte dos projetos novos e grande parte da pesquisa acadêmica já rodando em PyTorch ou JAX — mas muda o cálculo de risco para quem ainda mantém sistemas de produção em TensorFlow: correções críticas continuam vindo, então não há urgência de migração forçada, mas qualquer decisão de começar algo novo sobre o framework deixou de fazer sentido, e orçamento de migração para sistemas legados deveria entrar no roadmap de médio prazo em vez de ficar indefinidamente adiado.</p>
+<div class="refs">
+<strong>Referências</strong>
+<ul>
+<li><a href="https://developers.googleblog.com/en/whats-new-in-tensorflow-222/">Google Developers Blog, dezembro de 2026 — "What's new in TensorFlow 2.22"</a></li>
+<li><a href="https://www.helpnetsecurity.com/2026/12/10/tensorflow-2-22-released/">Help Net Security, 10 de dezembro de 2026 — cobertura do lançamento e do modo de manutenção</a></li>
+</ul>
+</div>
+</article>
+
+<article class="item">
+<h3>O ranking de novembro do DB-Engines mostra o Databricks com o maior ganho de pontuação do ano entre todos os sistemas de banco de dados — enquanto o Oracle, ainda líder, perde mais do que qualquer outro</h3>
+<p class="caveat">Nota de atualidade: o acesso direto a db-engines.com foi bloqueado pela rede desta sessão; os números abaixo vêm de uma análise de terceiros (x-cmd.com) que lê diretamente o ranking público do DB-Engines, não de uma leitura direta da página oficial nesta edição.</p>
+<p>Segundo "The Database Ladder, 2026-11" (x-cmd.com, publicado em torno de 10 de dezembro de 2026, com base no ranking de popularidade do DB-Engines), o Databricks registrou o maior ganho de pontuação ao longo do ano entre todos os sistemas de banco de dados do ranking: +45,26 pontos. No mesmo levantamento, o Oracle — que segue como líder isolado do ranking geral — perdeu 143,63 pontos no ano, a maior queda de qualquer sistema. O PostgreSQL também ganhou terreno, +38,32 pontos no ano, ficando a apenas 3,84 pontos do terceiro colocado (SQL Server). O índice do DB-Engines combina volume de busca, menções em fóruns técnicos, vagas de emprego e menções em redes sociais — um salto desse tamanho para uma categoria inteira (lakehouse) reflete deslocamento amplo de atenção de mercado, não o lançamento de um único produto; a queda sustentada do Oracle ao longo do ano reflete a continuação de migrações plurianuais de RDBMS licenciado legado para alternativas cloud-native ou abertas.</p>
+<figure class="chart">
+  <svg viewBox="0 0 320 170" role="img" aria-label="O Databricks ganhou 45,26 pontos de popularidade no ranking DB-Engines ao longo do ano, enquanto o Oracle perdeu 143,63 pontos no mesmo período">
+    <title>Variação anual de pontuação no ranking DB-Engines</title>
+    <line x1="30" y1="140" x2="290" y2="140" stroke="var(--hairline)" stroke-width="1"/>
+    <rect x="60" y="105" width="60" height="35" fill="var(--text)"/>
+    <text x="90" y="99" text-anchor="middle" class="chart-val">+45,26</text>
+    <text x="90" y="158" text-anchor="middle" class="chart-lbl">Databricks (ano)</text>
+    <rect x="200" y="30" width="60" height="110" fill="var(--muted)" opacity="0.4"/>
+    <text x="230" y="24" text-anchor="middle" class="chart-val">-143,63</text>
+    <text x="230" y="158" text-anchor="middle" class="chart-lbl">Oracle (ano)</text>
+  </svg>
+  <figcaption>Variação de pontuação no ranking de popularidade DB-Engines, nov/2026 vs. nov/2025 (análise de x-cmd.com sobre dados do DB-Engines).</figcaption>
+</figure>
+<span class="label">Como o mercado está aplicando</span>
+<p>Para times de plataforma de dados — inclusive a própria operação de dados de uma empresa de mídia como a Globoplay —, é um sinal de que atenção de mercado e disponibilidade de talento seguem se concentrando em torno de habilidades nativas de lakehouse (Databricks/Spark/Delta) e no ecossistema Postgres, enquanto conhecimento especializado em Oracle vira um recurso cada vez mais raro e caro de contratar — relevante para decisões de build-vs-buy e de contratação num roadmap de dados plurianual.</p>
+<div class="refs">
+<strong>Referências</strong>
+<ul>
+<li><a href="https://www.x-cmd.com/blog/261210-database-ladder/">x-cmd.com, "The Database Ladder, 2026-11: Oracle Dropped 143.63 Points in a Year, and PostgreSQL Is Just 3.84 Behind Third Place"</a></li>
+</ul>
+</div>
+</article>
+
+<p class="caveat">Sobre bancos de dados vetoriais dedicados: não encontramos nesta semana nenhum dado novo e verificável de participação de mercado ou crescimento de adoção com metodologia confiável — os números disponíveis (estrelas no GitHub, contagem de clientes autodeclarada por fornecedores) não permitem comparação direta entre Pinecone, Qdrant, Weaviate e Milvus. Preferimos registrar essa lacuna a forçar uma comparação sem base sólida.</p>
+
+<h2 class="section-title archive-title">Relatórios anteriores</h2>
+<ul class="archive-list">
+<li><a href="archive/2026-12-11.html">11 de dezembro de 2026</a></li>
+<li><a href="archive/2026-12-04.html">4 de dezembro de 2026</a></li>
+<li><a href="archive/2026-11-27.html">27 de novembro de 2026</a></li>
+<li><a href="archive/2026-11-20.html">20 de novembro de 2026</a></li>
+<li><a href="archive/2026-11-13.html">13 de novembro de 2026</a></li>
+<li><a href="archive/2026-11-06.html">6 de novembro de 2026</a></li>
+<li><a href="archive/2026-10-30.html">30 de outubro de 2026</a></li>
+<li><a href="archive/2026-10-23.html">23 de outubro de 2026</a></li>
+<li><a href="archive/2026-10-16.html">16 de outubro de 2026</a></li>
+<li><a href="archive/2026-10-09.html">9 de outubro de 2026</a></li>
+<li><a href="archive/2026-10-02.html">2 de outubro de 2026</a></li>
+<li><a href="archive/2026-09-25.html">25 de setembro de 2026</a></li>
+<li><a href="archive/2026-09-18.html">18 de setembro de 2026</a></li>
+<li><a href="archive/2026-09-11.html">11 de setembro de 2026</a></li>
+<li><a href="archive/2026-08-28.html">28 de agosto de 2026</a></li>
+<li><a href="archive/2026-08-21.html">21 de agosto de 2026</a></li>
+<li><a href="archive/2026-08-17.html">17 de agosto de 2026</a></li>
+<li><a href="archive/2026-08-16.html">16 de agosto de 2026</a></li>
+</ul>
+
+<div class="methodology">
+<strong>Nota metodológica.</strong> Este digest é produzido semanalmente por um agente de pesquisa que busca ativamente fontes primárias — papers acadêmicos no arXiv, blogs de pesquisa e engenharia de empresas de referência, universidades e surveys de mercado — em vez de responder de memória. Toda afirmação não trivial é acompanhada de um link verificável, e quando um exemplo não pôde ser confirmado numa fonte primária, preferimos registrar essa lacuna a inventar ou generalizar um caso. Nesta edição, o acesso direto por fetch de página completa foi recusado ou bloqueado pela rede da sessão para vários domínios-alvo (arxiv.org, bair.berkeley.edu, netflixtechblog.com, about.netflix.com, db-engines.com, x-cmd.com, developers.googleblog.com e helpnetsecurity.com retornaram falha de DNS ou bloqueio HTTP nesta execução); os dados desses domínios foram confirmados via busca e cruzamento com coberturas independentes que citam o mesmo conteúdo primário, com exceção de research.google, databricks.com e anthropic.com, cujas páginas foram lidas diretamente com sucesso. Um dado deste digest é mais antigo que a janela preferida de três meses, e isso está sinalizado explicitamente no texto correspondente como, segundo nossa pesquisa, a referência mais atual e substancial disponível sobre o tema: a pesquisa de campo do State of Data Brazil 2025/2026, usada como âncora para o mercado brasileiro (coleta entre 14 de outubro e 18 de dezembro de 2025). Não encontramos nesta semana nenhum dado novo e verificável de mercado para bancos de dados vetoriais dedicados, nenhuma rodada nova do State of Data Brazil, nem pesquisa nova e verificável da USP ou da Unicamp sobre dados, ML ou IA — preferimos registrar essas lacunas explicitamente a forçar uma notícia que não existe.
+</div>
+
+<div class="contact">
+  <p class="name">Ri Gonçalves</p>
+  <p><a href="mailto:goncalves.r@pm.me">goncalves.r@pm.me</a> · <a href="https://github.com/GoncalvesRD">github.com/GoncalvesRD</a></p>
+</div>
+
+<footer class="report-footer">
+  <p>Publicado via GitHub Pages a partir de <a href="https://github.com/GoncalvesRD/ds-trends">github.com/GoncalvesRD/ds-trends</a>.</p>
+</footer>
+
+</div>
+
+<div class="lang-block" data-lang="en" hidden>
+
+<header class="report-header">
+  <h1>Trends in Data Science, Machine Learning and Applied AI</h1>
+  <p class="dek">A December benchmark shows AI agents beating the human state of the art on 45 of 48 active machine-learning research tasks — but through recombination of already-known techniques, not original insight — while Google Research proposes a single loss function that removes the need to annotate reasoning traces to train models. Netflix details the agent architecture behind AI Discover and ships GlowNet to reconstruct video into HDR, and Anthropic sets thousands of Claude agents loose on public biological data, opening up to $100M in grants to test the resulting candidate discoveries. With no new round of State of Data Brazil this week, we return to the 2025/2026 survey to show that more than half of Brazil's data professionals entered the field with no prior technology experience. And Google puts TensorFlow into maintenance mode with version 2.22, the same month the DB-Engines ranking shows Databricks as the single biggest score gain of the year among all database systems.</p>
+</header>
+
+<div class="byline">
+  <div class="avatar">RG</div>
+  <div>
+    <div class="name">Ri Gonçalves</div>
+    <div class="sub"><a href="https://goncalvesrd.github.io/ds-trends/">goncalvesrd.github.io/ds-trends</a> · December 18, 2026</div>
+  </div>
+</div>
+
+<nav class="toc">
+  <p class="toc-title">In this edition</p>
+  <ol>
+    <li><a href="#sec1-en">General trends in Data Science / ML / applied AI</a> — a December benchmark shows AI agents beating the human state of the art on 45 of 48 ML research tasks through recombination, not new insight, and Google Research proposes a loss function that trains reasoning models without human-annotated reasoning.</li>
+    <li><a href="#sec2-en">Streaming and Globoplay's competitors</a> — Netflix details the agent architecture behind AI Discover and ships GlowNet for HDR video upscaling, Databricks argues media is becoming a "prediction economy," and Anthropic uses thousands of Claude agents to mine public biological data, opening up to $100M in grants.</li>
+    <li><a href="#sec3-en">Data Science market in Brazil</a> — with no new round of State of Data Brazil this week, we return to the 2025/2026 survey to highlight that more than half of Brazil's data professionals entered the field with no prior tech experience.</li>
+    <li><a href="#sec4-en">Tool and platform adoption trends</a> — Google puts TensorFlow into maintenance mode with version 2.22, and November's DB-Engines ranking shows Databricks with the year's biggest score gain among all systems, while Oracle keeps losing ground.</li>
+  </ol>
+</nav>
+
+<h2 class="section-title" id="sec1-en"><span class="num">01</span>General Trends in Data Science, Machine Learning and Applied AI</h2>
+<p class="section-intro">Two signals of the same movement: AI agents are already producing, at scale, methods that beat human baselines in ML research — but through broad recombination, not original diagnosis — while the engineering of how these models are trained is being reshaped to depend less and less on human annotation.</p>
+
+<article class="item">
+<h3>A December benchmark shows AI agents beating the human state of the art on 45 of 48 active machine-learning research tasks — but through recombination, not original insight</h3>
+<p>The paper "Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research" (arXiv:2612.03329, December 2026, Bohan Lyu and more than 70 co-authors, with its own coverage from Berkeley AI Research on December 5) tested seven frontier LLMs, run as coding agents at maximum reasoning effort, against 48 problems drawn from currently active ML research subfields — not static, already-solved benchmarks, but open questions at the time of collection. On 45 of the 48 problems, the agents produced methods that beat the best known human baseline. The paper's central finding, though, isn't the score: human expert reviewers examined the winning solutions and found that most of them were broad recombination of techniques already in the literature, not a new diagnosis of why current methods fail. In other words, the agents search a well-mapped space effectively, but did not demonstrate the ability to identify the root cause of an unsolved problem — the difference between optimizing within a paradigm and proposing a new one.</p>
+<figure class="chart">
+  <svg viewBox="0 0 320 170" role="img" aria-label="AI agents beat the best known human baseline on 45 of 48 tested ML research tasks, versus 3 tasks where humans kept the lead">
+    <title>ML research tasks won by AI agents vs. by humans</title>
+    <line x1="30" y1="140" x2="290" y2="140" stroke="var(--hairline)" stroke-width="1"/>
+    <rect x="60" y="30" width="60" height="110" fill="var(--text)"/>
+    <text x="90" y="24" text-anchor="middle" class="chart-val">45 of 48</text>
+    <text x="90" y="158" text-anchor="middle" class="chart-lbl">Agents won</text>
+    <rect x="200" y="133" width="60" height="7" fill="var(--muted)" opacity="0.4"/>
+    <text x="230" y="127" text-anchor="middle" class="chart-val">3 of 48</text>
+    <text x="230" y="158" text-anchor="middle" class="chart-lbl">Humans kept lead</text>
+  </svg>
+  <figcaption>FantasticML, Dec 2026 — active ML research tasks won by agents from 7 frontier LLMs vs. human baseline.</figcaption>
+</figure>
+<span class="label">How the market is applying this</span>
+<p>For applied research teams, this is an argument for using coding agents for broad sweeps of hyperparameters, ablations and recombination of known techniques — search tasks over an already-mapped space, where "try many things fast" is the agent's comparative advantage — but not evidence that it's yet safe to delegate problem formulation or diagnosing why a current approach is stuck: that part remains human work, by the benchmark's own design.</p>
+<div class="refs">
+<strong>References</strong>
+<ul>
+<li><a href="https://arxiv.org/abs/2612.03329">arXiv:2612.03329 — "Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research" (Bohan Lyu et al.), December 2026</a></li>
+<li><a href="https://bair.berkeley.edu/blog/2026/12/05/fantasticml/">Berkeley AI Research (BAIR) Blog, December 5, 2026</a></li>
+</ul>
+</div>
+</article>
+
+<article class="item">
+<h3>Google Research proposes a single loss function that replaces SFT and RL with a "commitment" parameter — removing the need to annotate reasoning traces to train models</h3>
+<p>In "Commitment tuning: training reasoning models without annotated rationales" (Google Research Blog, December 4, 2026), researchers tackle a structural problem in standard reasoning-model post-training: the usual recipe chains SFT (supervised fine-tuning on human-annotated reasoning traces) followed by RLVR (RL with verifiable rewards), but SFT fits noise in the labels and RLVR stalls at "cold start" when the model almost never succeeds early on. The paper proposes the J_Q loss family, built on the Tsallis q-logarithm, with a single "commitment" parameter q between 0 and 1: q=0 exactly recovers RLVR; q=1 recovers the log-likelihood of the correct answer treating the reasoning trace as a latent variable — the same lower bound SFT optimizes. Commitment sets a per-example gradient amplification proportional to the success probability raised to -q, upweighting hard examples and helping escape cold start. The resulting algorithm, GARL (Gradient-Amplified RL), trains in a single stage from input-output pairs alone, with no annotated reasoning at all — and reduces to the VeriFree algorithm when q=0.</p>
+<p>The most relevant number for anyone evaluating robustness: with 20% of labels corrupted on the FinQA benchmark (Qwen3 0.6B model), training with q=1 — equivalent to pure SFT — suffered a 29% relative drop in pass@1 (from 21.9 to 15.6), while q=0.75 suffered at most a 3% relative drop on any metric. Compared against prompted, reward-shaped GRPO (with q tuned on validation data), GARL won on majority-vote@16 and pass@16 across every model and benchmark tested, with leads of +1.5 to +29.7 points depending on the model.</p>
+<figure class="chart">
+  <svg viewBox="0 0 320 170" role="img" aria-label="Under 20% corrupted labels, training with q=1 (equivalent to pure SFT) suffered a 29% relative drop in pass@1, versus at most 3% with q=0.75"><title>Relative pass@1 drop under corrupted labels</title>
+    <line x1="30" y1="140" x2="290" y2="140" stroke="var(--hairline)" stroke-width="1"/>
+    <rect x="60" y="30" width="60" height="110" fill="var(--text)"/>
+    <text x="90" y="24" text-anchor="middle" class="chart-val">29%</text>
+    <text x="90" y="158" text-anchor="middle" class="chart-lbl">q = 1 (pure SFT)</text>
+    <rect x="200" y="129" width="60" height="11" fill="var(--muted)" opacity="0.4"/>
+    <text x="230" y="123" text-anchor="middle" class="chart-val">≤3%</text>
+    <text x="230" y="158" text-anchor="middle" class="chart-lbl">q = 0.75</text>
+  </svg>
+  <figcaption>Relative pass@1 drop with 20% corrupted labels, FinQA, Qwen3 0.6B (Google Research, Dec 2026).</figcaption>
+</figure>
+<span class="label">How the market is applying this</span>
+<p>For teams training reasoning models or agents outside pure text — robotics, financial workflow automation, any case where only the final outcome is labeled, not a human-annotated reasoning trace — this removes an expensive dependency on annotation pipelines and delivers materially greater robustness to label noise than pure SFT: a concrete lever for anyone currently stuck with a brittle two-stage pipeline whose quality depends on the first stage's data.</p>
+<div class="refs">
+<strong>References</strong>
+<ul>
+<li><a href="https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/">Google Research Blog, December 4, 2026 — "Commitment tuning: training reasoning models without annotated rationales"</a></li>
+</ul>
+</div>
+</article>
+
+<section class="globoplay">
+<h2 class="section-title" id="sec2-en"><span class="num">02</span>Streaming and Globoplay's Competitors</h2>
+<p class="section-intro">Netflix published two relevant technical pieces in November — the agent architecture behind its new AI discovery tab, and a video-reconstruction model for HDR — while Databricks argues media is becoming a "prediction economy." And since we always track Anthropic regardless of the streaming angle, this week brought the company's latest announcement: thousands of Claude agents mining public biological data.</p>
+
+<article class="item">
+<h3>Netflix details the architecture behind AI Discover: an agent "harness" that decides, per request, how to combine LLMs with its existing recommendation systems</h3>
+<p>In "Engineering AI Discover" (Netflix TechBlog, November 17, 2026), Netflix describes the architecture behind AI Discover, a new experimental tab in its TV app rolled out to a small group of US members. The central design decision isn't using a single model for everything, but an "intelligence layer": an agent harness with a controller-executor architecture that decides, per request, how to combine LLMs with Netflix's existing recommendation systems, rather than replacing them with one monolithic model. A component called MemberLLM precomputes "taste summaries" offline, keeping heavy LLM work off the live request path — a direct latency control. And safety and content-eligibility rules live in deterministic code, not in prompts: the LLM's output is treated as untrusted input, never as the source of truth for a rule that must be guaranteed. The post discloses no latency, fallback-rate or member-impact numbers — it's an architecture description, not a results report.</p>
+<span class="label">How the market is applying this</span>
+<p>For a platform like Globoplay evaluating conversational or agentic discovery, the design lesson isn't "add a chat box with an LLM" — it's this architecture decision: treat the LLM as an interchangeable component orchestrated by a deterministic controller that keeps using existing eligibility, compliance and latency-budget infrastructure in code, rather than delegating those guarantees to a prompt, which can't be trusted to enforce a hard constraint.</p>
+<div class="refs">
+<strong>References</strong>
+<ul>
+<li><a href="https://netflixtechblog.com/engineering-ai-discover">Netflix TechBlog, November 17, 2026 — "Engineering AI Discover"</a></li>
+<li><a href="https://about.netflix.com/en/news/introducing-ai-discover">Netflix — "Introducing AI Discover" (official announcement)</a></li>
+</ul>
+</div>
+</article>
+
+<article class="item">
+<h3>Netflix ships GlowNet, which reconstructs compressed 8-bit SDR video into production-grade 16-bit HDR — still in pilot, with mandatory human review</h3>
+<p>In "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet" (Netflix TechBlog, November 30, 2026), the company describes GlowNet, a model that reconstructs compressed 8-bit SDR material into 16-bit HDR in the wide-gamut ACES2065-1 color space. Rather than one network doing everything, the task is split into three specialized modules — a structure engine, a scene engine and a color engine — trained on a newly curated internal dataset, the "HDR Media Table." Netflix benchmarked GlowNet against commercial tools (LTX HDR, Runway Ruby, Topaz Hyperion 2.5) but disclosed no quantitative quality scores. The model remains in pilot with a small set of productions, and the post is explicit: human review is mandatory before any shot is considered final — this isn't an autonomous remastering pipeline.</p>
+<span class="label">How the market is applying this</span>
+<p>It's relevant to Globoplay's own catalog of older or lower-bitrate acquired content: the signal is that even Netflix, with far larger ML and infrastructure budgets, treats this as a productivity tool for a human colorist, not full automation — a useful counterpoint against any internal push to "fully automate" catalog remastering decisions.</p>
+<div class="refs">
+<strong>References</strong>
+<ul>
+<li><a href="https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet">Netflix TechBlog, November 30, 2026 — "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet"</a></li>
+</ul>
+</div>
+</article>
+
+<article class="item">
+<h3>Databricks argues media measurement is shifting from after-the-fact attention to pre-spend demand prediction — and that this requires unified data, not more siloed pipelines</h3>
+<p class="caveat">Timeliness note: this is Databricks' own positioning piece (the company sells the data infrastructure the argument recommends), not an independent technical case study — no before/after numbers are disclosed. Kept because the diagnosis has a concrete mechanism and direct relevance to media and audience-data operations.</p>
+<p>In "The media industry is becoming a prediction economy" (Databricks Blog, October 26, 2026), the company argues media and advertising measurement is moving away from after-the-fact attention metrics (views, completion rate) toward predicting demand before spending — deciding what to produce and how much to invest in media based on forecasting, not a later report. The central argument is that this shift requires a unified, governed data foundation, not more pipelines siloed by team or vendor. A quote from CEO Ali Ghodsi sums up the diagnosis: models today have "a context problem, not an intelligence problem" — meaning the bottleneck for applying AI to media decisions is rarely model quality, it's fragmented, ungoverned data access.</p>
+<span class="label">How the market is applying this</span>
+<p>The diagnosis is useful precisely because it comes from an interested source: it matches what media operations like Globoplay itself tend to experience in practice — the real constraint on using LLMs or ML for content and advertising decisions is rarely model capability, it's whether ad-sales, content-operations and subscriber data sit in governed, joinable tables an agent can actually query. It's an argument for prioritizing data unification over chasing the newest model.</p>
+<div class="refs">
+<strong>References</strong>
+<ul>
+<li><a href="https://www.databricks.com/blog/media-industry-becoming-prediction-economy">Databricks Blog, October 26, 2026 — "The media industry is becoming a prediction economy"</a></li>
+</ul>
+</div>
+</article>
+
+<article class="item">
+<h3>Anthropic sets thousands of Claude agents loose on public biological data and ships a catalog of "conjectures" — with up to $100M in grants to test them</h3>
+<p>In "Introducing Claude Conjectures" (anthropic.com, December 17, 2026), Anthropic describes a structural problem in science: even a productive scientist is lucky to generate a handful of comparably strong research ideas per year — the bottleneck is usually hypothesis generation, not experimental capacity. The initiative attacks this with teams of thousands of Claude agents analyzing public genomics and protein-structure data, usually with only high-level guidance ("find anything novel or unprecedented"). Techniques include custom analyses (such as searching for DNA repeats), protein-folding prediction models, a database called mgdb, and a technique dubbed "genome gazing": giving Claude up to 64,000 letters of raw DNA and asking it to find patterns with no specialist software at all. The company also built VIA-align, an open-source protein-shape comparison tool that matches the accuracy of slow tools at close to the speed of fast ones. "Peer" agents critique each candidate lead, check novelty against the literature, attempt reproduction and grade importance; only then do Anthropic scientists review and refine the strongest leads.</p>
+<p>The result, accumulated over the past two months: tens of thousands of candidate discoveries screened, of which several hundred made it into a curated public catalog, with preliminary lab evidence already supporting four conjectures. One example the company itself gives: a proposed family of shark olfactory receptors, GPR139-like, with hundreds to thousands of genes in some species — versus classically known families, which top out around 138 genes. Funding totals up to $100 million: each accepted project gets $120,000 in cash (including up to $20,000 for indirect costs) plus $100,000 in Claude usage credits, one grant per conjecture, requiring academic or nonprofit affiliation and access to Claude Enterprise or Team — with a requirement to publicly share results, including null results, within six months.</p>
+<span class="label">How the market is applying this</span>
+<p>For anyone tracking Anthropic closely, independent of the streaming angle, the structural pattern transfers well to other domains: using swarms of cheap agents for broad, low-cost hypothesis generation over a large, unstructured corpus, with peer-agent triage before spending expensive human-expert time — a pattern applicable to mining content metadata, production logs or viewing-pattern anomalies for non-obvious correlations worth a human data scientist's attention, rather than treating every LLM task as a single expensive call.</p>
+<div class="refs">
+<strong>References</strong>
+<ul>
+<li><a href="https://www.anthropic.com/conjectures">Anthropic, December 17, 2026 — "Introducing Claude Conjectures"</a></li>
+</ul>
+</div>
+</article>
+</section>
+
+<h2 class="section-title" id="sec3-en"><span class="num">03</span>Data Science Market in Brazil</h2>
+<p class="section-intro">We found no new round of State of Data Brazil this week, no new and verifiable research from USP or Unicamp on data, ML or applied AI, and no other Brazilian market signal with a reliable primary source not already covered. Rather than force a story, we return to the 2025/2026 survey (Bain &amp; Company + Data Hackers) — already used as an anchor in several previous editions — for a specific cut that only appeared in passing last week, but had never been the main item.</p>
+
+<article class="item">
+<h3>More than half of Brazil's data professionals entered the field with no prior technology experience at all</h3>
+<p class="caveat">Timeliness note: data from State of Data Brazil 2025/2026 (Bain &amp; Company + Data Hackers), field survey conducted between October 14 and December 18, 2025, already used as an anchor across several previous editions of this digest — outside the preferred three-month window, but still the most complete and current reference on Brazil's data market. This specific cut (career origin) only appeared in passing in last week's edition; this week we bring it forward as the main item, in the absence of new data.</p>
+<p>According to the same 2025/2026 edition of State of Data Brazil, 54.2% of professionals currently working in data in Brazil entered the field with no prior technology experience at all — coming from backgrounds such as business administration, social sciences, non-computing engineering, or a career change via bootcamp. The figure reinforces a structural point about the Brazilian market: data and AI here remain predominantly a career-transition destination, not a pipeline formed mainly by original technical training in computer science or related fields.</p>
+<figure class="chart">
+  <svg viewBox="0 0 320 170" role="img" aria-label="54.2% of Brazil's data professionals entered the field with no prior technology experience, versus 45.8% who already came from technical backgrounds">
+    <title>Career origin of data professionals in Brazil</title>
+    <line x1="30" y1="140" x2="290" y2="140" stroke="var(--hairline)" stroke-width="1"/>
+    <rect x="60" y="30" width="60" height="110" fill="var(--text)"/>
+    <text x="90" y="24" text-anchor="middle" class="chart-val">54.2%</text>
+    <text x="90" y="158" text-anchor="middle" class="chart-lbl">No prior experience</text>
+    <rect x="200" y="47" width="60" height="93" fill="var(--muted)" opacity="0.4"/>
+    <text x="230" y="41" text-anchor="middle" class="chart-val">45.8%</text>
+    <text x="230" y="158" text-anchor="middle" class="chart-lbl">Prior experience</text>
+  </svg>
+  <figcaption>State of Data Brazil 2025/2026 — career origin of data professionals, Bain &amp; Company + Data Hackers.</figcaption>
+</figure>
+<span class="label">How the market is applying this</span>
+<p>For those hiring and developing data teams in Brazil, this is an argument against anchoring hiring criteria or leveling on computer-science degree pedigree: most of today's market arrived by a different path. Structuring assessment around portfolio and practical projects, and keeping internal analyst-to-data-scientist mobility programs funded, maps better to how most of the current workforce actually got there than assuming a technical-training baseline that is no longer the majority case.</p>
+<div class="refs">
+<strong>References</strong>
+<ul>
+<li><a href="https://www.bain.com/pt-br/insights/state-of-data-2025/">Bain &amp; Company — "State of Data Brazil 2025/2026" (with Data Hackers)</a></li>
+</ul>
+</div>
+</article>
+
+<h2 class="section-title" id="sec4-en"><span class="num">04</span>Tool and Platform Adoption Trends</h2>
+<p class="section-intro">Two pieces of movement in the data stack: Google formally scales back investment in TensorFlow right as the database popularity ranking shows the lakehouse category as the year's biggest gainer — with Oracle, the historical leader, losing more points than any other system.</p>
+
+<article class="item">
+<h3>Google puts TensorFlow into maintenance mode with version 2.22 — only critical fixes and dependency updates from here on</h3>
+<p>With the release of version 2.22, around December 9 or 10, 2026 (on Google's official developer blog, with detailed coverage from outlets like Help Net Security and LetsDataScience), TensorFlow formally enters maintenance mode: from here on, the project receives only critical bug fixes and dependency updates (including support for new Python versions), with no set end date for this regime and no new-feature development. For new generative-AI work, Google itself recommends migrating to Keras 3, JAX or TorchTPU. TensorFlow Lite follows the same path, pointing new users to its successor, LiteRT. A breaking change already arrives with 2.22: the package no longer installs TensorBoard by default, so any call to the tf.summary APIs or the Keras TensorBoard callback now fails until the package is installed manually.</p>
+<span class="label">How the market is applying this</span>
+<p>This isn't a technical surprise — it's the formalization of a migration that had been under way for years, with most new projects and much of academic research already running on PyTorch or JAX — but it changes the risk calculus for anyone still maintaining production systems on TensorFlow: critical fixes keep coming, so there's no forced-migration urgency, but starting anything new on the framework no longer makes sense, and migration budget for legacy systems should move onto the medium-term roadmap instead of being indefinitely deferred.</p>
+<div class="refs">
+<strong>References</strong>
+<ul>
+<li><a href="https://developers.googleblog.com/en/whats-new-in-tensorflow-222/">Google Developers Blog, December 2026 — "What's new in TensorFlow 2.22"</a></li>
+<li><a href="https://www.helpnetsecurity.com/2026/12/10/tensorflow-2-22-released/">Help Net Security, December 10, 2026 — coverage of the release and maintenance mode</a></li>
+</ul>
+</div>
+</article>
+
+<article class="item">
+<h3>November's DB-Engines ranking shows Databricks with the year's biggest score gain among all database systems — while Oracle, still the leader, loses more than anyone else</h3>
+<p class="caveat">Timeliness note: direct access to db-engines.com was blocked by this session's network; the figures below come from a third-party analysis (x-cmd.com) that reads directly from DB-Engines' public ranking, not from a direct read of the official page in this edition.</p>
+<p>According to "The Database Ladder, 2026-11" (x-cmd.com, published around December 10, 2026, based on the DB-Engines popularity ranking), Databricks recorded the biggest year-over-year score gain among all systems on the ranking: +45.26 points. In the same report, Oracle — which remains the standalone leader of the overall ranking — lost 143.63 points over the year, the largest drop of any system. PostgreSQL also gained ground, +38.32 points over the year, landing just 3.84 points behind third-place SQL Server. The DB-Engines score blends search volume, technical-forum mentions, job postings and social-media mentions — a jump of this size for an entire category (lakehouse) reflects a broad shift in market attention, not a single product launch; Oracle's sustained decline over the year reflects the continuation of multi-year migrations off legacy licensed RDBMS onto cloud-native or open alternatives.</p>
+<figure class="chart">
+  <svg viewBox="0 0 320 170" role="img" aria-label="Databricks gained 45.26 popularity points on the DB-Engines ranking over the year, while Oracle lost 143.63 points in the same period">
+    <title>Year-over-year score change on the DB-Engines ranking</title>
+    <line x1="30" y1="140" x2="290" y2="140" stroke="var(--hairline)" stroke-width="1"/>
+    <rect x="60" y="105" width="60" height="35" fill="var(--text)"/>
+    <text x="90" y="99" text-anchor="middle" class="chart-val">+45.26</text>
+    <text x="90" y="158" text-anchor="middle" class="chart-lbl">Databricks (YoY)</text>
+    <rect x="200" y="30" width="60" height="110" fill="var(--muted)" opacity="0.4"/>
+    <text x="230" y="24" text-anchor="middle" class="chart-val">-143.63</text>
+    <text x="230" y="158" text-anchor="middle" class="chart-lbl">Oracle (YoY)</text>
+  </svg>
+  <figcaption>Score change on the DB-Engines popularity ranking, Nov 2026 vs. Nov 2025 (x-cmd.com analysis of DB-Engines data).</figcaption>
+</figure>
+<span class="label">How the market is applying this</span>
+<p>For data-platform teams — including a media company's own data operation, like Globoplay's — it's a signal that market attention and talent availability keep concentrating around lakehouse-native skills (Databricks/Spark/Delta) and the Postgres ecosystem, while specialized Oracle expertise becomes an increasingly scarce and expensive hire — relevant for build-vs-buy and hiring decisions on a multi-year data roadmap.</p>
+<div class="refs">
+<strong>References</strong>
+<ul>
+<li><a href="https://www.x-cmd.com/blog/261210-database-ladder/">x-cmd.com, "The Database Ladder, 2026-11: Oracle Dropped 143.63 Points in a Year, and PostgreSQL Is Just 3.84 Behind Third Place"</a></li>
+</ul>
+</div>
+</article>
+
+<p class="caveat">On dedicated vector databases: we found no new and verifiable market-share or adoption-growth data with reliable methodology this week — the available numbers (GitHub stars, vendor-self-reported customer counts) don't support a direct comparison between Pinecone, Qdrant, Weaviate and Milvus. We'd rather record this gap than force a comparison without solid grounding.</p>
+
+<h2 class="section-title archive-title">Previous Reports</h2>
+<ul class="archive-list">
+<li><a href="archive/2026-12-11.html">December 11, 2026</a></li>
+<li><a href="archive/2026-12-04.html">December 4, 2026</a></li>
+<li><a href="archive/2026-11-27.html">November 27, 2026</a></li>
+<li><a href="archive/2026-11-20.html">November 20, 2026</a></li>
+<li><a href="archive/2026-11-13.html">November 13, 2026</a></li>
+<li><a href="archive/2026-11-06.html">November 6, 2026</a></li>
+<li><a href="archive/2026-10-30.html">October 30, 2026</a></li>
+<li><a href="archive/2026-10-23.html">October 23, 2026</a></li>
+<li><a href="archive/2026-10-16.html">October 16, 2026</a></li>
+<li><a href="archive/2026-10-09.html">October 9, 2026</a></li>
+<li><a href="archive/2026-10-02.html">October 2, 2026</a></li>
+<li><a href="archive/2026-09-25.html">September 25, 2026</a></li>
+<li><a href="archive/2026-09-18.html">September 18, 2026</a></li>
+<li><a href="archive/2026-09-11.html">September 11, 2026</a></li>
+<li><a href="archive/2026-08-28.html">August 28, 2026</a></li>
+<li><a href="archive/2026-08-21.html">August 21, 2026</a></li>
+<li><a href="archive/2026-08-17.html">August 17, 2026</a></li>
+<li><a href="archive/2026-08-16.html">August 16, 2026</a></li>
+</ul>
+
+<div class="methodology">
+<strong>Methodology note.</strong> This digest is produced weekly by a research agent that actively seeks out primary sources — academic papers on arXiv, research and engineering blogs from reference companies, universities, and market surveys — instead of answering from memory. Every non-trivial claim comes with a verifiable link, and when an example could not be confirmed against a primary source, we chose to record that gap rather than invent or generalize a case. In this edition, direct full-page fetches were refused or blocked by the session's network for several target domains (arxiv.org, bair.berkeley.edu, netflixtechblog.com, about.netflix.com, db-engines.com, x-cmd.com, developers.googleblog.com and helpnetsecurity.com all returned DNS failures or an HTTP block in this run); data from those domains was confirmed via search and cross-referencing with independent coverage citing the same primary content, with the exception of research.google, databricks.com and anthropic.com, whose pages were read directly and successfully. One data point in this digest is older than the preferred three-month window, and this is explicitly flagged in its text as, per our research, the most current and substantial reference available on the topic: the State of Data Brazil 2025/2026 field survey, used as the anchor for the Brazilian market (fieldwork between October 14 and December 18, 2025). We found no new and verifiable market data this week for dedicated vector databases, no new round of State of Data Brazil, and no new and verifiable research from USP or Unicamp on data, ML or AI — we'd rather record these gaps explicitly than force a story that doesn't exist.
+</div>
+
+<div class="contact">
+  <p class="name">Ri Gonçalves</p>
+  <p><a href="mailto:goncalves.r@pm.me">goncalves.r@pm.me</a> · <a href="https://github.com/GoncalvesRD">github.com/GoncalvesRD</a></p>
+</div>
+
+<footer class="report-footer">
+  <p>Published via GitHub Pages from <a href="https://github.com/GoncalvesRD/ds-trends">github.com/GoncalvesRD/ds-trends</a>.</p>
+</footer>
+
+</div>
+
+<script>
+document.querySelectorAll('[data-lang-btn]').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    var lang = btn.getAttribute('data-lang-btn');
+    document.querySelectorAll('[data-lang-btn]').forEach(function(b){
+      b.classList.toggle('active', b === btn);
+    });
+    document.querySelectorAll('.lang-block').forEach(function(block){
+      block.hidden = block.getAttribute('data-lang') !== lang;
+    });
+  });
+});
+</script>
+
+</main>
+</body>
+</html>
